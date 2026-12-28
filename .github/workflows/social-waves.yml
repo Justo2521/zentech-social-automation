@@ -1,0 +1,93 @@
+name: Zentech Social Media Waves (v3.0)
+
+on:
+  schedule:
+    # Wave 1: 08:30 EAT (05:30 UTC)
+    - cron: '30 5 * * *'
+    # Wave 2: 12:30 EAT (09:30 UTC)
+    - cron: '30 9 * * *'
+    # Wave 3: 19:30 EAT (16:30 UTC)
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      wave:
+        description: 'Wave to run (wave1, wave2, wave3, all)'
+        required: true
+        default: 'wave1'
+      dry_run:
+        description: 'Run in dry-run mode (true = no live posts)'
+        required: true
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  run-wave:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Determine wave
+        id: wave
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ inputs.wave }}" >> $GITHUB_OUTPUT
+            if [ "${{ inputs.dry_run }}" = "true" ]; then
+              echo "flags=--dry-run-ignore-pause" >> $GITHUB_OUTPUT
+            else
+              echo "flags=--live" >> $GITHUB_OUTPUT
+            fi
+          else
+            case "${{ github.event.schedule }}" in
+              "30 5 * * *")  echo "name=wave1" >> $GITHUB_OUTPUT ;;
+              "30 9 * * *")  echo "name=wave2" >> $GITHUB_OUTPUT ;;
+              "30 16 * * *") echo "name=wave3" >> $GITHUB_OUTPUT ;;
+              *)             echo "name=wave1" >> $GITHUB_OUTPUT ;;
+            esac
+            echo "flags=--live" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run Social Engine Wave
+        env:
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+        run: |
+          node scripts/social/run_daily.mjs --wave=${{ steps.wave.outputs.name }} ${{ steps.wave.outputs.flags }}
+
+      - name: Commit updated social_ops state
+        if: steps.wave.outputs.flags == '--live'
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/ social_ops/logs/
+          git diff --staged --quiet || git commit -m "chore(social): update state after ${{ steps.wave.outputs.name }}"
+          git push

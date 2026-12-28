@@ -1,0 +1,31 @@
+# Secrets & environment variables (NEVER commit)
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+
+# Generated social media queue / QA images / binaries
+social_ops/queue/
+social_ops/qa_20_flyers/
+social_ops/bin/
+social_ops/remotion/out/
+social_ops/inbox/videos/
+social_ops/inbox/photos/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Local Python venv / caches / heavy media
+Include/
+Lib/
+.photo_cache/
+*.mp4
+*.mov
+*.MOV
+*.MP4

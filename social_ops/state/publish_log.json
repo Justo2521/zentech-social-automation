@@ -1,0 +1,271 @@
+{
+  "posts": [
+    {
+      "publishedAt": "2026-12-24T01:37:02.584Z",
+      "channel": "x",
+      "hasLink": false,
+      "refCode": "X-SHOWCASE-01",
+      "trendAngle": "BUYER_PAIN_POINT",
+      "format": "X_LINK_FREE_HOOK",
+      "id": "2135912596754542658"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:02.585Z",
+      "channel": "substack",
+      "refCode": "SUB-SHOWCASE-01",
+      "trendAngle": "BUYER_PAIN_POINT",
+      "format": "SUBSTACK_NOTE",
+      "id": "6b2c773df4651c6202c96c46",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:04.951Z",
+      "channel": "gbp",
+      "refCode": "GBP-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "GBP_SHOP_POST",
+      "id": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/3219161355021611579"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:06.057Z",
+      "channel": "youtube",
+      "refCode": "YT-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "YOUTUBE_SHORT_FLYER",
+      "id": "uokvkBYJC6E",
+      "url": "https://youtube.com/shorts/uokvkBYJC6E"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:06.994Z",
+      "channel": "bluesky",
+      "refCode": "BSKY-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "BSKY_FACET_FLYER",
+      "id": "3n5ewzhieir2f",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5ewzhieir2f"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:10.582Z",
+      "channel": "linkedin",
+      "refCode": "LI-SHOWCASE-01",
+      "trendAngle": "BUYER_PAIN_POINT",
+      "format": "RUBEN_B2B_SINGLE_IMAGE",
+      "id": "6b2c773d3bd26f9f130f9e57",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:10.664Z",
+      "channel": "tiktok",
+      "refCode": "TT-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "TIKTOK_PHOTO_HOOK",
+      "id": "6b2c773da67e7d5caa63095c",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:10.887Z",
+      "channel": "instagram",
+      "refCode": "IG-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "IG_PRODUCT_PROOF",
+      "id": "18479942977189660"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:14.593Z",
+      "channel": "threads",
+      "refCode": "TH-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "THREADS_DEBATE",
+      "id": "18142542685791606"
+    },
+    {
+      "publishedAt": "2026-12-24T01:37:52.256Z",
+      "channel": "facebook",
+      "refCode": "FB-SHOWCASE-01",
+      "trendAngle": "NEW_LAUNCH",
+      "format": "FB_CLICKABLE_OFFER",
+      "id": "978433118873411_1524987186444206"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:37.063Z",
+      "channel": "x",
+      "hasLink": false,
+      "refCode": "X-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "X_LINK_FREE_HOOK",
+      "id": "2135915722811359425"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:37.095Z",
+      "channel": "substack",
+      "refCode": "SUB-SHOWCASE-02",
+      "trendAngle": "BUYER_PAIN_POINT",
+      "format": "SUBSTACK_NOTE",
+      "id": "6b2c7a26cf4001168b488fdc",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:37.106Z",
+      "channel": "linkedin",
+      "refCode": "LI-SHOWCASE-02",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "RUBEN_USIGONGWE_SINGLE_IMAGE",
+      "id": "6b2c7a27b187c1e57c8f5ee0",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:37.112Z",
+      "channel": "tiktok",
+      "refCode": "TT-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "TIKTOK_PHOTO_HOOK",
+      "id": "6b2c7a273bd26f9f13103536",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:37.152Z",
+      "channel": "gbp",
+      "refCode": "GBP-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "GBP_SHOP_POST",
+      "id": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/45541716490922815"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:39.903Z",
+      "channel": "youtube",
+      "refCode": "YT-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "YOUTUBE_SHORT_FLYER",
+      "id": "dWA87Oc2l8I",
+      "url": "https://youtube.com/shorts/dWA87Oc2l8I"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:40.458Z",
+      "channel": "bluesky",
+      "refCode": "BSKY-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "BSKY_FACET_FLYER",
+      "id": "3n5expw4c4u2q",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5expw4c4u2q"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:40.884Z",
+      "channel": "facebook",
+      "refCode": "FB-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "FB_CLICKABLE_OFFER",
+      "id": "978433118873411_1524993779776880"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:45.018Z",
+      "channel": "instagram",
+      "refCode": "IG-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "IG_PRODUCT_PROOF",
+      "id": "18438515002150608"
+    },
+    {
+      "publishedAt": "2026-12-24T01:49:46.504Z",
+      "channel": "threads",
+      "refCode": "TH-SHOWCASE-02",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "THREADS_DEBATE",
+      "id": "17948740794094342"
+    },
+    {
+      "publishedAt": "2026-12-24T01:57:40.502Z",
+      "channel": "youtube",
+      "refCode": "YT-A17",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "YT_SHORT_MUSIC",
+      "id": "ixcy7v6t-Ho",
+      "url": "https://youtube.com/shorts/ixcy7v6t-Ho"
+    },
+    {
+      "publishedAt": "2026-12-24T01:57:40.771Z",
+      "channel": "facebook",
+      "refCode": "FB-A17",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "FB_CLEAN_WA_LPP",
+      "id": "978433118873411_1524998993109692"
+    },
+    {
+      "publishedAt": "2026-12-24T01:57:45.116Z",
+      "channel": "tiktok",
+      "refCode": "TT-A17",
+      "trendAngle": "PRICE_SHOCK",
+      "format": "TIKTOK_LPP",
+      "id": "6b2c7c1019ced2050a861101",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:24.199Z",
+      "channel": "x",
+      "hasLink": false,
+      "refCode": "XMAS-X",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_NO_LINK",
+      "id": "2136405444234994075"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:25.529Z",
+      "channel": "linkedin",
+      "refCode": "XMAS-LI",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_TEXT_ONLY",
+      "id": "6b2e423db153ef714d1d5926",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:25.646Z",
+      "channel": "substack",
+      "refCode": "XMAS-SUB",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_NOTE",
+      "id": "6b2e423d9150bd720a323de2",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:26.956Z",
+      "channel": "bluesky",
+      "refCode": "XMAS-BSKY",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_CARD",
+      "id": "3n5ieh7tniy2o",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5ieh7tniy2o"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:28.253Z",
+      "channel": "facebook",
+      "refCode": "XMAS-FB",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_CARD",
+      "id": "978433118873411_1526400896302835"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:34.583Z",
+      "channel": "instagram",
+      "refCode": "XMAS-IG",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_CARD",
+      "id": "17956082640356908"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:35.737Z",
+      "channel": "tiktok",
+      "refCode": "XMAS-TT",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_CARD",
+      "id": "6b2e423e2b0a871074c3b2ca",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-25T10:15:38.861Z",
+      "channel": "threads",
+      "refCode": "XMAS-TH",
+      "trendAngle": "SEASONAL_CALENDAR",
+      "format": "GREETING_CARD",
+      "id": "18194870473416538"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-27T19:37:29.917Z",
+  "totalLoggedLeads": 0,
+  "leadsByPlatform": {},
+  "ranking": [
+    {
+      "angle": "BLACKOUT_SURVIVAL",
+      "posts": 0,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    },
+    {
+      "angle": "SCAM_ANXIETY",
+      "posts": 1,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    },
+    {
+      "angle": "PRICE_SHOCK",
+      "posts": 11,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    },
+    {
+      "angle": "BUYER_PAIN_POINT",
+      "posts": 4,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    },
+    {
+      "angle": "NEW_LAUNCH",
+      "posts": 7,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    },
+    {
+      "angle": "SEASONAL_CALENDAR",
+      "posts": 8,
+      "whatsappLeads": 0,
+      "closedKes": 0,
+      "leadsPerPost": 0,
+      "nextWeight": 1
+    }
+  ],
+  "weights": {
+    "BLACKOUT_SURVIVAL": 1,
+    "SCAM_ANXIETY": 1,
+    "PRICE_SHOCK": 1,
+    "BUYER_PAIN_POINT": 1,
+    "NEW_LAUNCH": 1,
+    "SEASONAL_CALENDAR": 1
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "updatedAt": "2026-12-25T11:41:20.332Z",
+  "googleTrendsChecked": 10,
+  "blockedCount": 0,
+  "lanes": {
+    "x": [],
+    "tiktok": [
+      {
+        "topic": "#kplc",
+        "angle": "BLACKOUT_SURVIVAL",
+        "series": "STIMA_SURVIVAL",
+        "matchedKeywords": [
+          "kplc"
+        ],
+        "source": "tiktok_creative_center_ke",
+        "observed_at": "2026-12-25T11:41:20.332Z",
+        "expires_at": "2026-12-27T11:41:20.332Z",
+        "allowed_platforms": [
+          "tiktok",
+          "instagram",
+          "youtube"
+        ]
+      }
+    ],
+    "instagram": [
+      {
+        "topic": "#kplc",
+        "angle": "BLACKOUT_SURVIVAL",
+        "series": "STIMA_SURVIVAL",
+        "matchedKeywords": [
+          "kplc"
+        ],
+        "source": "tiktok_creative_center_ke",
+        "observed_at": "2026-12-25T11:41:20.332Z",
+        "expires_at": "2026-12-27T11:41:20.332Z",
+        "allowed_platforms": [
+          "tiktok",
+          "instagram",
+          "youtube"
+        ]
+      },
+      {
+        "topic": "samsung lipa pole pole",
+        "clicks": 2,
+        "impressions": 23,
+        "position": 4.6,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.137Z",
+        "expires_at": "2026-12-28T11:41:20.137Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "iphone lipa mdogo mdogo price in kenya",
+        "clicks": 2,
+        "impressions": 22,
+        "position": 7.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "price in kenya",
+          "lipa mdogo"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole",
+        "clicks": 2,
+        "impressions": 19,
+        "position": 5.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole phones",
+        "clicks": 3,
+        "impressions": 17,
+        "position": 11.3,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole iphone",
+        "clicks": 3,
+        "impressions": 15,
+        "position": 4.1,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      }
+    ],
+    "linkedin": [],
+    "facebook": [
+      {
+        "topic": "zte a57 price in kenya",
+        "clicks": 2,
+        "impressions": 77,
+        "position": 1.7,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "price in kenya"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.137Z",
+        "expires_at": "2026-12-28T11:41:20.137Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "samsung lipa pole pole",
+        "clicks": 2,
+        "impressions": 23,
+        "position": 4.6,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.137Z",
+        "expires_at": "2026-12-28T11:41:20.137Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "iphone lipa mdogo mdogo price in kenya",
+        "clicks": 2,
+        "impressions": 22,
+        "position": 7.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "price in kenya",
+          "lipa mdogo"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole",
+        "clicks": 2,
+        "impressions": 19,
+        "position": 5.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole phones",
+        "clicks": 3,
+        "impressions": 17,
+        "position": 11.3,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      }
+    ],
+    "search_demand_gsc": [
+      {
+        "topic": "zte a57 price in kenya",
+        "clicks": 2,
+        "impressions": 77,
+        "position": 1.7,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "price in kenya"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.137Z",
+        "expires_at": "2026-12-28T11:41:20.137Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "samsung lipa pole pole",
+        "clicks": 2,
+        "impressions": 23,
+        "position": 4.6,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.137Z",
+        "expires_at": "2026-12-28T11:41:20.137Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "iphone lipa mdogo mdogo price in kenya",
+        "clicks": 2,
+        "impressions": 22,
+        "position": 7.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "price in kenya",
+          "lipa mdogo"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole",
+        "clicks": 2,
+        "impressions": 19,
+        "position": 5.2,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole phones",
+        "clicks": 3,
+        "impressions": 17,
+        "position": 11.3,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      },
+      {
+        "topic": "lipa pole pole iphone",
+        "clicks": 3,
+        "impressions": 15,
+        "position": 4.1,
+        "angle": "PRICE_SHOCK",
+        "series": "PRICE_CHECK",
+        "matchedKeywords": [
+          "lipa pole pole"
+        ],
+        "source": "gsc_search_demand_7d",
+        "observed_at": "2026-12-25T11:41:20.136Z",
+        "expires_at": "2026-12-28T11:41:20.136Z",
+        "allowed_platforms": [
+          "instagram",
+          "facebook",
+          "x",
+          "tiktok",
+          "youtube",
+          "gbp"
+        ]
+      }
+    ]
+  },
+  "activeSeasons": [
+    {
+      "name": "Jamhuri & Christmas Holiday Rush (Dec)",
+      "months": [
+        12
+      ],
+      "angle": "SEASONAL_CALENDAR",
+      "series": "PRICE_CHECK",
+      "boostKeywords": [
+        "oraimo",
+        "jbl",
+        "camon",
+        "samsung",
+        "ecoflow",
+        "tv",
+        "earbuds",
+        "lipa pole pole"
+      ]
+    }
+  ],
+  "boostKeywords48h": [
+    "kplc",
+    "price in kenya",
+    "lipa pole pole",
+    "lipa mdogo",
+    "oraimo",
+    "jbl",
+    "camon",
+    "samsung",
+    "ecoflow",
+    "tv",
+    "earbuds"
+  ]
+}
