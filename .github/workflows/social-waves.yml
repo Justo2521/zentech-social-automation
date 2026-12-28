@@ -58,6 +58,14 @@ jobs:
             echo "flags=--live" >> $GITHUB_OUTPUT
           fi
 
+      - name: Restore .env from single ENV_FILE secret (optional shortcut)
+        env:
+          ENV_FILE_CONTENT: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -n "$ENV_FILE_CONTENT" ]; then
+            printf '%s\n' "$ENV_FILE_CONTENT" > .env
+          fi
+
       - name: Run Social Engine Wave
         env:
           SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
