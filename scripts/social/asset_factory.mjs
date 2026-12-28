@@ -362,6 +362,55 @@ export async function renderVsComparisonCard(prodA, prodB, outPath) {
     .toFile(outPath);
 }
 
+// Ruben Hassid-Style 4:5 (1080x1350) LinkedIn Infographic / Cheat Sheet (zero prices, zero ad clutter)
+export async function renderLinkedinCheatSheet({ kicker, title, subtitle, steps, footerNote, theme = 'light' }, outPath) {
+  const logo = await getLogo();
+  const isDark = theme === 'dark';
+  const bg = isDark ? '#0B1120' : '#F8FAFC';
+  const cardBg = isDark ? '#1E293B' : '#FFFFFF';
+  const cardBorder = isDark ? '#334155' : '#E2E8F0';
+  const titleColor = isDark ? '#FFFFFF' : '#0F172A';
+  const subColor = isDark ? '#94A3B8' : '#475569';
+  const bodyColor = isDark ? '#E2E8F0' : '#1E293B';
+  const accent = '#F59E0B';
+
+  const count = Math.min(steps.length, 5);
+  const startY = 330;
+  const gap = count >= 5 ? 168 : 200;
+  const cardH = count >= 5 ? 144 : 172;
+
+  const cardsSvg = steps.slice(0, 5).map((st, idx) => {
+    const y = startY + idx * gap;
+    return `
+      <rect x="64" y="${y}" width="952" height="${cardH}" rx="22" fill="${cardBg}" stroke="${cardBorder}" stroke-width="2"/>
+      <circle cx="122" cy="${y + Math.round(cardH / 2)}" r="30" fill="${accent}"/>
+      <text x="122" y="${y + Math.round(cardH / 2) + 11}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="900" fill="#0F172A">${idx + 1}</text>
+      <text x="178" y="${y + 54}" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="900" fill="${titleColor}">${esc(st.heading)}</text>
+      <text x="178" y="${y + 96}" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="${bodyColor}">${esc(st.detail)}</text>
+      ${st.detail2 ? `<text x="178" y="${y + 128}" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="${bodyColor}">${esc(st.detail2)}</text>` : ''}
+    `;
+  }).join('');
+
+  const svg = `<svg width="1080" height="1350" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1080" height="1350" fill="${bg}"/>
+    <rect x="0" y="0" width="1080" height="14" fill="${accent}"/>
+    <rect x="64" y="56" width="380" height="42" rx="21" fill="${isDark ? '#1E293B' : '#FEF3C7'}" stroke="${accent}" stroke-width="1.5"/>
+    <text x="254" y="83" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="${isDark ? '#FBBF24' : '#92400E'}" letter-spacing="1.5">${esc(kicker.toUpperCase())}</text>
+    <text x="64" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="900" fill="${titleColor}">${esc(title)}</text>
+    <text x="64" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="${subColor}">${esc(subtitle)}</text>
+    <rect x="64" y="264" width="120" height="6" rx="3" fill="${accent}"/>
+    ${cardsSvg}
+    <line x1="64" y1="1225" x2="1016" y2="1225" stroke="${cardBorder}" stroke-width="2"/>
+    <text x="64" y="1280" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="${subColor}">${esc(footerNote)}</text>
+    <text x="1016" y="1280" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="${accent}">SAVE FOR LATER</text>
+  </svg>`;
+
+  await sharp(Buffer.from(svg))
+    .composite([{ input: logo.buf, left: 1016 - logo.w, top: 44 }])
+    .png()
+    .toFile(outPath);
+}
+
 async function stitchContactSheet(imagePaths, outPath, title) {
   const cols = 5;
   const rows = Math.ceil(imagePaths.length / cols);

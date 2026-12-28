@@ -39,20 +39,14 @@ function buildPlatformCopy(item, plan) {
   const specsBullets = (item.specs || []).slice(0, 3).map(s => `- ${s}`).join('\n');
   const lppLine = item.lppNote ? `\n${item.lppNote}` : '';
 
-  // LinkedIn Personal (Ruben rules: zero emojis, zero fluff, single problem, no link in body)
-  const liTopic = plan.linkedinTopic || { hook: 'Most Nairobi buyers compare price tags before checking specs.', takeaway: 'Verify warranty, serials, and real-world specs before paying.' };
-  const linkedin = [
-    liTopic.hook,
+  // LinkedIn Personal (Ruben Hassid rules: decoupled from product spec dumps, airy blank-line spacing, zero emojis)
+  const linkedin = plan.linkedinTopic?.body || [
+    'Most Nairobi buyers compare price tags before checking specs.',
     '',
-    liTopic.takeaway,
+    'Verify warranty, serials, and real-world specs before paying.',
     '',
-    `Example in stock today: ${item.title} (${priceStr}).`,
-    specsBullets,
-    '',
-    inspectLine,
-    '',
-    'Save this for your next office or personal upgrade. Full spec sheet in the first comment.',
-  ].filter(Boolean).join('\n');
+    'What is the first thing you check before buying tech in Nairobi?',
+  ].join('\n');
 
   // Facebook (clean clickable store link + short wa.me link, zero ugly %20 or Ref in caption)
   const facebook = [
