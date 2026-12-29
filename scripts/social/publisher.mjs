@@ -81,9 +81,56 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
   }
 }
 
-// 2. FACEBOOK PAGE (Direct Permanent Meta System User Token)
-export async function publishToFacebookPage({ text, imageUrl, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'facebook', id: 'dry_fb' };
+// 2. FACEBOOK PAGE (Direct Permanent Meta System User Token — Single Photo, Multi-Photo, Text, Auto First Comment)
+async function uploadFacebookPhoto({ pageId, pageToken, filePath = null, imageUrl = null, published = true, caption = null }) {
+  const endpoint = `https://graph.facebook.com/v22.0/${pageId}/photos`;
+  if (filePath) {
+    const abs = path.resolve(filePath);
+    if (!fs.existsSync(abs)) throw new Error(`Facebook photo not found: ${abs}`);
+    const form = new FormData();
+    const buf = fs.readFileSync(abs);
+    const ext = path.extname(abs).toLowerCase();
+    const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg';
+    form.append('source', new Blob([buf], { type: mime }), path.basename(abs));
+    form.append('published', published ? 'true' : 'false');
+    if (caption && published) form.append('caption', caption);
+    form.append('access_token', pageToken);
+    const res = await fetch(endpoint, { method: 'POST', body: form });
+    const data = await res.json();
+    if (!data.id) throw new Error(`FB photo upload failed (${path.basename(abs)}): ${JSON.stringify(data)}`);
+    return data;
+  }
+  const body = { url: imageUrl, published, access_token: pageToken };
+  if (caption && published) body.caption = caption;
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  if (!data.id) throw new Error(`FB photo URL upload failed: ${JSON.stringify(data)}`);
+  return data;
+}
+
+export async function publishToFacebookPage(
+  { text, imageUrl = null, imagePath = null, imagePaths = null, imageUrls = null, firstComment = null, refCode, trendAngle, format },
+  { dryRun = true } = {}
+) {
+  const multiLocal = Array.isArray(imagePaths) && imagePaths.length >= 2 ? imagePaths : null;
+  const multiRemote = !multiLocal && Array.isArray(imageUrls) && imageUrls.length >= 2 ? imageUrls : null;
+  const singleLocal = !multiLocal && (imagePath || (Array.isArray(imagePaths) && imagePaths.length === 1 ? imagePaths[0] : null));
+  const singleRemote = !multiLocal && !multiRemote && !singleLocal && (imageUrl || (Array.isArray(imageUrls) && imageUrls.length === 1 ? imageUrls[0] : null));
+
+  if (dryRun) {
+    return {
+      ok: true,
+      dryRun: true,
+      channel: 'facebook',
+      id: `dry_fb_${Date.now()}`,
+      mediaMode: multiLocal ? `multi_local(${multiLocal.length})` : multiRemote ? `multi_url(${multiRemote.length})` : singleLocal ? 'single_local' : singleRemote ? 'single_url' : 'text_only',
+      hasFirstComment: Boolean(firstComment),
+    };
+  }
   try {
     const token = process.env.META_SYSTEM_USER_TOKEN;
     const pageId = process.env.FB_PAGE_ID;
@@ -94,24 +141,87 @@ export async function publishToFacebookPage({ text, imageUrl, refCode, trendAngl
     const ptData = await ptRes.json();
     const pageToken = ptData.access_token || token;
 
-    const endpoint = imageUrl
-      ? `https://graph.facebook.com/v22.0/${pageId}/photos`
-      : `https://graph.facebook.com/v22.0/${pageId}/feed`;
-    const body = imageUrl
-      ? { url: imageUrl, caption: text, access_token: pageToken }
-      : { message: text, access_token: pageToken };
+    let postId = null;
 
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-    });
-    const data = await res.json();
-    if (!data.id) throw new Error(JSON.stringify(data));
+    if (multiLocal || multiRemote) {
+      const items = multiLocal || multiRemote;
+      const mediaIds = [];
+      for (const item of items.slice(0, 6)) {
+        const up = await uploadFacebookPhoto({
+          pageId,
+          pageToken,
+          filePath: multiLocal ? item : null,
+          imageUrl: multiRemote ? item : null,
+          published: false,
+        });
+        mediaIds.push({ media_fbid: up.id });
+      }
+      const res = await fetch(`https://graph.facebook.com/v22.0/${pageId}/feed`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: text,
+          attached_media: mediaIds,
+          access_token: pageToken,
+        }),
+      });
+      const data = await res.json();
+      if (!data.id) throw new Error('FB multi-photo feed post failed: ' + JSON.stringify(data));
+      postId = data.id;
+    } else if (singleLocal || singleRemote) {
+      const data = await uploadFacebookPhoto({
+        pageId,
+        pageToken,
+        filePath: singleLocal || null,
+        imageUrl: singleRemote || null,
+        published: true,
+        caption: text,
+      });
+      postId = data.post_id || data.id;
+    } else {
+      const res = await fetch(`https://graph.facebook.com/v22.0/${pageId}/feed`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text, access_token: pageToken }),
+      });
+      const data = await res.json();
+      if (!data.id) throw new Error('FB text post failed: ' + JSON.stringify(data));
+      postId = data.id;
+    }
 
-    const entry = { publishedAt: new Date().toISOString(), channel: 'facebook', refCode, trendAngle, format, id: data.post_id || data.id };
+    // Auto First Comment (keeps main caption 100% link-free for max organic reach)
+    let firstCommentId = null;
+    let firstCommentError = null;
+    if (firstComment && postId) {
+      try {
+        await new Promise(r => setTimeout(r, 2500));
+        const cRes = await fetch(`https://graph.facebook.com/v22.0/${postId}/comments`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: firstComment, access_token: pageToken }),
+        });
+        const cData = await cRes.json();
+        if (cData.id) firstCommentId = cData.id;
+        else firstCommentError = JSON.stringify(cData);
+      } catch (ce) {
+        firstCommentError = ce.message;
+      }
+    }
+
+    const permalink = `https://www.facebook.com/${postId}`;
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'facebook',
+      refCode,
+      trendAngle,
+      format,
+      id: postId,
+      permalink,
+      firstCommentId,
+      firstCommentError,
+    };
     appendPublishLog(entry);
-    return { ok: true, entry };
+    return { ok: true, entry, permalink, firstCommentId, firstCommentError };
   } catch (err) {
     return { ok: false, error: err.message, failedFile: recordFailure('facebook', refCode, err.message) };
   }

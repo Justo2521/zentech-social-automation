@@ -1,0 +1,18 @@
+{
+  "description": "Date-pinned or trend-nudge overrides for Zentech Electronics Kenya Facebook Page",
+  "overrides": [
+    {
+      "id": "fb-ny-2027",
+      "scheduledDate": "2027-01-01",
+      "slot": "slot1",
+      "format": "SHOP_SPOTLIGHT",
+      "topic": "Happy New Year 2027 from Zentech Electronics Kenya",
+      "imagePaths": [
+        "social_ops/special_media/ny_2027_x.jpg"
+      ],
+      "caption": "Happy New Year 2027 from all of us at Zentech Electronics Kenya.\n\nThank you to everyone who trusted us at The Bazaar Plaza, Moi Avenue throughout 2026 — whether you walked in for your first smartphone, upgraded your office laptops, or picked up KPLC power backup for your home.\n\nHere is to cleaner upgrades, honest pricing, and zero tech stress in 2027.\n\nWhat is the one tech upgrade sitting at the top of your 2027 wishlist?",
+      "firstComment": "Explore our live 2027 catalog in Nairobi: https://zentechelectronics.com\nInspect in person at The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038 | Call or WhatsApp 0739 238 917",
+      "consumed": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "approved": [
+    {
+      "key": "fb_store_03_infinix_hot50i",
+      "file": "social_ops/fb_store_media/fb_store_03_infinix_hot50i.jpg",
+      "handle": "infinix-hot-50i-4g-6gb-ram-128gb-storage",
+      "title": "Infinix Hot 50i – 6.7\" 120Hz Display, 6GB/128GB Storage, 5000mAh Battery",
+      "price": 14000,
+      "srcDims": "800x800",
+      "outKb": 70
+    },
+    {
+      "key": "fb_store_04_tecno_spark30c",
+      "file": "social_ops/fb_store_media/fb_store_04_tecno_spark30c.jpg",
+      "handle": "tecno-spark-30c-4gb-128gb-6-67-display-5000mah-battery",
+      "title": "Tecno Spark 30C, 4GB RAM + 128GB ROM, Battery: 5000mAh, Display: 6.6\", Main camera: 50MP & Front camera: 8MP",
+      "price": 13500,
+      "srcDims": "800x800",
+      "outKb": 64
+    },
+    {
+      "key": "fb_store_05_redmi_a5",
+      "file": "social_ops/fb_store_media/fb_store_05_redmi_a5.jpg",
+      "handle": "redmi-a5-64gb-3gb-ram-affordable-android-smartphone-kenya",
+      "title": "Redmi A5 64GB 3GB RAM Affordable Android Smartphone Kenya",
+      "price": 11000,
+      "srcDims": "1200x1200",
+      "outKb": 86
+    },
+    {
+      "key": "fb_store_06_samsung_a17",
+      "file": "social_ops/fb_store_media/fb_store_06_samsung_a17.jpg",
+      "handle": "samsung-galaxy-a17-price-in-kenya",
+      "title": "Samsung Galaxy A17 4G & 5G – 6.7\" Super AMOLED, 50MP OIS Camera, 5000mAh (Cash & Lipa Pole Pole)",
+      "price": 22500,
+      "srcDims": "900x900",
+      "outKb": 63
+    },
+    {
+      "key": "fb_store_08_samsung_a36",
+      "file": "social_ops/fb_store_media/fb_store_08_samsung_a36.jpg",
+      "handle": "samsung-galaxy-a36-5g-price-in-kenya",
+      "title": "Samsung Galaxy A36 5G – 6.7\" 120Hz Super AMOLED, Snapdragon 6 Gen 3, 50MP OIS, 45W Charge (Cash & Lipa Pole Pole)",
+      "price": 33600,
+      "srcDims": "1200x1200",
+      "outKb": 70
+    },
+    {
+      "key": "fb_store_09_iphone_14_exuk",
+      "file": "social_ops/fb_store_media/fb_store_09_iphone_14_exuk.jpg",
+      "handle": "iphone-14",
+      "title": "Apple iPhone 14 (Ex-UK) – 6.1\" OLED, A15 Bionic 5-Core GPU, 5G",
+      "price": 44000,
+      "srcDims": "800x800",
+      "outKb": 57
+    },
+    {
+      "key": "fb_store_10_iphone_15_exuk",
+      "file": "social_ops/fb_store_media/fb_store_10_iphone_15_exuk.jpg",
+      "handle": "apple-iphone-15-price-in-kenya",
+      "title": "Apple iPhone 15 (Ex-UK) – 6.1\" Dynamic Island, 48MP, USB-C, A16",
+      "price": 63500,
+      "srcDims": "1143x1500",
+      "outKb": 82
+    },
+    {
+      "key": "fb_store_11_iphone_16e",
+      "file": "social_ops/fb_store_media/fb_store_11_iphone_16e.jpg",
+      "handle": "iphone-16e-6-1-oled-a17-chip-5g-12mp-camera-ios-18",
+      "title": "Apple iPhone 16e – 6.1\" OLED, A18 Chip, 48MP Fusion, USB-C, 5G",
+      "price": 80000,
+      "srcDims": "1306x1306",
+      "outKb": 58
+    },
+    {
+      "key": "fb_store_12_ups_75ah",
+      "file": "social_ops/fb_store_media/fb_store_12_ups_75ah.jpg",
+      "handle": "lightwave-12v-7-5ah-ups-battery-price-in-kenya",
+      "title": "Lightwave 12V 7.5Ah Sealed Lead-Acid UPS Battery",
+      "price": 3300,
+      "srcDims": "1000x1150",
+      "outKb": 39
+    },
+    {
+      "key": "fb_store_13_ups_9ah",
+      "file": "social_ops/fb_store_media/fb_store_13_ups_9ah.jpg",
+      "handle": "lightwave-12v-9ah-ups-battery-price-in-kenya",
+      "title": "Lightwave 12V 9Ah Sealed Lead-Acid UPS Battery",
+      "price": 3800,
+      "srcDims": "1000x1150",
+      "outKb": 32
+    },
+    {
+      "key": "fb_store_14_tapo_c200",
+      "file": "social_ops/fb_store_media/fb_store_14_tapo_c200.jpg",
+      "handle": "tp-link-pan-tilt-home-security-wi-fi-camera-tl-tapo-c200",
+      "title": "TP-Link Pan/Tilt Home Security Wi-Fi Camera - TL-TAPO C200",
+      "price": 3500,
+      "srcDims": "2048x2048",
+      "outKb": 53
+    },
+    {
+      "key": "fb_store_15_anker_zolo",
+      "file": "social_ops/fb_store_media/fb_store_15_anker_zolo.jpg",
+      "handle": "anker-zolo-10k-22-5w-power-bank-price-in-kenya",
+      "title": "Anker Zolo 10,000mAh 22.5W Power Bank with Built-In USB-C (Black)",
+      "price": 3800,
+      "srcDims": "1000x1150",
+      "outKb": 39
+    },
+    {
+      "key": "fb_store_16_tcl_tv",
+      "file": "social_ops/fb_store_media/fb_store_16_tcl_tv.jpg",
+      "handle": "tcl-43s5k-43-inch-qled-google-tv-price-in-kenya",
+      "title": "TCL 43S5K 43\" QLED Google TV",
+      "price": 29000,
+      "srcDims": "800x800",
+      "outKb": 84
+    },
+    {
+      "key": "fb_store_18_jbl_speaker",
+      "file": "social_ops/fb_store_media/fb_store_18_jbl_speaker.jpg",
+      "handle": "jbl-partybox-on-the-go-price-in-kenya",
+      "title": "JBL PARTYBOX ON THE GO",
+      "price": 57000,
+      "srcDims": "999x593",
+      "outKb": 101
+    },
+    {
+      "key": "fb_store_19_tecno_camon",
+      "file": "social_ops/fb_store_media/fb_store_19_tecno_camon.jpg",
+      "handle": "tecno-camon-30s-6gb-128gb-smartphone",
+      "title": "Tecno Camon 30s – 6GB/128GB Storage, 50MP + 32MP, 5000mAh Battery",
+      "price": 27000,
+      "srcDims": "800x800",
+      "outKb": 76
+    },
+    {
+      "key": "fb_store_20_redmi_note",
+      "file": "social_ops/fb_store_media/fb_store_20_redmi_note.jpg",
+      "handle": "redmi-note-14-6-67-amoled-display-108mp-camera-5-500mah-battery",
+      "title": "Redmi Note 14 – 6GB + 128GB / 8GB + 256GB",
+      "price": 20500,
+      "srcDims": "1600x1600",
+      "outKb": 108
+    }
+  ],
+  "rejected": [
+    {
+      "key": "fb_store_01_samsung_a06",
+      "reason": "HTTP 404"
+    },
+    {
+      "key": "fb_store_02_samsung_a07",
+      "reason": "HTTP 404"
+    },
+    {
+      "key": "fb_store_07_samsung_a26",
+      "reason": "HTTP 404"
+    },
+    {
+      "key": "fb_store_17_hisense_tv",
+      "title": "Hisense 43A6Ken 43\" 4K UHD Smart VIDAA TV",
+      "dims": "680x680",
+      "reason": "below 800px gate"
+    }
+  ]
+}

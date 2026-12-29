@@ -443,6 +443,17 @@
       "uri": "at://did:plc:mqsnvvyrsd6ureshn5vcdo4j/app.bsky.feed.post/3n5s6qap5rn2p",
       "cid": "bafyreifrwomimohbrczmai5dvagua5ktxtzgcrw7x7v2kxsmxjqf5bnr4q",
       "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5s6qap5rn2p"
+    },
+    {
+      "publishedAt": "2026-12-29T08:31:52.046Z",
+      "channel": "facebook",
+      "refCode": "fb-01",
+      "trendAngle": "Under KSh 25,000 Phones in Nairobi (Website Store Cards)",
+      "format": "MULTI_PHOTO",
+      "id": "978433118873411_1530319105911014",
+      "permalink": "https://www.facebook.com/978433118873411_1530319105911014",
+      "firstCommentId": "1530319105911014_2269907093905190",
+      "firstCommentError": null
     }
   ]
 }
