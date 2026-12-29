@@ -72,6 +72,6 @@ jobs:
         run: |
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
-          git add social_ops/state/threads_state.json social_ops/state/publish_log.json
+          git add social_ops/state/threads_state.json social_ops/state/publish_log.json || true
           git diff --staged --quiet || git commit -m "chore(threads): record published post state"
           git push

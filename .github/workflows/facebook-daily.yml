@@ -73,7 +73,7 @@ jobs:
         run: |
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
-          git add social_ops/state/facebook_state.json social_ops/state/publish_log.json social_ops/facebook_override.json
+          git add social_ops/state/facebook_state.json social_ops/state/publish_log.json social_ops/facebook_override.json || true
           if ! git diff --cached --quiet; then
             git commit -m "chore(facebook): log published post state"
             git push
