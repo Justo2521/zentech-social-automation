@@ -16,6 +16,7 @@ const PAUSE_FILE = path.resolve('social_ops/state/PAUSE_YOUTUBE');
 
 const args = process.argv.slice(2);
 const isLive = args.includes('--live');
+const isForce = args.includes('--force');
 const isDryRun = !isLive;
 const dateArg = (args.find(a => a.startsWith('--date=')) || '').split('=')[1] || null;
 const cronSlotArg = (args.find(a => a.startsWith('--cron-slot=')) || '').split('=')[1] || null;
@@ -73,8 +74,8 @@ async function main() {
   const state = loadState();
   const doneSet = new Set(state.publishedIds || []);
 
-  // Prevent double-posting on the same EAT date
-  if (isLive && (state.history || []).some(h => h.dateEat === eatDate)) {
+  // Prevent double-posting on the same EAT date (unless --force)
+  if (isLive && !isForce && (state.history || []).some(h => h.dateEat === eatDate)) {
     console.log(`Already published a YouTube Short for ${eatDate} EAT — skipping.`);
     return;
   }
@@ -98,10 +99,19 @@ async function main() {
     return;
   }
 
-  const absVideo = path.resolve(selected.videoPath);
+  let absVideo = path.resolve(selected.videoPath);
   if (!fs.existsSync(absVideo)) {
-    console.error(`Missing video file for ${selected.id}: ${absVideo}`);
-    process.exit(1);
+    const { getR2Buffer } = await import('./r2_storage.mjs');
+    const r2Key = selected.r2Key || `yt_shorts_media/${path.basename(selected.videoPath)}`;
+    console.log(`Downloading ${r2Key} from Cloudflare R2...`);
+    const buf = await getR2Buffer(r2Key);
+    if (!buf) {
+      console.error(`Missing video file locally and in R2 (${r2Key})`);
+      process.exit(1);
+    }
+    fs.mkdirSync(path.dirname(absVideo), { recursive: true });
+    fs.writeFileSync(absVideo, buf);
+    console.log(`Downloaded ${(buf.length / 1048576).toFixed(2)} MB to ${selected.videoPath}`);
   }
 
   console.log(`=== YOUTUBE SHORTS RUNNER (${isLive ? 'LIVE' : 'DRY-RUN'}) ===`);

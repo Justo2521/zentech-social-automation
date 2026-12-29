@@ -97,6 +97,15 @@ export async function getR2Json(key) {
   return res.json();
 }
 
+export async function getR2Buffer(key) {
+  if (!isR2Configured()) return null;
+  const { url, headers } = signR2Request({ method: 'GET', key });
+  const res = await fetch(url, { method: 'GET', headers });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`R2 GET ${key} failed (${res.status}): ${await res.text()}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
 export async function uploadCarouselToR2(slidePaths, prefix) {
   if (!isR2Configured() || !slidePaths?.length) return [];
   const urls = [];
@@ -124,5 +133,21 @@ export async function loadXTokensFromR2() {
 export async function saveXTokensToR2(tokenObj) {
   if (!isR2Configured()) return false;
   await putR2Object(X_TOKEN_R2_KEY, Buffer.from(JSON.stringify(tokenObj, null, 2)), 'application/json');
+  return true;
+}
+
+const YT_TOKEN_R2_KEY = 'private/youtube_oauth_token.json';
+
+export async function loadYouTubeTokensFromR2() {
+  try {
+    return await getR2Json(YT_TOKEN_R2_KEY);
+  } catch {
+    return null;
+  }
+}
+
+export async function saveYouTubeTokensToR2(tokenObj) {
+  if (!isR2Configured()) return false;
+  await putR2Object(YT_TOKEN_R2_KEY, Buffer.from(JSON.stringify(tokenObj, null, 2)), 'application/json');
   return true;
 }

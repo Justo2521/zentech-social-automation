@@ -1,6 +1,7 @@
 {
   "publishedIds": [
-    "yt-01"
+    "yt-01",
+    "yt-02"
   ],
   "history": [
     {
@@ -11,6 +12,15 @@
       "videoId": "cpRNCjqQQkM",
       "url": "https://youtube.com/shorts/cpRNCjqQQkM",
       "publishedAt": "2026-12-29T10:52:03.515Z"
+    },
+    {
+      "id": "yt-02",
+      "dateEat": "2026-12-29",
+      "week": 1,
+      "pillar": "samsung-flagship",
+      "videoId": "qoZ6TA-d1fY",
+      "url": "https://youtube.com/shorts/qoZ6TA-d1fY",
+      "publishedAt": "2026-12-29T11:26:17.382Z"
     }
   ]
 }

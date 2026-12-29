@@ -903,12 +903,21 @@ export async function publishToYouTubeShorts({ title, description, tags = [], fi
     } else {
       const secretPath = path.resolve('secrets/client_secret_563136987316-7o16u550bif34qlcgohg0ubm1a04ljdv.apps.googleusercontent.com.json');
       const tokenPath = path.resolve('secrets/youtube_oauth_token.json');
-      if (!fs.existsSync(tokenPath)) throw new Error('YouTube OAuth credentials missing (set YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN or secrets/youtube_oauth_token.json)');
-      const rawCreds = JSON.parse(fs.readFileSync(secretPath, 'utf8'));
-      const creds = rawCreds.installed || rawCreds.web;
-      const tokens = JSON.parse(fs.readFileSync(tokenPath, 'utf8'));
-      auth = new OAuth2Client(creds.client_id, creds.client_secret);
-      auth.setCredentials(tokens);
+      if (fs.existsSync(tokenPath) && fs.existsSync(secretPath)) {
+        const rawCreds = JSON.parse(fs.readFileSync(secretPath, 'utf8'));
+        const creds = rawCreds.installed || rawCreds.web;
+        const tokens = JSON.parse(fs.readFileSync(tokenPath, 'utf8'));
+        auth = new OAuth2Client(creds.client_id, creds.client_secret);
+        auth.setCredentials(tokens);
+      } else {
+        const { loadYouTubeTokensFromR2 } = await import('./r2_storage.mjs');
+        const r2Yt = await loadYouTubeTokensFromR2();
+        if (!r2Yt?.client_id || !r2Yt?.client_secret || !r2Yt?.refresh_token) {
+          throw new Error('YouTube OAuth credentials missing (env, local secrets, and R2 all empty)');
+        }
+        auth = new OAuth2Client(r2Yt.client_id, r2Yt.client_secret);
+        auth.setCredentials({ refresh_token: r2Yt.refresh_token });
+      }
     }
     const accessToken = (await auth.getAccessToken()).token;
 
