@@ -1,0 +1,55 @@
+{
+  "experimentStartDate": "2026-12-29",
+  "winningWeekIndex": 0,
+  "publishedIds": [
+    "x-02",
+    "x-06",
+    "x-03"
+  ],
+  "publishedOverrideIds": [],
+  "publishedSlots": {},
+  "history": [
+    {
+      "postId": "x-02",
+      "isOverride": false,
+      "slot": "manual_preview",
+      "eatDate": "2026-12-29",
+      "eatWindow": "manual_preview",
+      "experimentWeek": 1,
+      "type": "real_photo",
+      "pillar": "iphone-focus",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2137803038232330395",
+      "publishedAt": "2026-12-29T06:48:58.437Z"
+    },
+    {
+      "postId": "x-06",
+      "isOverride": false,
+      "slot": "manual_preview",
+      "eatDate": "2026-12-29",
+      "eatWindow": "manual_preview",
+      "experimentWeek": 1,
+      "type": "single_visual",
+      "pillar": "scam-prevention",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2137803061359735178",
+      "publishedAt": "2026-12-29T06:49:03.986Z"
+    },
+    {
+      "postId": "x-03",
+      "isOverride": false,
+      "slot": "manual_preview",
+      "eatDate": "2026-12-29",
+      "eatWindow": "manual_preview",
+      "experimentWeek": 1,
+      "type": "thread",
+      "pillar": "iphone-focus",
+      "tweetCount": 3,
+      "hasLinkReply": false,
+      "rootTweetId": "2137803083971166524",
+      "publishedAt": "2026-12-29T06:49:14.142Z"
+    }
+  ]
+}
