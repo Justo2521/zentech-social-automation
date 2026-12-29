@@ -17,6 +17,7 @@ export const BUFFER_CHANNELS = {
   linkedin: '6b2c398b01be4a856cd002ff', // LinkedIn Personal (Zentech Electronics Kenya)
   tiktok: '6b2bdf5801be4a856cc8e0de',   // TikTok (@zentechelectronicskenya)
   substack: '6b2c3c3001be4a856cd02986', // Substack (Zentech Electronics Kenya)
+  pinterest: '6b339b1eff36e1dda227a4a2', // Pinterest (@Zentechelectronics)
 };
 
 function appendPublishLog(entry) {
@@ -31,11 +32,11 @@ function recordFailure(channel, refCode, errorMsg, payload = {}) {
   return file;
 }
 
-// 1. BUFFER API (LinkedIn Personal, TikTok, Substack)
-export async function publishToBufferChannel({ channel, text, imageUrl, altText, firstComment, refCode, trendAngle, format }, { dryRun = true } = {}) {
+// 1. BUFFER API (LinkedIn Personal, TikTok, Substack, Pinterest)
+export async function publishToBufferChannel({ channel, text, imageUrl, altText, firstComment, pinterestMeta, refCode, trendAngle, format }, { dryRun = true } = {}) {
   const channelId = BUFFER_CHANNELS[channel];
   if (!channelId) return { ok: false, error: `Unknown Buffer channel: ${channel}` };
-  if (dryRun) return { ok: true, dryRun: true, channel, id: `dry_${channel}`, hasFirstComment: Boolean(firstComment) };
+  if (dryRun) return { ok: true, dryRun: true, channel, id: `dry_${channel}`, hasFirstComment: Boolean(firstComment), pinterestMeta: pinterestMeta || null };
 
   try {
     const token = process.env.BUFFER_API_KEY;
@@ -53,15 +54,24 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
     if (channel === 'linkedin' && firstComment) {
       input.metadata = { linkedin: { firstComment } };
     }
+    if (channel === 'pinterest' && pinterestMeta) {
+      input.metadata = {
+        pinterest: {
+          boardServiceId: pinterestMeta.boardServiceId,
+          title: String(pinterestMeta.title || '').slice(0, 100),
+          url: pinterestMeta.url,
+        },
+      };
+    }
 
     const mutation = `mutation CreatePost($input: CreatePostInput!) {
       createPost(input: $input) {
-        ... on PostActionSuccess { post { id status schedulingType } }
+        ... on PostActionSuccess { post { id status schedulingType externalLink } }
         ... on MutationError { message }
       }
     }`;
 
-    const res = await fetch('https://api.buffer.com', {
+    const res = await fetch('https://api.buffer.com/graphql', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
       body: JSON.stringify({ query: mutation, variables: { input } }),
@@ -72,7 +82,7 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
     const errMsg = json?.data?.createPost?.message || json?.errors?.[0]?.message;
     if (!post?.id) throw new Error(errMsg || JSON.stringify(json));
 
-    const entry = { publishedAt: new Date().toISOString(), channel, refCode, trendAngle, format, id: post.id, schedulingType: post.schedulingType };
+    const entry = { publishedAt: new Date().toISOString(), channel, refCode, trendAngle, format, id: post.id, schedulingType: post.schedulingType, externalLink: post.externalLink || null };
     appendPublishLog(entry);
     return { ok: true, entry, needsPhoneTap: post.schedulingType === 'notification' };
   } catch (err) {

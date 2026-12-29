@@ -473,6 +473,78 @@
       "id": "qoZ6TA-d1fY",
       "url": "https://youtube.com/shorts/qoZ6TA-d1fY",
       "firstCommentId": "Ugwg85_Ij4GQ7vt61vZ4AaABAg"
+    },
+    {
+      "publishedAt": "2026-12-29T12:19:06.684Z",
+      "channel": "instagram",
+      "refCode": "ig-01-exuk-iphone-checklist",
+      "trendAngle": "exuk-iphone-buyer-checklist",
+      "format": "carousel-7-dark-editorial",
+      "id": "17979856569188633",
+      "permalink": "https://www.instagram.com/p/DhiD4vuDX-M/",
+      "firstCommentId": "18113916176211913",
+      "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-29T12:47:31.165Z",
+      "channel": "instagram",
+      "refCode": "st-d01-s3",
+      "trendAngle": "battle",
+      "format": "ig-story-9x16",
+      "id": "18019064853005073",
+      "permalink": "https://www.instagram.com/stories/zentechelectronics_kenya/4062841249186256916",
+      "firstCommentId": null,
+      "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-29T12:47:38.787Z",
+      "channel": "facebook_story",
+      "refCode": "st-d01-s3",
+      "trendAngle": "battle",
+      "format": "fb-story-9x16",
+      "id": "28622650394078100",
+      "photoId": "1530506919225566"
+    },
+    {
+      "publishedAt": "2026-12-29T13:00:55.806Z",
+      "channel": "instagram_reel",
+      "refCode": "reel-01",
+      "trendAngle": "fast-cut-real-photo",
+      "format": "ig-reel-9s-9x16",
+      "id": "18018791888761637",
+      "permalink": "https://www.instagram.com/reel/DhiIob6McP4/",
+      "firstCommentId": "18126985720947688",
+      "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-29T13:23:27.193Z",
+      "channel": "pinterest",
+      "refCode": "pin-sample-01",
+      "trendAngle": "evergreen-spec-sheet",
+      "format": "pinterest-spec-sheet",
+      "id": "6b33b44cee76f8b08ef436f7",
+      "schedulingType": "automatic",
+      "externalLink": "https://www.pinterest.com/pin/969681363544126567"
+    },
+    {
+      "publishedAt": "2026-12-29T13:23:33.243Z",
+      "channel": "pinterest",
+      "refCode": "pin-sample-02",
+      "trendAngle": "same-budget-battle",
+      "format": "pinterest-battle",
+      "id": "6b33b4532a68e87cc65502df",
+      "schedulingType": "automatic",
+      "externalLink": "https://www.pinterest.com/pin/969681363544126569"
+    },
+    {
+      "publishedAt": "2026-12-29T13:33:46.387Z",
+      "channel": "pinterest",
+      "refCode": "pin-d01-s3",
+      "trendAngle": "battle",
+      "format": "pinterest-battle",
+      "id": "6b33b6b88c7ad6599fc359b3",
+      "schedulingType": "automatic",
+      "externalLink": "https://www.pinterest.com/pin/969681363544126856"
     }
   ]
 }

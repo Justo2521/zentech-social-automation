@@ -1,0 +1,50 @@
+{
+  "iphones": {
+    "id": "6b33b33183506ddaddbc4888",
+    "serviceId": "969681432209149266",
+    "name": "iPhones in Kenya (New & Ex-UK)",
+    "url": "https://www.pinterest.com/Zentechelectronics/iphones-in-kenya-new--ex-uk"
+  },
+  "comparisons": {
+    "id": "6b33b33583506ddaddbc49eb",
+    "serviceId": "969681432209149267",
+    "name": "Phone Comparisons & Tech Buying Guides Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/phone-comparisons--tech-buying-guides-kenya"
+  },
+  "samsung": {
+    "id": "6b33b568929979eff7404b12",
+    "serviceId": "969681432209149283",
+    "name": "Samsung Phones in Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/samsung-phones-in-kenya"
+  },
+  "budget": {
+    "id": "6b33b56d2a68e87cc6557574",
+    "serviceId": "969681432209149284",
+    "name": "Smartphones Under 30K Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/smartphones-under-30k-kenya"
+  },
+  "lpp": {
+    "id": "6b33b5728c7ad6599fc2ca17",
+    "serviceId": "969681432209149286",
+    "name": "Lipa Pole Pole Phones Nairobi",
+    "url": "https://www.pinterest.com/Zentechelectronics/lipa-pole-pole-phones-nairobi"
+  },
+  "laptops": {
+    "id": "6b33b577929979eff74051b4",
+    "serviceId": "969681432209149287",
+    "name": "Laptops & MacBooks Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/laptops--macbooks-kenya"
+  },
+  "tvs": {
+    "id": "6b33b57e2a68e87cc6557b1c",
+    "serviceId": "969681432209149288",
+    "name": "Smart TVs & Home Audio Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/smart-tvs--home-audio-kenya"
+  },
+  "audio": {
+    "id": "6b33b5832a68e87cc655823a",
+    "serviceId": "969681432209149289",
+    "name": "JBL Speakers & Earbuds Kenya",
+    "url": "https://www.pinterest.com/Zentechelectronics/jbl-speakers--earbuds-kenya"
+  }
+}

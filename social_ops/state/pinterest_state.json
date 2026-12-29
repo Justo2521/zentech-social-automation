@@ -1,0 +1,22 @@
+{
+  "publishedIds": [
+    "pin-d01-s3"
+  ],
+  "publishedSlots": {
+    "2026-12-29_slot3": "pin-d01-s3"
+  },
+  "history": [
+    {
+      "id": "pin-d01-s3",
+      "dateEat": "2026-12-29",
+      "slot": "slot3",
+      "format": "battle",
+      "boardKey": "comparisons",
+      "title": "Apple iPhone XS (Ex-UK) vs Apple iPhone 12 (Ex-UK) in Kenya — Same-Budget Comparison",
+      "destUrl": "https://zentechelectronics.com/collections/iphones?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b33b6b88c7ad6599fc359b3",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544126856",
+      "publishedAt": "2026-12-29T13:33:46.390Z"
+    }
+  ]
+}

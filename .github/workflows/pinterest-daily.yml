@@ -1,0 +1,78 @@
+name: Zentech Pinterest Fresh Pins Engine (5x/Day)
+
+on:
+  schedule:
+    # 5 spaced Nairobi EAT slots: 08:30, 11:30, 14:30, 17:30, 20:30 EAT (UTC = EAT - 3)
+    - cron: '30 5,8,11,14,17 * * *'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Publish live Pin to Pinterest via Buffer? (true/false)'
+        required: false
+        default: 'false'
+      force:
+        description: 'Ignore same-slot guard? (true/false)'
+        required: false
+        default: 'false'
+      slot:
+        description: 'Optional slot override (slot1..slot5)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zentech-pinterest-daily
+  cancel-in-progress: false
+
+jobs:
+  run-pinterest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Materialize .env from secret
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -z "$ENV_FILE" ]; then
+            echo "ERROR: ENV_FILE secret is missing"
+            exit 1
+          fi
+          printf '%s\n' "$ENV_FILE" > .env
+
+      - name: Run Pinterest Fresh Pins Runner
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.live }}" = "true" ]; then
+            ARGS="$ARGS --live"
+          fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ -n "${{ github.event.inputs.slot }}" ]; then
+            ARGS="$ARGS --slot=${{ github.event.inputs.slot }}"
+          fi
+          node scripts/social/run_pinterest_daily.mjs $ARGS
+
+      - name: Commit updated Pinterest state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/pinterest_state.json social_ops/state/publish_log.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(pinterest): update state after Fresh Pin publish"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
