@@ -86,16 +86,38 @@ const CLOSERS = [
   { badge: 'WHATSAPP CONCIERGE', head: 'NEED TODAY\'S LIVE STOCK QUOTE?', sub: 'Send us the exact model & storage on WhatsApp and get a fast reply.' },
 ];
 
+// Build true same-budget battle pairs (within +-25% price range, same category or cross-brand phone rivals)
+function buildClosePairs(pool) {
+  const sorted = [...pool].sort((a, b) => Number(a.price) - Number(b.price));
+  const pairs = [];
+  for (let i = 0; i < sorted.length - 1; i++) {
+    const a = sorted[i];
+    const b = sorted[i + 1];
+    if (a.handle === b.handle) continue;
+    const ratio = Number(b.price) / Number(a.price);
+    if (ratio <= 1.25) pairs.push([a, b]);
+  }
+  return pairs;
+}
+
+const phoneRivals = buildClosePairs([...iphones, ...samsungs, ...androidBudget]);
+const laptopRivals = buildClosePairs(laptops);
+const tvRivals = buildClosePairs(tvs);
+const audioRivals = buildClosePairs(audio);
+const ALL_CLOSE_PAIRS = [];
+const pairPools = [phoneRivals, laptopRivals, tvRivals, audioRivals].filter(p => p.length > 0);
+for (let r = 0; r < 20 && ALL_CLOSE_PAIRS.length < 35; r++) {
+  for (const pp of pairPools) {
+    if (pp[r]) ALL_CLOSE_PAIRS.push(pp[r]);
+  }
+}
+
 const schedule = [];
 for (let day = 1; day <= 30; day++) {
   const pMorning = interleaved[(day - 1) * 2 % interleaved.length];
   const pEvening = interleaved[((day - 1) * 2 + 1) % interleaved.length];
 
-  // Battle pair (same category where possible)
-  const battlePools = [iphones, samsungs, androidBudget, laptops, tvs, audio];
-  const bp = battlePools[(day - 1) % battlePools.length];
-  const bA = bp[(day - 1) % bp.length] || iphones[0];
-  const bB = bp[day % bp.length] || samsungs[0];
+  const [bA, bB] = ALL_CLOSE_PAIRS[(day - 1) % ALL_CLOSE_PAIRS.length] || [iphones[0], samsungs[0]];
 
   const tip = TIPS[(day - 1) % TIPS.length];
   const closer = CLOSERS[(day - 1) % CLOSERS.length];
