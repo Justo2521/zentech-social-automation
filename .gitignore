@@ -11,6 +11,8 @@ node_modules/
 # Generated social media queue / QA images / binaries
 social_ops/queue/
 social_ops/qa_20_flyers/
+social_ops/qa_linkedin_10/
+social_ops/linkedin_60_media/
 social_ops/bin/
 social_ops/remotion/out/
 social_ops/inbox/videos/

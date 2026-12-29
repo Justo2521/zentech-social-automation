@@ -266,6 +266,83 @@
       "trendAngle": "SEASONAL_CALENDAR",
       "format": "GREETING_CARD",
       "id": "18194870473416538"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:12.806Z",
+      "channel": "x",
+      "hasLink": false,
+      "refCode": "ZT-261228-W1-TEST-X",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "X_TEST",
+      "id": "2137542873796981097"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:12.809Z",
+      "channel": "linkedin",
+      "refCode": "ZT-261228-W1-TEST-LI",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "LI_TEST",
+      "id": "6b32658d0abc7691b8d18325",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:15.336Z",
+      "channel": "gbp",
+      "refCode": "ZT-261228-W1-TEST-GBP",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "GBP_TEST",
+      "id": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/3376444793351770100"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:16.369Z",
+      "channel": "youtube",
+      "refCode": "ZT-261228-W1-TEST-YT",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "YT_TEST",
+      "id": "WA1mOx3au34",
+      "url": "https://youtube.com/shorts/WA1mOx3au34"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:16.977Z",
+      "channel": "bluesky",
+      "refCode": "ZT-261228-W1-TEST-BS",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "BSKY_TEST",
+      "id": "3n5qazbnpxq2o",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5qazbnpxq2o"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:19.067Z",
+      "channel": "facebook",
+      "refCode": "ZT-261228-W1-TEST-FB",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "FB_TEST",
+      "id": "978433118873411_1529551905987734"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:19.872Z",
+      "channel": "tiktok",
+      "refCode": "ZT-261228-W1-TEST-TT",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "TT_TEST",
+      "id": "6b32658dceb6a7ba67e78de7",
+      "schedulingType": "automatic"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:25.867Z",
+      "channel": "threads",
+      "refCode": "ZT-261228-W1-TEST-TH",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "THREADS_TEST",
+      "id": "18092216321316569"
+    },
+    {
+      "publishedAt": "2026-12-28T13:35:28.053Z",
+      "channel": "instagram",
+      "refCode": "ZT-261228-W1-TEST-IG",
+      "trendAngle": "SCAM_ANXIETY",
+      "format": "IG_TEST",
+      "id": "18137312017772359"
     }
   ]
 }

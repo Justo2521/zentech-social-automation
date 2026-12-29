@@ -411,6 +411,130 @@ export async function renderLinkedinCheatSheet({ kicker, title, subtitle, steps,
     .toFile(outPath);
 }
 
+// Statistical Horizontal Bar Chart Renderer (1080x1350, median line, green/red bars, source footnote, Zentech handle bar)
+export async function renderStatBarChart({ title, titleAccent = '', subtitle, unit = '%', median = null, higherIsBetter = true, rows = [], sourceNote = '' }, outPath) {
+  const maxVal = Math.max(...rows.map(r => Number(r.value) || 0), 1);
+  const axisMax = Math.ceil(maxVal * 1.15);
+  const chartLeft = 290;
+  const chartWidth = 650;
+  const startY = 275;
+  const rowGap = Math.min(92, Math.floor(820 / Math.max(rows.length, 1)));
+  const barH = Math.min(54, rowGap - 22);
+
+  const medX = median !== null ? Math.round(chartLeft + (median / axisMax) * chartWidth) : null;
+  const barsSvg = rows.map((r, i) => {
+    const y = startY + i * rowGap;
+    const w = Math.max(12, Math.round((Number(r.value) / axisMax) * chartWidth));
+    let color = '#15803D';
+    if (median !== null) {
+      if (Math.abs(r.value - median) < 0.01) color = '#64748B';
+      else if (higherIsBetter) color = r.value >= median ? '#15803D' : '#DC2626';
+      else color = r.value <= median ? '#15803D' : '#DC2626';
+    }
+    return `
+      <rect x="44" y="${y}" width="228" height="${barH}" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <text x="158" y="${y + Math.round(barH / 2) + 8}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">${esc(r.label)}</text>
+      <rect x="${chartLeft}" y="${y}" width="${w}" height="${barH}" rx="8" fill="${color}"/>
+      <text x="${chartLeft + w + 14}" y="${y + Math.round(barH / 2) + 9}" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="900" fill="#0F172A">${esc(String(r.value))}${esc(unit)}</text>
+    `;
+  }).join('');
+
+  const medLineSvg = medX !== null ? `
+    <line x1="${medX}" y1="${startY - 26}" x2="${medX}" y2="${startY + rows.length * rowGap}" stroke="#475569" stroke-width="2.5" stroke-dasharray="6,6"/>
+    <rect x="${medX - 88}" y="${startY - 58}" width="176" height="32" rx="16" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="${medX}" y="${startY - 37}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Median ${esc(String(median))}${esc(unit)}</text>
+  ` : '';
+
+  const legendSvg = median !== null ? `
+    <rect x="240" y="182" width="18" height="18" rx="4" fill="#15803D"/>
+    <text x="266" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">${higherIsBetter ? 'Above median (stronger)' : 'Below median (better)'}</text>
+    <rect x="560" y="182" width="18" height="18" rx="4" fill="#DC2626"/>
+    <text x="586" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">${higherIsBetter ? 'Below median (weaker)' : 'Above median (costlier)'}</text>
+  ` : '';
+
+  const svg = `<svg width="1080" height="1350" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <text x="540" y="90" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" fill="#0F172A">${esc(title)} <tspan fill="#15803D">${esc(titleAccent)}</tspan></text>
+    <line x1="140" y1="112" x2="940" y2="112" stroke="#15803D" stroke-width="4"/>
+    <text x="540" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#475569">${esc(subtitle)}</text>
+    ${legendSvg}
+    ${barsSvg}
+    ${medLineSvg}
+    <text x="540" y="1185" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-style="italic" fill="#64748B">${esc(sourceNote)}</text>
+    <rect x="110" y="1220" width="860" height="48" rx="8" fill="#0F172A"/>
+    <text x="540" y="1251" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#FBBF24">ZENTECHELECTRONICS.COM  ·  WhatsApp: +254 739 238 917</text>
+    <text x="540" y="1308" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Zentech Electronics Kenya  ·  The Bazaar Plaza, Nairobi CBD</text>
+  </svg>`;
+
+  await sharp(Buffer.from(svg)).png().toFile(outPath);
+}
+
+// Editorial 2-Column Decision Matrix / Framework Card (1080x1350, warm paper tone, crisp typography, subtle watermark)
+export async function renderEditorialFrameworkCard({ kicker, title, subtitle, leftHeader, rightHeader, rows = [], takeaway = '', style = 'paper' }, outPath) {
+  const isSlate = style === 'slate';
+  const bg = isSlate ? '#F1F5F9' : '#FAF7F0';
+  const leftBg = isSlate ? '#FEF2F2' : '#FFFFFF';
+  const rightBg = isSlate ? '#F0FDF4' : '#FFFFFF';
+  const leftAccent = '#B91C1C';
+  const rightAccent = '#15803D';
+  const borderCol = isSlate ? '#CBD5E1' : '#D6CFC2';
+
+  const count = Math.min(rows.length, 6);
+  const startY = 300;
+  const rowGap = Math.min(132, Math.floor(780 / Math.max(count, 1)));
+  const cardH = rowGap - 16;
+
+  const rowsSvg = rows.slice(0, 6).map((r, i) => {
+    const y = startY + i * rowGap;
+    return `
+      <rect x="52" y="${y}" width="474" height="${cardH}" rx="14" fill="${leftBg}" stroke="${borderCol}" stroke-width="1.5"/>
+      <text x="74" y="${y + 42}" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">${esc(r.leftTitle)}</text>
+      <text x="74" y="${y + 76}" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#475569">${esc(r.leftSub || '')}</text>
+
+      <rect x="554" y="${y}" width="474" height="${cardH}" rx="14" fill="${rightBg}" stroke="${borderCol}" stroke-width="1.5"/>
+      <text x="576" y="${y + 42}" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">${esc(r.rightTitle)}</text>
+      <text x="576" y="${y + 76}" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#1E293B">${esc(r.rightSub || '')}</text>
+    `;
+  }).join('');
+
+  const svg = `<svg width="1080" height="1350" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1080" height="1350" fill="${bg}"/>
+    <rect x="0" y="0" width="1080" height="12" fill="#0F172A"/>
+    <text x="52" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#B45309" letter-spacing="1.5">${esc(kicker.toUpperCase())}</text>
+    <text x="52" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="900" fill="#0F172A">${esc(title)}</text>
+    <text x="52" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#475569">${esc(subtitle)}</text>
+
+    <rect x="52" y="218" width="474" height="54" rx="12" fill="${leftAccent}"/>
+    <text x="289" y="253" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF">${esc(leftHeader)}</text>
+
+    <rect x="554" y="218" width="474" height="54" rx="12" fill="${rightAccent}"/>
+    <text x="791" y="253" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF">${esc(rightHeader)}</text>
+
+    ${rowsSvg}
+
+    <rect x="52" y="1108" width="976" height="128" rx="16" fill="#0F172A"/>
+    <text x="82" y="1146" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#FBBF24">BOTTOM LINE FOR NAIROBI BUYERS</text>
+    ${(() => {
+      const words = String(takeaway || '').split(/\s+/);
+      let l1 = '', l2 = '';
+      for (const w of words) {
+        if ((l1 + ' ' + w).trim().length <= 68) l1 = (l1 + ' ' + w).trim();
+        else l2 = (l2 + ' ' + w).trim();
+      }
+      return l2
+        ? `<text x="82" y="1182" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">${esc(l1)}</text>
+           <text x="82" y="1212" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">${esc(l2)}</text>`
+        : `<text x="82" y="1192" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">${esc(l1)}</text>`;
+    })()}
+
+    <text x="52" y="1306" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">The Bazaar Plaza, Moi Avenue · Suite 1038</text>
+    <rect x="748" y="1276" width="280" height="38" rx="10" fill="#0F172A" fill-opacity="0.88"/>
+    <text x="888" y="1301" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FBBF24" letter-spacing="0.5">ZENTECHELECTRONICS.COM</text>
+  </svg>`;
+
+  await sharp(Buffer.from(svg)).png().toFile(outPath);
+}
+
 async function stitchContactSheet(imagePaths, outPath, title) {
   const cols = 5;
   const rows = Math.ceil(imagePaths.length / cols);

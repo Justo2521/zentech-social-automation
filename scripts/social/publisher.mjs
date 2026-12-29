@@ -32,10 +32,10 @@ function recordFailure(channel, refCode, errorMsg, payload = {}) {
 }
 
 // 1. BUFFER API (LinkedIn Personal, TikTok, Substack)
-export async function publishToBufferChannel({ channel, text, imageUrl, altText, refCode, trendAngle, format }, { dryRun = true } = {}) {
+export async function publishToBufferChannel({ channel, text, imageUrl, altText, firstComment, refCode, trendAngle, format }, { dryRun = true } = {}) {
   const channelId = BUFFER_CHANNELS[channel];
   if (!channelId) return { ok: false, error: `Unknown Buffer channel: ${channel}` };
-  if (dryRun) return { ok: true, dryRun: true, channel, id: `dry_${channel}` };
+  if (dryRun) return { ok: true, dryRun: true, channel, id: `dry_${channel}`, hasFirstComment: Boolean(firstComment) };
 
   try {
     const token = process.env.BUFFER_API_KEY;
@@ -49,6 +49,9 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
     };
     if (imageUrl) {
       input.assets = [{ image: { url: imageUrl, metadata: { altText: (altText || text).slice(0, 120) } } }];
+    }
+    if (channel === 'linkedin' && firstComment) {
+      input.metadata = { linkedin: { firstComment } };
     }
 
     const mutation = `mutation CreatePost($input: CreatePostInput!) {

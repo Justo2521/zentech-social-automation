@@ -187,10 +187,8 @@ async function main() {
     if (allowXThisWave && item.isIphoneOrSamsung) xIphoneSamsungCount++;
 
     if (wave === 'wave1') {
-      // 08:30 EAT: LinkedIn (Mon-Fri), X #1, Threads #1, Bluesky #1, FB #1, IG Feed (Photo Mode), GBP (Mon/Wed/Fri)
-      if (isWeekday) {
-        tasks.push(publishToBufferChannel({ channel: 'linkedin', text: copy.linkedin, refCode: item.refCode, trendAngle: item.trendAngle, format: 'RUBEN_B2B_TEXT' }, { dryRun: DRY_RUN }));
-      }
+      // 08:30 EAT: LinkedIn #1 (2x/day Ruben cadence), X #1, Threads #1, Bluesky #1, FB #1, IG Feed (Photo Mode), GBP (Mon/Wed/Fri)
+      tasks.push(publishToBufferChannel({ channel: 'linkedin', text: copy.linkedin, refCode: `${item.refCode}-LI1`, trendAngle: item.trendAngle, format: 'RUBEN_LI_SLOT1' }, { dryRun: DRY_RUN }));
       if (allowXThisWave) {
         tasks.push(publishToX({ text: copy.xNoLink, hasLink: false, refCode: `${item.refCode}-X1`, trendAngle: item.trendAngle, format: 'X_WAVE1_NOLINK' }, { dryRun: DRY_RUN }));
       }
@@ -209,7 +207,8 @@ async function main() {
       tasks.push(publishToThreads({ text: copy.threads, imageUrl, refCode: `${item.refCode}-TH2`, trendAngle: item.trendAngle, format: 'THREADS_W2' }, { dryRun: DRY_RUN }));
       tasks.push(publishToBluesky({ text: copy.bluesky, linkDisplay: copy.bskyDisplay, linkUrl: `${copy.storeUrl}?utm_source=bluesky&utm_medium=social`, localImagePath: imgPath, altText: item.title, refCode: `${item.refCode}-BS2`, trendAngle: item.trendAngle, format: 'BSKY_W2' }, { dryRun: DRY_RUN }));
     } else if (wave === 'wave3') {
-      // 19:30 EAT: TikTok (Photo Mode), YouTube Shorts (4x/wk), X #3 (link post once every 3 days)
+      // 19:30 EAT: LinkedIn #2 (2x/day Ruben cadence), TikTok (Photo Mode), YouTube Shorts (4x/wk), X #3 (link post once every 3 days)
+      tasks.push(publishToBufferChannel({ channel: 'linkedin', text: copy.linkedin, refCode: `${item.refCode}-LI2`, trendAngle: item.trendAngle, format: 'RUBEN_LI_SLOT2' }, { dryRun: DRY_RUN }));
       tasks.push(publishToBufferChannel({ channel: 'tiktok', text: copy.tiktok, imageUrl, carouselSlides, altText: item.title, refCode: `${item.refCode}-TT`, trendAngle: item.trendAngle, format: 'TIKTOK_PHOTO_CAROUSEL' }, { dryRun: DRY_RUN }));
       if (isShortsDay) {
         tasks.push(publishToYouTubeShorts({ title: copy.ytTitle, description: copy.ytDesc, localImagePath: imgPath, refCode: `${item.refCode}-YT`, trendAngle: item.trendAngle, format: 'YT_SHORTS_W3' }, { dryRun: DRY_RUN }));
