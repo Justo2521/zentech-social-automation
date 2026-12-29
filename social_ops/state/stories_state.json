@@ -1,0 +1,26 @@
+{
+  "publishedIds": [
+    "st-d01-s3"
+  ],
+  "publishedSlots": {
+    "2026-12-29:slot3": "st-d01-s3"
+  },
+  "history": [
+    {
+      "id": "st-d01-s3",
+      "dateEat": "2026-12-29",
+      "slot": "slot3",
+      "eatTime": "15:30 EAT",
+      "type": "battle",
+      "liveMeta": {
+        "a": "Apple iPhone 16 Pro Max (Ex (KSh 117,000)",
+        "b": "Apple iPhone 15 (Ex (KSh 63,500)"
+      },
+      "igStoryId": "18019064853005073",
+      "igError": null,
+      "fbStoryId": "28622650394078100",
+      "fbError": null,
+      "publishedAt": "2026-12-29T12:47:38.790Z"
+    }
+  ]
+}

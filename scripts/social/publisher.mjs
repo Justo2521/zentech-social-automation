@@ -227,6 +227,61 @@ export async function publishToFacebookPage(
   }
 }
 
+// 2b. FACEBOOK PAGE PHOTO STORY (2-Step: Unpublished Photo -> /{pageId}/photo_stories)
+export async function publishToFacebookStory(
+  { imagePath = null, imageUrl = null, refCode, trendAngle = 'story', format = 'photo-story-9x16' },
+  { dryRun = true } = {}
+) {
+  if (dryRun) {
+    return { ok: true, dryRun: true, channel: 'facebook_story', id: `dry_fb_story_${Date.now()}` };
+  }
+  try {
+    const token = process.env.META_SYSTEM_USER_TOKEN;
+    const pageId = process.env.FB_PAGE_ID;
+    if (!token || !pageId) throw new Error('META_SYSTEM_USER_TOKEN or FB_PAGE_ID missing');
+    if (!imagePath && !imageUrl) throw new Error('Facebook Story requires imagePath or imageUrl');
+
+    const ptRes = await fetch(`https://graph.facebook.com/v22.0/${pageId}?fields=access_token&access_token=${encodeURIComponent(token)}`);
+    const ptData = await ptRes.json();
+    const pageToken = ptData.access_token || token;
+
+    // Step 1: Upload fresh unpublished photo (single-use rule)
+    const up = await uploadFacebookPhoto({
+      pageId,
+      pageToken,
+      filePath: imagePath,
+      imageUrl: imagePath ? null : imageUrl,
+      published: false,
+    });
+
+    // Step 2: Publish as Page Photo Story
+    const stRes = await fetch(`https://graph.facebook.com/v22.0/${pageId}/photo_stories`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ photo_id: up.id, access_token: pageToken }),
+    });
+    const stData = await stRes.json();
+    if (!stData.success && !stData.post_id && !stData.id) {
+      throw new Error(`FB photo_stories failed: ${JSON.stringify(stData)}`);
+    }
+
+    const storyId = stData.post_id || stData.id || up.id;
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'facebook_story',
+      refCode,
+      trendAngle,
+      format,
+      id: storyId,
+      photoId: up.id,
+    };
+    appendPublishLog(entry);
+    return { ok: true, entry };
+  } catch (err) {
+    return { ok: false, error: err.message, failedFile: recordFailure('facebook_story', refCode, err.message) };
+  }
+}
+
 // 3. INSTAGRAM BUSINESS (Direct Permanent Meta System User Token — Single, Carousel, Stories + Auto First Comment)
 async function waitForIgContainer(containerId, token, maxAttempts = 12) {
   for (let i = 0; i < maxAttempts; i++) {

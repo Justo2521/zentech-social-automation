@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "st-d01-s1",
+    "day": 1,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "iphone-16-pro-max-price-in-kenya",
+    "fallbackTitle": "Apple iPhone 16 Pro Max (Ex-UK) – 6.9\" 120Hz Titanium, A18 Pro",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d01-s2",
+    "day": 1,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "SPOT A SWAPPED IPHONE SCREEN IN 10 SECONDS",
+    "points": [
+      "Swipe down Control Center and hold Brightness.",
+      "Missing True Tone usually signals an uncalibrated replacement screen.",
+      "Always test Face ID live at the counter before paying."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d01-s3",
+    "day": 1,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "iphone-16-pro-max-price-in-kenya",
+    "handleB": "apple-iphone-15-price-in-kenya"
+  },
+  {
+    "id": "st-d01-s4",
+    "day": 1,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "samsung-galaxy-s22-plus-6-6-amoled-120hz-pro-camera-128gb",
+    "fallbackTitle": "Samsung Galaxy S22+ – Renewed 128GB",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d01-s5",
+    "day": 1,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d02-s1",
+    "day": 2,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "vivo-y28-8gb-ram-128-gb-rom-256-gb-rom-dual-sim-6000mah-6-64-display-price-in-kenya",
+    "fallbackTitle": "vivo Y28 – 8GB + 128GB / 8GB + 256GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d02-s2",
+    "day": 2,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "DIAL *#0*# ON ANY EX-UK SAMSUNG",
+    "points": [
+      "Opens Samsung's built-in hardware diagnostic menu.",
+      "Test Touch, Red/Green/Blue OLED pixels, Speakers, and Vibration.",
+      "Takes 30 seconds and protects your money at the counter."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d02-s3",
+    "day": 2,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "samsung-galaxy-s23-ultra-512gb-kenya",
+    "handleB": "samsung-galaxy-z-fold-3-7-6-amoled-256gb-s-pen-support"
+  },
+  {
+    "id": "st-d02-s4",
+    "day": 2,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "refurbished-lenovo-x270-core-i5-8gb-ram-256gb-ssd-price-in-kenya",
+    "fallbackTitle": "Lenovo ThinkPad X270 | Core i5 6th & 7th Gen | 8GB RAM + 256GB SSD | 12.5\" Display",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d02-s5",
+    "day": 2,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d03-s1",
+    "day": 3,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "hisense-70a7100f-70-inch-4k-uhd-smart-tv-price-in-kenya",
+    "fallbackTitle": "Hisense 70A7100F 70 inch 4K UHD Smart TV",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d03-s2",
+    "day": 3,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "DON'T TRUST A FAKE 100% BATTERY",
+    "points": [
+      "Some sellers boost worn iPhone batteries to read 100%.",
+      "An honest 86%–90% original Apple cell outlasts a boosted cell.",
+      "Use the camera for 5 minutes to watch for sudden % drops."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d03-s3",
+    "day": 3,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "redmi-pad-se-64gb-128gb-8-7-display-price-in-kenya",
+    "handleB": "redmi-buds-6-pro-earbuds"
+  },
+  {
+    "id": "st-d03-s4",
+    "day": 3,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "jbl-bar-3-1-450w-4k-ultra-hd-soundbar-with-wireless-subwoofer",
+    "fallbackTitle": "JBL Bar 3.1 450W 4K Ultra HD Soundbar With Wireless Subwoofer",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d03-s5",
+    "day": 3,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d04-s1",
+    "day": 4,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "huawei-fast-charge-usb-c-power-bank-20000mah-cp22qc",
+    "fallbackTitle": "Huawei Fast Charge USB-C Power Bank, 20000mAh – CP22QC",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d04-s2",
+    "day": 4,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "CHECK CARRIER LOCK BEFORE PAYING",
+    "points": [
+      "Open Settings > General > About > Carrier Lock.",
+      "It must say \"No SIM restrictions\" for Safaricom & Airtel.",
+      "Never buy a chip-unlocked phone that breaks after iOS updates."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d04-s3",
+    "day": 4,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "lenovo-thinkpad-t470-intel-core-i5-7th-gen-8gb-ram-500gb-hdd-14-inches-price-in-kenya",
+    "handleB": "hp-elitebook-840-g7-16gb-ram-512gb-ssd-intel-core-i5-10th-gen-14-fhd-display-bluetooth-webcam-price-in-kenya"
+  },
+  {
+    "id": "st-d04-s4",
+    "day": 4,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "apple-iphone-15-price-in-kenya",
+    "fallbackTitle": "Apple iPhone 15 (Ex-UK) – 6.1\" Dynamic Island, 48MP, USB-C, A16",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d04-s5",
+    "day": 4,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d05-s1",
+    "day": 5,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "samsung-galaxy-s23-ultra-512gb-kenya",
+    "fallbackTitle": "Samsung Galaxy S23 Ultra – Renewed 256 / 512GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d05-s2",
+    "day": 5,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "WHY CHEAP CHARGERS KILL BATTERIES",
+    "points": [
+      "KSh 500 adapters skip voltage regulation circuits.",
+      "Heat spikes drop Battery Health fast during KPLC surges.",
+      "Use a genuine 20W–30W USB-PD or 25W–45W PPS brick."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d05-s3",
+    "day": 5,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "tcl-43v6d-43-inch-4k-hdr-google-tv-price-in-kenya",
+    "handleB": "tcl-50v6d-50-inch-4k-hdr-google-tv-price-in-kenya"
+  },
+  {
+    "id": "st-d05-s4",
+    "day": 5,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "vivo-v30-5g-12gb-ram-256gb-rom-5000mah-6-78-dual-sim-price-in-kenya",
+    "fallbackTitle": "Vivo V30 5G | 12GB RAM + 256GB ROM | 5000mAh- 6.78'' | (Dual SIM)",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d05-s5",
+    "day": 5,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d06-s1",
+    "day": 6,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "lenovo-refurbished-t460s-14-intel-i5-6th-gen-8gb-ram-256gb-ssd-price-in-kenya",
+    "fallbackTitle": "Lenovo ThinkPad T460s | Intel Core i5 6th Gen | 8GB RAM + 256GB SSD | 14\" Display",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d06-s2",
+    "day": 6,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "43\" VS 50\" TV: MEASURE YOUR ROOM",
+    "points": [
+      "43-inch fits 1.5m to 2.1m couch distance (bedsitters & 1BR).",
+      "50-inch shines at 2.0m to 2.6m (standard 2BR lounges).",
+      "Always pair a Smart TV with a voltage guard against KPLC spikes."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d06-s3",
+    "day": 6,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "jbl-partybox-310-high-power-portable-wireless-bluetooth-party-speaker-price-in-kenya",
+    "handleB": "jbl-partybox-110-price-in-kenya"
+  },
+  {
+    "id": "st-d06-s4",
+    "day": 6,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "lg-4k-uhd-43-43uq75006-uq75-series-magic-remote-price-in-kenya",
+    "fallbackTitle": "LG 4K UHD 43\"-43UQ75006 | UQ75 Series | Magic Remote",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d06-s5",
+    "day": 6,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d07-s1",
+    "day": 7,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "jbl-soundbar-9-1-detachable-price-in-kenya",
+    "fallbackTitle": "JBL SOUNDBAR 9.1 DETACHABLE",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d07-s2",
+    "day": 7,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "NEVER BUY A CAMPUS LAPTOP WITH AN HDD",
+    "points": [
+      "Mechanical hard drives freeze during Chrome, Zoom, and Word.",
+      "Insist on at least a 256GB NVMe or SATA SSD.",
+      "SSDs boot in 12 seconds and survive backpack bumps."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d07-s3",
+    "day": 7,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "apple-iphone-16-plus",
+    "handleB": "apple-iphone-16-pro"
+  },
+  {
+    "id": "st-d07-s4",
+    "day": 7,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "logitech-usb-stereo-headset-h340-for-windows-and-mac",
+    "fallbackTitle": "Logitech H340 Wired USB Stereo Headset with Noise-Cancelling Mic",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d07-s5",
+    "day": 7,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d08-s1",
+    "day": 8,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "apple-iphone-15-plus-price-in-kenya",
+    "fallbackTitle": "Apple iPhone 15 Plus (Ex-UK) – 6.7\" Dynamic Island, 48MP, USB-C",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d08-s2",
+    "day": 8,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "8GB VS 16GB RAM FOR KENYAN STUDENTS",
+    "points": [
+      "8GB RAM handles Office, browsing, and online lectures smoothly.",
+      "Choose 16GB RAM for coding, AutoCAD, or Premiere editing.",
+      "ThinkPad & EliteBook business laptops allow easy RAM upgrades."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d08-s3",
+    "day": 8,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "samsung-galaxy-s24-6-2-dynamic-amoled-exynos-2400-8gb-ram-256gb-storage",
+    "handleB": "samsung-galaxy-s24-6-7-qhd-amoled-12gb-ram-256gb-storage-pro-grade-ai"
+  },
+  {
+    "id": "st-d08-s4",
+    "day": 8,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "samsung-galaxy-z-fold-3-7-6-amoled-256gb-s-pen-support",
+    "fallbackTitle": "Samsung Galaxy Z Fold3 256GB – 7.6″ 120Hz AMOLED, S Pen Support",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d08-s5",
+    "day": 8,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d09-s1",
+    "day": 9,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "redmi-pad-se-64gb-128gb-8-7-display-price-in-kenya",
+    "fallbackTitle": "Redmi Pad SE 8.7\" 4G – 4GB + 64GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d09-s2",
+    "day": 9,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "KEEP WI-FI ALIVE DURING KPLC OUTAGES",
+    "points": [
+      "Safaricom Home Fibre & Zuku routers only draw 12V.",
+      "A Mini UPS prevents router reboots during Zoom calls.",
+      "Pair with a 20,000mAh USB-C power bank for your phone."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d09-s3",
+    "day": 9,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "oppo-a38-4-64gb-6-56-display-5000mah-dual-camera",
+    "handleB": "oppo-a3-8-256gb-6-7-amoled-5000mah-50mp-camera"
+  },
+  {
+    "id": "st-d09-s4",
+    "day": 9,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "lenovo-thinkpad-t440s-core-i5-processor-8gb-ram-256-gb-ssd-14-1-inch-win-10-refurbished",
+    "fallbackTitle": "Lenovo ThinkPad T440s | 4th Gen Intel Core i5 | 8GB RAM + 256GB SSD | 14.0\" Display",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d09-s5",
+    "day": 9,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d10-s1",
+    "day": 10,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "samsung-f32u874vn-32-inch-4k-uhd-monitor-kenya",
+    "fallbackTitle": "Samsung F32U874VN 32-Inch 4K UHD Thunderbolt 3 Business Monitor",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d10-s2",
+    "day": 10,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "SPOT A FAKE 20,000mAh POWER BANK",
+    "points": [
+      "Real 20,000mAh cells have noticeable weight — feather-light banks are fake.",
+      "Check actual watt output (15W–22.5W+ fast charge).",
+      "Stick to verified brands like Anker, Huawei, and Oraimo."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d10-s3",
+    "day": 10,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "hp-elitebook-1030-g2-core-i5-8gb-ram-256gb-price-in-kenya",
+    "handleB": "hp-elitebook-1040-g7-pc-intel-core-i7-10th-gen-16gb-ram-512gb-ssd-x360-14-fhd-ips-touchscreen-price-in-kenya"
+  },
+  {
+    "id": "st-d10-s4",
+    "day": 10,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "jbl-soundbar-2-1-deep-bass-price-in-kenya",
+    "fallbackTitle": "JBL SOUNDBAR 2.1 DEEP BASS",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d10-s5",
+    "day": 10,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d11-s1",
+    "day": 11,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "huawei-mediapad-t3-10-2gb-32gb-price-in-kenya",
+    "fallbackTitle": "HUAWEI MEDIAPAD T3 – 10-inch – 2GB – 32GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d11-s2",
+    "day": 11,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "128GB VS 256GB STORAGE IN 2026",
+    "points": [
+      "System files + active Kenyan WhatsApp groups eat 40GB+ fast.",
+      "4K 60fps video uses ~400MB every single minute.",
+      "Pick 256GB if you shoot content or keep phones 2–3+ years."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d11-s3",
+    "day": 11,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "tcl-65p8l-65-inch-qd-mini-led-144hz-google-tv-price-in-kenya",
+    "handleB": "tcl-75v6d-75-inch-4k-hdr-google-tv-price-in-kenya"
+  },
+  {
+    "id": "st-d11-s4",
+    "day": 11,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "apple-iphone-15-pro",
+    "fallbackTitle": "Apple iPhone 15 Pro (Ex-UK) – 6.1\" Titanium, A17 Pro, USB-C 10Gbps",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d11-s5",
+    "day": 11,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d12-s1",
+    "day": 12,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "samsung-galaxy-z-fold-4-7-6-amoled-256gb-s-pen-support",
+    "fallbackTitle": "Ex uk Samsung Galaxy Z Fold 4 – 7.6\" AMOLED, 256GB, S Pen Support",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d12-s2",
+    "day": 12,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "PARTS & SERVICE HISTORY ON IPHONE",
+    "points": [
+      "Go to Settings > General > About on iOS 15.2+.",
+      "Watch for \"Unknown Part\" alerts on Display, Battery, or Camera.",
+      "Test 0.5x ultrawide, 1x, and telephoto focus on distant text."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d12-s3",
+    "day": 12,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "products-jbl-charge-5-portable-bluetooth-speaker",
+    "handleB": "jbl-partybox-300-high-power-portable-wireless-bluetooth-party-speaker-price-in-kenya"
+  },
+  {
+    "id": "st-d12-s4",
+    "day": 12,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "redmi-buds-6-pro-earbuds",
+    "fallbackTitle": "Redmi Buds 6 Pro Earbuds",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d12-s5",
+    "day": 12,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d13-s1",
+    "day": 13,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "lenovo-thinkpad-t470-intel-core-i5-7th-gen-8gb-ram-500gb-hdd-14-inches-price-in-kenya",
+    "fallbackTitle": "Lenovo ThinkPad T470s 14\" FHD Laptop, Intel Core i5/i7, 8GB RAM, 256GB SSD",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d13-s2",
+    "day": 13,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "WHY YOUR OFFICE UPS DIES IN 2 MINUTES",
+    "points": [
+      "Most 650VA–1000VA UPS units use a single 12V 7Ah or 9Ah battery.",
+      "Heat wears AGM batteries out after 18–24 months.",
+      "Swapping the internal battery restores full runtime cheaply."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d13-s3",
+    "day": 13,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "apple-iphone-13-mini",
+    "handleB": "apple-iphone-13-pro"
+  },
+  {
+    "id": "st-d13-s4",
+    "day": 13,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "tcl-43s5k-43-inch-qled-google-tv-price-in-kenya",
+    "fallbackTitle": "TCL 43S5K 43\" QLED Google TV",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d13-s5",
+    "day": 13,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d14-s1",
+    "day": 14,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "jbl-partybox-on-the-go-price-in-kenya",
+    "fallbackTitle": "JBL PARTYBOX ON THE GO",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d14-s2",
+    "day": 14,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "SOUNDBAR VS TALLBOY IN APARTMENTS",
+    "points": [
+      "Soundbars deliver clear dialogue & deep bass without room-wide wires.",
+      "Connect via HDMI ARC so one TV remote controls volume.",
+      "No drilling walls in a Nairobi rental apartment."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d14-s3",
+    "day": 14,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "samsung-a25-6-128gb-5g-120hz-display-50mp-camera",
+    "handleB": "samsung-galaxy-a55-8-256gb-5g-120hz-display-50mp-camera"
+  },
+  {
+    "id": "st-d14-s4",
+    "day": 14,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "huawei-matepad-t8-tablet-3gb-32gb-price-in-kenya",
+    "fallbackTitle": "HUAWEI MATEPAD T8 TABLET 3GB/32GB",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d14-s5",
+    "day": 14,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d15-s1",
+    "day": 15,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "apple-iphone-15-pro-max",
+    "fallbackTitle": "Apple iPhone 15 Pro Max (Ex-UK) – 6.7\" Titanium, A17 Pro, 5x Zoom",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d15-s2",
+    "day": 15,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "QLED VS STANDARD 4K LED TVS",
+    "points": [
+      "QLED panels push brighter colors in sunlit Nairobi living rooms.",
+      "Standard 4K LED is great for evening movie watching on a budget.",
+      "Google TV built-in gives you Netflix, YouTube & Showmax natively."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d15-s3",
+    "day": 15,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "oppo-pad-neo-8gb-128gb-11-4-90hz-display-big-battery",
+    "handleB": "tecno-pop-9-4gb-128gb-6-67-display-5000mah-battery"
+  },
+  {
+    "id": "st-d15-s4",
+    "day": 15,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support",
+    "fallbackTitle": "Ex Uk Samsung Galaxy Z Fold 5 512GB – 7.6″ 120Hz AMOLED, S Pen Ready",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d15-s5",
+    "day": 15,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d16-s1",
+    "day": 16,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "redmi-watch-5-active",
+    "fallbackTitle": "Redmi Watch 5 Active",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d16-s2",
+    "day": 16,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "CHECK MDM LOCKS ON EX-UK DEVICES",
+    "points": [
+      "Open Settings > General > VPN & Device Management.",
+      "It must be completely empty — no corporate remote profiles.",
+      "Test this live at the counter before completing M-Pesa payment."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d16-s3",
+    "day": 16,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "refurbished-lenovo-x270-core-i5-8gb-ram-256gb-ssd-price-in-kenya",
+    "handleB": "lenovo-refurbished-t460s-14-intel-i5-6th-gen-8gb-ram-256gb-ssd-price-in-kenya"
+  },
+  {
+    "id": "st-d16-s4",
+    "day": 16,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "hp-elitebook-840-g7-16gb-ram-512gb-ssd-intel-core-i5-10th-gen-14-fhd-display-bluetooth-webcam-price-in-kenya",
+    "fallbackTitle": "HP EliteBook 840 G7 | 10th Gen | 14\" FHD Display | Bluetooth | Webcam",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d16-s5",
+    "day": 16,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d17-s1",
+    "day": 17,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "tcl-43v6d-43-inch-4k-hdr-google-tv-price-in-kenya",
+    "fallbackTitle": "TCL 43V6D 43\" 4K HDR Google TV",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d17-s2",
+    "day": 17,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "WHY BUSINESS LAPTOPS OUTLAST BUDGET NEW",
+    "points": [
+      "ThinkPads & EliteBooks use metal hinges and spill-resistant keyboards.",
+      "Cheap new Celeron laptops slow down within months.",
+      "Inspect keyboard, ports, and battery live at our Moi Avenue counter."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d17-s3",
+    "day": 17,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "tcl-43v6d-43-inch-4k-hdr-google-tv-price-in-kenya",
+    "handleB": "tcl-50v6d-50-inch-4k-hdr-google-tv-price-in-kenya"
+  },
+  {
+    "id": "st-d17-s4",
+    "day": 17,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "jbl-partybox-710-price-in-kenya",
+    "fallbackTitle": "JBL PARTYBOX 710",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d17-s5",
+    "day": 17,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d18-s1",
+    "day": 18,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "huawei-matepad-t10s-4gb-64gb-price-in-kenya",
+    "fallbackTitle": "HUAWEI MATEPAD T10S (4GB/64GB)",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d18-s2",
+    "day": 18,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "PROTECT YOUR PHONE IN NAIROBI RAIN",
+    "points": [
+      "IP67/IP68 water resistance weakens over time on older seals.",
+      "Never charge a phone while the USB-C port is damp.",
+      "Let it dry naturally — skip hair dryers and rice myths."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d18-s3",
+    "day": 18,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "jbl-soundbar-2-1-deep-bass-price-in-kenya",
+    "handleB": "jbl-partybox-on-the-go-price-in-kenya"
+  },
+  {
+    "id": "st-d18-s4",
+    "day": 18,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "apple-iphone-16",
+    "fallbackTitle": "Apple iPhone 16 (Ex-UK) – 6.1\" OLED, A18, 8GB RAM, Camera Control",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d18-s5",
+    "day": 18,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d19-s1",
+    "day": 19,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "samsung-galaxy-s22-ultra-6-8-amoled-108mp-camera-s-pen",
+    "fallbackTitle": "Samsung Galaxy S22 Ultra – Renewed 128 / 256 / 512GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d19-s2",
+    "day": 19,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "OPTIMIZE IPHONE BATTERY LIFESPAN",
+    "points": [
+      "Turn on Optimized Battery Charging in Battery Health settings.",
+      "Avoid draining your lithium battery to 0% every night.",
+      "Keep charge between 20% and 85% for maximum cycle life."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d19-s3",
+    "day": 19,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "apple-iphone-17-256gb-oled-a19-dual-cameras",
+    "handleB": "products-iphone-17-pro-kenya"
+  },
+  {
+    "id": "st-d19-s4",
+    "day": 19,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "tecno-camon-30s-6gb-128gb-smartphone",
+    "fallbackTitle": "Tecno Camon 30s – 6GB/128GB Storage, 50MP + 32MP, 5000mAh Battery",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d19-s5",
+    "day": 19,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d20-s1",
+    "day": 20,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "hp-elitebook-840-g3-intel-core-i5-i7-6th-gen-8gb-ram-256gb-ssd-14-inches-fhd-displaytouch-non-touch-price-in-kenya-i5-touch",
+    "fallbackTitle": "Hp Elitebook 840 G3, Intel Core i5 -6th Gen, 8GB RAM, 256GB SSD, 14 Inches FHD Display",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d20-s2",
+    "day": 20,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "SAMSUNG GALAXY AI QUICK WIN",
+    "points": [
+      "Circle to Search finds any product or text on screen instantly.",
+      "Live Translate & Note Assist speed up daily business work.",
+      "Available across Galaxy S23, S24, and S25 series."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d20-s3",
+    "day": 20,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "samsung-galaxy-a56-8gb-256gb-50mp-5000mah-kenya",
+    "handleB": "samsung-galaxy-s22-plus-6-6-amoled-120hz-pro-camera-128gb"
+  },
+  {
+    "id": "st-d20-s4",
+    "day": 20,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "tcl-50v6d-50-inch-4k-hdr-google-tv-price-in-kenya",
+    "fallbackTitle": "TCL 50V6D 50\" 4K HDR Google TV",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d20-s5",
+    "day": 20,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d21-s1",
+    "day": 21,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "jbl-partybox-310-high-power-portable-wireless-bluetooth-party-speaker-price-in-kenya",
+    "fallbackTitle": "JBL PartyBox 310 – High Power Portable Wireless Bluetooth Party Speaker",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d21-s2",
+    "day": 21,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "USB-C CABLES ARE NOT ALL EQUAL",
+    "points": [
+      "Cheap cables cap charging at 5W–10W even with a fast brick.",
+      "Look for 60W–100W E-Marker rated USB-C cables for laptops & phones.",
+      "One good PD cable charges your phone, tablet, and power bank."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d21-s3",
+    "day": 21,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "vivo-y28-8gb-ram-128-gb-rom-256-gb-rom-dual-sim-6000mah-6-64-display-price-in-kenya",
+    "handleB": "vivo-v30-5g-12gb-ram-256gb-rom-5000mah-6-78-dual-sim-price-in-kenya"
+  },
+  {
+    "id": "st-d21-s4",
+    "day": 21,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "huawei-matepad-t10s-3gb-32gb-price-in-kenya",
+    "fallbackTitle": "HUAWEI MATEPAD T10S (3GB/32GB)",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d21-s5",
+    "day": 21,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d22-s1",
+    "day": 22,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "apple-iphone-16-plus",
+    "fallbackTitle": "Apple iPhone 16 Plus (Ex-UK) – 6.7\" OLED, A18, Camera Control, 5G",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d22-s2",
+    "day": 22,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "TEST MICROPHONES BEFORE BUYING A PHONE",
+    "points": [
+      "Record a 5-second Voice Memo and play it back at full volume.",
+      "Record a quick front-camera video to test the top mic too.",
+      "Takes 15 seconds and prevents painful post-purchase regrets."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d22-s3",
+    "day": 22,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "hp-840-g1-4th-generation-core-i5-8gb-ram-256gb-ssd-14-inches-display-price-in-kenya",
+    "handleB": "hp-440-g6-7th-generation-core-i5-8gb-ram-256gb-ssd-14-inches-display-price-in-kenya"
+  },
+  {
+    "id": "st-d22-s4",
+    "day": 22,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "samsung-galaxy-s24-fe-6-7-amoled-exynos-2400e-ai-features",
+    "fallbackTitle": "Samsung Galaxy S24 FE – 6.7\" 120Hz Dynamic AMOLED 2X, Exynos 2400e, 50MP OIS 3x Telephoto, Galaxy AI (Cash & Lipa Pole Pole)",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d22-s5",
+    "day": 22,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d23-s1",
+    "day": 23,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "infinix-hot-50i-4g-6gb-ram-128gb-storage",
+    "fallbackTitle": "Infinix Hot 50i – 6.7\" 120Hz Display, 6GB/128GB Storage, 5000mAh Battery",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d23-s2",
+    "day": 23,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "5G IN KENYA: WHEN IT MATTERS",
+    "points": [
+      "Safaricom & Airtel 5G shine in Nairobi CBD, Westlands & Kilimani.",
+      "4G+ is still plenty for WhatsApp, YouTube, and M-Pesa everywhere else.",
+      "Buy for battery, camera, and storage first — 5G is a bonus."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d23-s3",
+    "day": 23,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "tcl-65p8l-65-inch-qd-mini-led-144hz-google-tv-price-in-kenya",
+    "handleB": "tcl-75v6d-75-inch-4k-hdr-google-tv-price-in-kenya"
+  },
+  {
+    "id": "st-d23-s4",
+    "day": 23,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "hp-840-g1-4th-generation-core-i5-8gb-ram-256gb-ssd-14-inches-display-price-in-kenya",
+    "fallbackTitle": "HP EliteBook 840 G1 Core i5 14″ HD — 4th Generation Business Laptop",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d23-s5",
+    "day": 23,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d24-s1",
+    "day": 24,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "tcl-50t6d-50-inch-4k-qled-google-tv-price-in-kenya",
+    "fallbackTitle": "TCL 50T6D 50\" 4K QLED Google TV",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d24-s2",
+    "day": 24,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "CHOOSING A JBL PARTYBOX SIZE",
+    "points": [
+      "PartyBox On The Go / 110 fit apartments and Naivasha road trips.",
+      "PartyBox 310 / 710 bring wheels and chest-thumping outdoor bass.",
+      "Match speaker wattage to your actual room or compound size."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d24-s3",
+    "day": 24,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "jbl-partybox-100-price-in-kenya",
+    "handleB": "jbl-go-3-price-in-kenya"
+  },
+  {
+    "id": "st-d24-s4",
+    "day": 24,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "jbl-partybox-110-price-in-kenya",
+    "fallbackTitle": "JBL PARTYBOX 110",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d24-s5",
+    "day": 24,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d25-s1",
+    "day": 25,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "huawei-enjoy-10s-6gb-64gb-price-in-kenya",
+    "fallbackTitle": "HUAWEI ENJOY 10S – 6GB – 64GB",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d25-s2",
+    "day": 25,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "WIRELESS MOUSE = FASTER WORKDAY",
+    "points": [
+      "A full-size Logitech wireless mouse beats laptop trackpads on Excel.",
+      "Runs up to 12–18 months on a single AA battery.",
+      "One of the highest-ROI desk upgrades under KSh 2,500."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d25-s3",
+    "day": 25,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "apple-iphone-15-pro-max",
+    "handleB": "apple-iphone-16"
+  },
+  {
+    "id": "st-d25-s4",
+    "day": 25,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "apple-iphone-16-pro",
+    "fallbackTitle": "Apple iPhone 16 Pro (Ex-UK) – 6.3\" 120Hz Titanium, A18 Pro, 5x Zoom",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d25-s5",
+    "day": 25,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d26-s1",
+    "day": 26,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "samsung-galaxy-s24-6-2-dynamic-amoled-exynos-2400-8gb-ram-256gb-storage",
+    "fallbackTitle": "Samsung Galaxy S24 – 6.2″ 120Hz AMOLED, 50MP Triple Camera",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d26-s2",
+    "day": 26,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "SMART WI-FI CCTV FOR APARTMENTS",
+    "points": [
+      "Indoor pan-tilt cameras plug into a normal wall socket — zero drilling.",
+      "View live footage and motion alerts from your phone anywhere.",
+      "Add a high-endurance microSD card for 24/7 local recording."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d26-s3",
+    "day": 26,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "samsung-galaxy-s22-ultra-6-8-amoled-108mp-camera-s-pen",
+    "handleB": "samsung-galaxy-s24-fe-6-7-amoled-exynos-2400e-ai-features"
+  },
+  {
+    "id": "st-d26-s4",
+    "day": 26,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "xiaomi-redmi-a3x-3gbram-64gb-rom",
+    "fallbackTitle": "Redmi A3x – 6.71\" 90Hz, 3GB/64GB, 5000mAh",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d26-s5",
+    "day": 26,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "LIPA POLE POLE NAIROBI",
+    "headline": "UPGRADE YOUR PHONE TOMORROW",
+    "subline": "Flexible smartphone installments on eligible iPhone, Samsung, Redmi, Infinix & Tecno models.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d27-s1",
+    "day": 27,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "hp-440-g6-7th-generation-core-i5-8gb-ram-256gb-ssd-14-inches-display-price-in-kenya",
+    "fallbackTitle": "HP ProBook 440 G6 14\" Intel Core i5 8th Gen 8GB RAM 256GB SSD",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d27-s2",
+    "day": 27,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "HOW TRADE-IN WORKS AT ZENTECH",
+    "points": [
+      "Applies to qualifying working iPhone and Samsung smartphones.",
+      "Bring your current phone to Moi Avenue for instant counter valuation.",
+      "Apply the value directly toward your upgrade the same day."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d27-s3",
+    "day": 27,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "infinix-hot-50i-4g-6gb-ram-128gb-storage",
+    "handleB": "xiaomi-redmi-a3x-3gbram-64gb-rom"
+  },
+  {
+    "id": "st-d27-s4",
+    "day": 27,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "tcl-55v6d-55-inch-4k-hdr-google-tv-price-in-kenya",
+    "fallbackTitle": "TCL 55V6D 55\" 4K HDR Google TV",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d27-s5",
+    "day": 27,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NAIROBI TRADE-IN",
+    "headline": "TRADE IN YOUR IPHONE OR SAMSUNG",
+    "subline": "Walk into The Bazaar Plaza for instant counter valuation and same-day upgrade.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d28-s1",
+    "day": 28,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "jbl-partybox-1000-price-in-kenya",
+    "fallbackTitle": "JBL PARTYBOX 1000",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d28-s2",
+    "day": 28,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "LIPA POLE POLE SMARTPHONE CHECKLIST",
+    "points": [
+      "Carry your original Kenyan National ID.",
+      "Use an active Safaricom M-Pesa line in your own name.",
+      "WhatsApp +254 739 238 917 with your model for today's deposit quote."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d28-s3",
+    "day": 28,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "hp-elitebook-840-g6-14-notebook-1920-x-1080-core-i7-i7-8665u-16-gb-ram-512-gb-ssd-price-in-kenya",
+    "handleB": "hp-elite-book-820-g4-intel-core-i5-7th-gen-8gb-ram-256gb-ssd-touch-non-touch-12-5-display-price-in-kenya"
+  },
+  {
+    "id": "st-d28-s4",
+    "day": 28,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "anker-powercore-20-000-mah-powerbank-anker-325-price-in-kenya",
+    "fallbackTitle": "ANKER POWERCORE 20,000 mAh POWERBANK – (ANKER 325)",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d28-s5",
+    "day": 28,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "SAME-DAY DISPATCH",
+    "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE",
+    "subline": "Trusted courier dispatch to Mombasa, Kisumu, Nakuru, Eldoret & across Kenya.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d29-s1",
+    "day": 29,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "iphone-14",
+    "fallbackTitle": "Apple iPhone 14 (Ex-UK) – 6.1\" OLED, A15 Bionic 5-Core GPU, 5G",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d29-s2",
+    "day": 29,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "AVOID OVERHEATING IN NAIROBI TRAFFIC",
+    "points": [
+      "Never leave your phone on a car dashboard in direct afternoon sun.",
+      "Direct heat accelerates OLED burn-in and battery swelling.",
+      "Use an AC-vent mount during long Mombasa Road or Waiyaki Way drives."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d29-s3",
+    "day": 29,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "tcl-43v6d-43-inch-4k-hdr-google-tv-price-in-kenya",
+    "handleB": "tcl-50v6d-50-inch-4k-hdr-google-tv-price-in-kenya"
+  },
+  {
+    "id": "st-d29-s4",
+    "day": 29,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "samsung-galaxy-s24-6-7-qhd-amoled-12gb-ram-256gb-storage-pro-grade-ai",
+    "fallbackTitle": "Ex uk Samsung Galaxy S24+ (12/256GB) – 6.7″ QHD+ 120Hz, 50MP Triple, 4900mAh Battery",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d29-s5",
+    "day": 29,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "NO GUESSWORK",
+    "headline": "INSPECT & TEST LIVE BEFORE YOU PAY",
+    "subline": "Visit our Moi Avenue counter tomorrow — zero pressure, honest specs.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  },
+  {
+    "id": "st-d30-s1",
+    "day": 30,
+    "slot": "slot1",
+    "eatTime": "08:30 EAT",
+    "type": "spotlight",
+    "badge": "MORNING STOCK SPOTLIGHT",
+    "handle": "oppo-a38-4-64gb-6-56-display-5000mah-dual-camera",
+    "fallbackTitle": "OPPO A38 4/64GB | 6.56\" 90Hz, 50MP Camera, 5000mAh, 33W Fast",
+    "ctaText": "DM US OR TAP LINK IN BIO TO ORDER"
+  },
+  {
+    "id": "st-d30-s2",
+    "day": 30,
+    "slot": "slot2",
+    "eatTime": "12:00 EAT",
+    "type": "tip",
+    "badge": "NAIROBI TECH TIP",
+    "headline": "TEST EVERY PORT ON AN EX-UK LAPTOP",
+    "points": [
+      "Plug in a USB drive, charger, and headphones at the counter.",
+      "Check Wi-Fi speed and webcam clarity in Camera app.",
+      "We encourage full live counter testing at The Bazaar Plaza."
+    ],
+    "footerNote": "SCREENSHOT OR TAP BACK TO SAVE THIS TIP"
+  },
+  {
+    "id": "st-d30-s3",
+    "day": 30,
+    "slot": "slot3",
+    "eatTime": "15:30 EAT",
+    "type": "battle",
+    "headline": "WHICH ONE ARE YOU PICKING?",
+    "handleA": "jbl-flip-5-waterproof-portable-wireless-bluetooth-speaker-price-in-kenya",
+    "handleB": "jbl-bar-3-1-450w-4k-ultra-hd-soundbar-with-wireless-subwoofer"
+  },
+  {
+    "id": "st-d30-s4",
+    "day": 30,
+    "slot": "slot4",
+    "eatTime": "18:30 EAT",
+    "type": "spotlight",
+    "badge": "EVENING COUNTER PICK",
+    "handle": "lenovo-yoga-370-x360-convertible-intel-core-i5-7th-gen-8gb-ram-256gb-ssd-13-3-inches-price-in-kenya",
+    "fallbackTitle": "Lenovo ThinkPad Yoga 370 13.3\" FHD Touch 2-in-1 Core i5/i7 8GB/16GB 256GB SSD",
+    "ctaText": "WHATSAPP +254 739 238 917 TO RESERVE"
+  },
+  {
+    "id": "st-d30-s5",
+    "day": 30,
+    "slot": "slot5",
+    "eatTime": "21:00 EAT",
+    "type": "closer",
+    "badge": "WHATSAPP CONCIERGE",
+    "headline": "NEED TODAY'S LIVE STOCK QUOTE?",
+    "subline": "Send us the exact model & storage on WhatsApp and get a fast reply.",
+    "lines": [
+      {
+        "label": "VISIT OUR SHOP",
+        "value": "The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038"
+      },
+      {
+        "label": "WHATSAPP / CALL",
+        "value": "+254 739 238 917"
+      },
+      {
+        "label": "BROWSE LIVE STOCK",
+        "value": "Tap Link in Bio (@zentechelectronics_kenya)"
+      }
+    ]
+  }
+]
