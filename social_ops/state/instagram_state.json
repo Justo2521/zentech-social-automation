@@ -1,0 +1,25 @@
+{
+  "experimentStartDate": "2026-12-29",
+  "winningWeekIndex": 2,
+  "publishedIds": [
+    "ig-01"
+  ],
+  "publishedOverrideIds": [],
+  "publishedDates": {
+    "2026-12-29": "ig-01"
+  },
+  "history": [
+    {
+      "id": "ig-01",
+      "dateEat": "2026-12-29",
+      "slotLabel": "12:30 EAT",
+      "visualStyle": "dark-editorial",
+      "pillar": "stop-buying-wrong",
+      "topic": "Ex-UK iPhone 5-Point Counter Checklist",
+      "mediaId": "17979856569188633",
+      "permalink": "https://www.instagram.com/p/DhiD4vuDX-M/",
+      "firstCommentId": "18113916176211913",
+      "publishedAt": "2026-12-29T12:19:06.684Z"
+    }
+  ]
+}

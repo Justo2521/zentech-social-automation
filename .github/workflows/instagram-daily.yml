@@ -1,0 +1,76 @@
+name: Zentech Instagram Daily Engine
+
+on:
+  schedule:
+    # 3-week EAT timing experiment (UTC = EAT - 3):
+    # Week 1: 12:30 EAT (09:30 UTC)
+    # Week 2: 18:30 EAT (15:30 UTC)
+    # Week 3+: 19:30 EAT (16:30 UTC)
+    - cron: '30 9 * * *'
+    - cron: '30 15 * * *'
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Publish live to Instagram? (true/false)'
+        required: false
+        default: 'false'
+      force:
+        description: 'Ignore schedule window & same-day guard? (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zentech-instagram-daily
+  cancel-in-progress: false
+
+jobs:
+  run-instagram:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Materialize .env from secret
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -z "$ENV_FILE" ]; then
+            echo "ERROR: ENV_FILE secret is missing"
+            exit 1
+          fi
+          printf '%s\n' "$ENV_FILE" > .env
+
+      - name: Run Instagram Daily Carousel Runner
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.live }}" = "true" ]; then
+            ARGS="$ARGS --live"
+          fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          node scripts/social/run_instagram_daily.mjs $ARGS
+
+      - name: Commit updated Instagram state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/instagram_state.json social_ops/state/publish_log.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(instagram): update state after daily carousel publish"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi

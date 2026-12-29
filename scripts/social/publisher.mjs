@@ -227,35 +227,159 @@ export async function publishToFacebookPage(
   }
 }
 
-// 3. INSTAGRAM BUSINESS (Direct Permanent Meta System User Token)
-export async function publishToInstagram({ text, imageUrl, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'instagram', id: 'dry_ig' };
+// 3. INSTAGRAM BUSINESS (Direct Permanent Meta System User Token — Single, Carousel, Stories + Auto First Comment)
+async function waitForIgContainer(containerId, token, maxAttempts = 12) {
+  for (let i = 0; i < maxAttempts; i++) {
+    await new Promise(r => setTimeout(r, 2500));
+    try {
+      const sRes = await fetch(`https://graph.facebook.com/v22.0/${containerId}?fields=status_code,status&access_token=${encodeURIComponent(token)}`);
+      const sData = await sRes.json();
+      if (sData.status_code === 'FINISHED') return true;
+      if (sData.status_code === 'ERROR' || sData.status_code === 'EXPIRED') {
+        throw new Error(`IG container ${containerId} failed: ${JSON.stringify(sData)}`);
+      }
+    } catch (e) {
+      if (String(e.message).startsWith('IG container ')) throw e;
+    }
+  }
+  return true;
+}
+
+export async function publishToInstagram(
+  { text = '', imageUrl = null, imageUrls = null, altText = null, altTexts = null, firstComment = null, mediaType = 'FEED', refCode, trendAngle, format },
+  { dryRun = true } = {}
+) {
+  const isStory = mediaType === 'STORIES';
+  const isCarousel = !isStory && Array.isArray(imageUrls) && imageUrls.length >= 2;
+  const singleUrl = imageUrl || (Array.isArray(imageUrls) && imageUrls.length === 1 ? imageUrls[0] : null);
+
+  if (dryRun) {
+    return {
+      ok: true,
+      dryRun: true,
+      channel: 'instagram',
+      id: `dry_ig_${Date.now()}`,
+      mode: isStory ? 'STORIES' : isCarousel ? `CAROUSEL(${imageUrls.length})` : 'SINGLE',
+      hasFirstComment: Boolean(firstComment && !isStory),
+    };
+  }
   try {
     const token = process.env.META_SYSTEM_USER_TOKEN;
     const igId = process.env.IG_USER_ID;
     if (!token || !igId) throw new Error('META_SYSTEM_USER_TOKEN or IG_USER_ID missing');
-    if (!imageUrl) throw new Error('Instagram requires an imageUrl');
 
-    const cRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ image_url: imageUrl, caption: text, access_token: token }),
-    });
-    const cData = await cRes.json();
-    if (!cData.id) throw new Error('IG container failed: ' + JSON.stringify(cData));
+    let creationId = null;
 
-    await new Promise(r => setTimeout(r, 4000));
+    if (isStory) {
+      if (!singleUrl) throw new Error('Instagram Story requires imageUrl');
+      const cRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ image_url: singleUrl, media_type: 'STORIES', access_token: token }),
+      });
+      const cData = await cRes.json();
+      if (!cData.id) throw new Error('IG story container failed: ' + JSON.stringify(cData));
+      await waitForIgContainer(cData.id, token);
+      creationId = cData.id;
+    } else if (isCarousel) {
+      const childIds = [];
+      const slides = imageUrls.slice(0, 10);
+      for (let i = 0; i < slides.length; i++) {
+        const body = {
+          image_url: slides[i],
+          is_carousel_item: true,
+          access_token: token,
+        };
+        const slideAlt = Array.isArray(altTexts) ? altTexts[i] : null;
+        if (slideAlt) body.alt_text = String(slideAlt).slice(0, 900);
+        const cr = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+        });
+        const cd = await cr.json();
+        if (!cd.id) throw new Error(`IG carousel child ${i + 1} failed: ` + JSON.stringify(cd));
+        await waitForIgContainer(cd.id, token);
+        childIds.push(cd.id);
+      }
+
+      const parentRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          media_type: 'CAROUSEL',
+          children: childIds.join(','),
+          caption: text,
+          access_token: token,
+        }),
+      });
+      const parentData = await parentRes.json();
+      if (!parentData.id) throw new Error('IG carousel parent failed: ' + JSON.stringify(parentData));
+      await waitForIgContainer(parentData.id, token);
+      creationId = parentData.id;
+    } else {
+      if (!singleUrl) throw new Error('Instagram requires an imageUrl');
+      const body = { image_url: singleUrl, caption: text, access_token: token };
+      if (altText) body.alt_text = String(altText).slice(0, 900);
+      const cRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const cData = await cRes.json();
+      if (!cData.id) throw new Error('IG container failed: ' + JSON.stringify(cData));
+      await waitForIgContainer(cData.id, token);
+      creationId = cData.id;
+    }
+
     const pRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media_publish`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ creation_id: cData.id, access_token: token }),
+      body: JSON.stringify({ creation_id: creationId, access_token: token }),
     });
     const pData = await pRes.json();
     if (!pData.id) throw new Error('IG publish failed: ' + JSON.stringify(pData));
 
-    const entry = { publishedAt: new Date().toISOString(), channel: 'instagram', refCode, trendAngle, format, id: pData.id };
+    // Fetch real permalink
+    let permalink = null;
+    try {
+      const pmRes = await fetch(`https://graph.facebook.com/v22.0/${pData.id}?fields=permalink&access_token=${encodeURIComponent(token)}`);
+      const pmData = await pmRes.json();
+      if (pmData.permalink) permalink = pmData.permalink;
+    } catch {}
+
+    // Auto first comment on Feed posts
+    let firstCommentId = null;
+    let firstCommentError = null;
+    if (firstComment && !isStory && pData.id) {
+      try {
+        await new Promise(r => setTimeout(r, 2500));
+        const cmRes = await fetch(`https://graph.facebook.com/v22.0/${pData.id}/comments`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: firstComment, access_token: token }),
+        });
+        const cmData = await cmRes.json();
+        if (cmData.id) firstCommentId = cmData.id;
+        else firstCommentError = JSON.stringify(cmData);
+      } catch (ce) {
+        firstCommentError = ce.message;
+      }
+    }
+
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'instagram',
+      refCode,
+      trendAngle,
+      format,
+      id: pData.id,
+      permalink,
+      firstCommentId,
+      firstCommentError,
+    };
     appendPublishLog(entry);
-    return { ok: true, entry };
+    return { ok: true, entry, permalink, firstCommentId, firstCommentError };
   } catch (err) {
     return { ok: false, error: err.message, failedFile: recordFailure('instagram', refCode, err.message) };
   }
