@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "x-ny-2027",
+    "scheduledDate": "2027-01-01",
+    "slot": "slot1",
+    "type": "image_post",
+    "pillar": "new_year_2027",
+    "image": "social_ops/special_media/ny_2027_x.jpg",
+    "tweets": [
+      "Happy New Year 2027, Kenya.\n\nThank you to everyone who trusted us, debated specs in the replies, and checked serials before paying in 2026.\n\nWishing you reliable tools, honest deals, and calm KPLC lines this year.\n\nFirst tech upgrade on your 2027 list?"
+    ],
+    "linkReply": null
+  }
+]

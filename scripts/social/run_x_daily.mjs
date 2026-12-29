@@ -10,6 +10,7 @@ const PAUSE_X_PATH = path.resolve('social_ops/state/PAUSE_X');
 
 const DRY_RUN = !process.argv.includes('--live');
 const forceSlotArg = (process.argv.find(a => a.startsWith('--slot=')) || '').split('=')[1]; // slot1 | slot2 | slot3
+const forceDateArg = (process.argv.find(a => a.startsWith('--date=')) || '').split('=')[1]; // YYYY-MM-DD (dry-run testing)
 const ignoreSchedule = process.argv.includes('--ignore-schedule');
 const ignorePause = process.argv.includes('--ignore-pause');
 
@@ -89,9 +90,14 @@ function matchActiveSlot(now, weekCfg) {
   return null;
 }
 
-function pickNextPost(bank, overrides, state, slot) {
+function pickNextPost(bank, overrides, state, slot, todayEat) {
   const usedOverrides = new Set(state.publishedOverrideIds || []);
-  const pendingOverride = (overrides || []).find(o => !usedOverrides.has(o.id) && (!o.slot || o.slot === slot));
+  const pendingOverride = (overrides || []).find(o => {
+    if (usedOverrides.has(o.id)) return false;
+    if (o.scheduledDate && o.scheduledDate !== todayEat) return false;
+    if (o.slot && o.slot !== slot) return false;
+    return true;
+  });
   if (pendingOverride) return { post: pendingOverride, isOverride: true };
 
   const used = new Set(state.publishedIds || []);
@@ -112,7 +118,7 @@ async function main() {
   const overrides = fs.existsSync(OVERRIDE_PATH) ? JSON.parse(fs.readFileSync(OVERRIDE_PATH, 'utf8')) : [];
   const state = loadState();
   const now = new Date();
-  const todayEat = getEatDateStr(now);
+  const todayEat = (DRY_RUN && forceDateArg) ? forceDateArg : getEatDateStr(now);
   const daysElapsed = getDaysSince(state.experimentStartDate, todayEat);
   const weekIdx = daysElapsed < 21 ? Math.floor(daysElapsed / 7) : (state.winningWeekIndex || 0);
   const weekCfg = EXPERIMENT_WEEKS[weekIdx] || EXPERIMENT_WEEKS[0];
@@ -140,7 +146,7 @@ async function main() {
     return;
   }
 
-  const picked = pickNextPost(bank, overrides, state, activeSlot.slot);
+  const picked = pickNextPost(bank, overrides, state, activeSlot.slot, todayEat);
   if (!picked) {
     console.log('All 90 X Month-1 posts have been published! Time to load Month-2 bank.');
     return;

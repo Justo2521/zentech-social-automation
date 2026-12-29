@@ -5,11 +5,13 @@ import { publishToBufferChannel } from './publisher.mjs';
 import { isR2Configured, putR2Object } from './r2_storage.mjs';
 
 const BANK_PATH = path.resolve('social_ops/linkedin_60_bank.json');
+const OVERRIDE_PATH = path.resolve('social_ops/linkedin_override.json');
 const STATE_PATH = path.resolve('social_ops/state/linkedin_state.json');
 const PAUSE_LI_PATH = path.resolve('social_ops/state/PAUSE_LINKEDIN');
 
 const DRY_RUN = !process.argv.includes('--live');
 const forceSlotArg = (process.argv.find(a => a.startsWith('--slot=')) || '').split('=')[1]; // slot1 | slot2
+const forceDateArg = (process.argv.find(a => a.startsWith('--date=')) || '').split('=')[1]; // YYYY-MM-DD (dry-run testing)
 const ignoreSchedule = process.argv.includes('--ignore-schedule');
 
 // 3-Week EAT Timing Experiment (UTC hours: EAT = UTC + 3)
@@ -42,6 +44,7 @@ function loadState() {
     experimentStartDate: getEatDateStr(),
     winningWeekIndex: 0,
     publishedIds: [],
+    publishedOverrideIds: [],
     publishedSlots: {},
     history: [],
   };
@@ -62,8 +65,17 @@ function matchActiveSlot(now, weekConfig) {
   return null;
 }
 
-function pickNextPost(bank, publishedIds, slot) {
-  const used = new Set(publishedIds || []);
+function pickNextPost(bank, overrides, state, slot, todayEat) {
+  const usedOverrides = new Set(state.publishedOverrideIds || []);
+  const pendingOverride = (overrides || []).find(o => {
+    if (usedOverrides.has(o.id)) return false;
+    if (o.scheduledDate && o.scheduledDate !== todayEat) return false;
+    if (o.slot && o.slot !== slot) return false;
+    return true;
+  });
+  if (pendingOverride) return { post: pendingOverride, isOverride: true };
+
+  const used = new Set(state.publishedIds || []);
   const remaining = bank.filter(p => !used.has(p.id));
   if (!remaining.length) return null;
 
@@ -71,10 +83,10 @@ function pickNextPost(bank, publishedIds, slot) {
   const isAnalytical = (p) => p.visualType === 'stat_chart' || p.visualType === 'editorial_matrix';
   const isScrappy = (p) => p.visualType === 'scrappy_existing' || p.visualType === 'scrappy_new' || p.visualType === 'scrappy_fallback';
 
-  if (slot === 'slot1') {
-    return remaining.find(isAnalytical) || remaining[0];
-  }
-  return remaining.find(isScrappy) || remaining[0];
+  const picked = slot === 'slot1'
+    ? (remaining.find(isAnalytical) || remaining[0])
+    : (remaining.find(isScrappy) || remaining[0]);
+  return picked ? { post: picked, isOverride: false } : null;
 }
 
 async function main() {
@@ -87,9 +99,10 @@ async function main() {
   }
 
   const bank = JSON.parse(fs.readFileSync(BANK_PATH, 'utf8'));
+  const overrides = fs.existsSync(OVERRIDE_PATH) ? JSON.parse(fs.readFileSync(OVERRIDE_PATH, 'utf8')) : [];
   const state = loadState();
   const now = new Date();
-  const todayEat = getEatDateStr(now);
+  const todayEat = (DRY_RUN && forceDateArg) ? forceDateArg : getEatDateStr(now);
   const daysElapsed = getDaysSince(state.experimentStartDate, todayEat);
   const weekIdx = daysElapsed < 21 ? Math.floor(daysElapsed / 7) : (state.winningWeekIndex || 0);
   const weekCfg = EXPERIMENT_WEEKS[weekIdx] || EXPERIMENT_WEEKS[0];
@@ -120,13 +133,14 @@ async function main() {
     return;
   }
 
-  const post = pickNextPost(bank, state.publishedIds, activeSlot.slot);
-  if (!post) {
+  const picked = pickNextPost(bank, overrides, state, activeSlot.slot, todayEat);
+  if (!picked) {
     console.log('All 60 LinkedIn Month-1 posts have been published! Time to load Month-2 bank.');
     return;
   }
+  const { post, isOverride } = picked;
 
-  console.log(`Selected Post: ${post.id} | Type: ${post.visualType} | Pillar: ${post.pillar} | Slot: ${activeSlot.slot} (${activeSlot.eatLabel})`);
+  console.log(`Selected Post: ${post.id} (${isOverride ? 'DATE OVERRIDE' : 'MONTH-1 BANK'}) | Type: ${post.visualType} | Pillar: ${post.pillar} | Slot: ${activeSlot.slot} (${activeSlot.eatLabel})`);
   console.log(`First Comment: ${post.firstComment}`);
 
   let imageUrl = post.r2Url || null;
@@ -170,10 +184,16 @@ async function main() {
   console.log(`SUCCESS (${DRY_RUN ? 'DRY-RUN' : 'LIVE'}): id=${res.id || res.entry?.id} | firstComment=attached`);
 
   if (!DRY_RUN) {
-    state.publishedIds.push(post.id);
+    if (isOverride) {
+      state.publishedOverrideIds = state.publishedOverrideIds || [];
+      state.publishedOverrideIds.push(post.id);
+    } else {
+      state.publishedIds.push(post.id);
+    }
     state.publishedSlots[slotKey] = post.id;
     state.history.push({
       postId: post.id,
+      isOverride,
       slot: activeSlot.slot,
       eatDate: todayEat,
       eatWindow: activeSlot.eatLabel,
