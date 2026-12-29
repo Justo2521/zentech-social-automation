@@ -26,7 +26,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Be honest — if you are buying for a student, parent, or M-Pesa business line this week, which one of these four are you picking?',
     ].join('\n'),
-    firstComment: `Compare live specs and order under KSh 25,000 here: https://zentechelectronics.com/collections/phones-under-25k\n${SHOP_FOOTER}`,
+    firstComment: `Compare live specs and order under KSh 25,000 here: https://zentechelectronics.com/collections/phones-for-20-30k\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-02',
@@ -42,7 +42,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'No sitting on the fence. Drop your pick in the comments and tell us why.',
     ].join('\n'),
-    firstComment: `See live iPhone and Samsung options side by side (Cash and Lipa Pole Pole): https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `See live iPhone and Samsung options side by side (Cash and Lipa Pole Pole): https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-03',
@@ -77,7 +77,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Have you ever caught a fake or bypassed phone at a shop before paying? Share what gave it away.',
     ].join('\n'),
-    firstComment: `Inspect every iPhone live before paying at our shop: https://zentechelectronics.com/collections/iphones-in-kenya\n${SHOP_FOOTER}`,
+    firstComment: `Inspect every iPhone live before paying at our shop: https://zentechelectronics.com/collections/iphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-05',
@@ -98,7 +98,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Between saving cash on the iPhone 14, jumping to USB-C on the iPhone 15, or grabbing the newer A18 chip on the 16e — which tier makes the most sense for your pocket?',
     ].join('\n'),
-    firstComment: `Full live iPhone catalog (Cash, Trade-In, and Lipa Pole Pole): https://zentechelectronics.com/collections/iphones-in-kenya\n${SHOP_FOOTER}`,
+    firstComment: `Full live iPhone catalog (Cash, Trade-In, and Lipa Pole Pole): https://zentechelectronics.com/collections/iphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-06',
@@ -205,7 +205,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Which size do you genuinely prefer for daily use — compact one-hand phone or big-screen Ultra?',
     ].join('\n'),
-    firstComment: `Compare live Samsung S-Series prices in Nairobi: https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Compare live Samsung S-Series prices in Nairobi: https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-12',
@@ -221,7 +221,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Which room in your house has the worst Wi-Fi signal right now?',
     ].join('\n'),
-    firstComment: `TP-Link dual-band routers and Wi-Fi extenders from KSh 2,500: https://zentechelectronics.com/collections/networking\n${SHOP_FOOTER}`,
+    firstComment: `TP-Link dual-band routers and Wi-Fi extenders from KSh 2,500: https://zentechelectronics.com/collections/networking-smart-home\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-13',
@@ -255,7 +255,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Between these two, which one gets your money?',
     ].join('\n'),
-    firstComment: `Compare Tecno and Samsung mid-range phones in stock: https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `Compare Tecno and Samsung mid-range phones in stock: https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-15',
@@ -269,7 +269,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Is 128GB still enough for you, or is 256GB now the bare minimum you will buy?',
     ].join('\n'),
-    firstComment: `Filter 256GB and 512GB phones in stock in Nairobi: https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `Filter 256GB and 512GB phones in stock in Nairobi: https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-16',
@@ -301,7 +301,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'What is your current phone battery health percentage right now?',
     ].join('\n'),
-    firstComment: `Every Ex-UK iPhone at Zentech is inspected openly at the counter before payment: https://zentechelectronics.com/collections/iphones-in-kenya\n${SHOP_FOOTER}`,
+    firstComment: `Every Ex-UK iPhone at Zentech is inspected openly at the counter before payment: https://zentechelectronics.com/collections/iphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-18',
@@ -318,7 +318,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'For high-value phones above KSh 50,000, do you prefer walking into the shop or ordering same-day delivery?',
     ].join('\n'),
-    firstComment: `Browse all sealed Samsung Galaxy models in Nairobi: https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Browse all sealed Samsung Galaxy models in Nairobi: https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-19',
@@ -348,7 +348,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Be honest — are you using an original charger right now or a random cable you borrowed?',
     ].join('\n'),
-    firstComment: `Original Anker, Oraimo, Samsung, and Apple chargers in stock: https://zentechelectronics.com/collections/chargers-cables\n${SHOP_FOOTER}`,
+    firstComment: `Original Anker, Oraimo, Samsung, and Apple chargers in stock: https://zentechelectronics.com/collections/chargers-cable\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-21',
@@ -366,7 +366,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'If you were picking a color today, do you always play it safe with black or do you go for silver, blue, or titanium?',
     ].join('\n'),
-    firstComment: `Explore current Samsung Galaxy stock and live pricing: https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Explore current Samsung Galaxy stock and live pricing: https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-22',
@@ -490,7 +490,7 @@ export const FACEBOOK_PART_1 = [
       '',
       'Do you already use eSIM on Safaricom/Airtel, or do you still prefer a physical SIM card?',
     ].join('\n'),
-    firstComment: `Both Physical SIM and eSIM iPhone models clearly labeled here: https://zentechelectronics.com/collections/iphones-in-kenya\n${SHOP_FOOTER}`,
+    firstComment: `Both Physical SIM and eSIM iPhone models clearly labeled here: https://zentechelectronics.com/collections/iphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-30',

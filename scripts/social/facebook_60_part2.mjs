@@ -22,7 +22,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'What is your number one red flag when buying a phone online in Kenya?',
     ].join('\n'),
-    firstComment: `Browse verified iPhones with open counter inspection: https://zentechelectronics.com/collections/iphones-in-kenya\n${SHOP_FOOTER}`,
+    firstComment: `Browse verified iPhones with open counter inspection: https://zentechelectronics.com/collections/iphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-32',
@@ -38,7 +38,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Drop one brand name below.',
     ].join('\n'),
-    firstComment: `Compare live prices across Samsung, iPhone, Redmi, Tecno, Oppo, and Infinix: https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `Compare live prices across Samsung, iPhone, Redmi, Tecno, Oppo, and Infinix: https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-33',
@@ -52,7 +52,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Which Samsung model was the longest-lasting phone you have ever owned?',
     ].join('\n'),
-    firstComment: `Explore our full Samsung Kenya catalog (Cash and Lipa Pole Pole): https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Explore our full Samsung Kenya catalog (Cash and Lipa Pole Pole): https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-34',
@@ -71,7 +71,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Only KSh 500 separates them. Which one are you walking out with?',
     ].join('\n'),
-    firstComment: `View all phones under KSh 15,000 and KSh 20,000 in stock: https://zentechelectronics.com/collections/phones-under-20k\n${SHOP_FOOTER}`,
+    firstComment: `View all phones under KSh 15,000 and KSh 20,000 in stock: https://zentechelectronics.com/collections/smartphones-under-20k-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-35',
@@ -113,7 +113,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Tell the truth in the comments.',
     ].join('\n'),
-    firstComment: `Live Samsung Galaxy S24 Ultra and S25 Ultra pricing in Nairobi: https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Live Samsung Galaxy S24 Ultra and S25 Ultra pricing in Nairobi: https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-38',
@@ -147,7 +147,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'If both are sitting in front of you on the counter, which box are you opening?',
     ].join('\n'),
-    firstComment: `Compare Redmi Note 14 and Samsung Galaxy A17 live here: https://zentechelectronics.com/collections/phones-under-25k\n${SHOP_FOOTER}`,
+    firstComment: `Compare Redmi Note 14 and Samsung Galaxy A17 live here: https://zentechelectronics.com/collections/phones-for-20-30k\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-40',
@@ -164,7 +164,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Drop your letter below.',
     ].join('\n'),
-    firstComment: `Transparent pricing, Trade-In, and Lipa Pole Pole in Nairobi CBD: https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `Transparent pricing, Trade-In, and Lipa Pole Pole in Nairobi CBD: https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-41',
@@ -180,7 +180,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Have you or someone you know ever dodged a Nairobi phone scam?',
     ].join('\n'),
-    firstComment: `Visit our physical shop or verify stock before paying: https://zentechelectronics.com/collections/phones\n${SHOP_FOOTER}`,
+    firstComment: `Visit our physical shop or verify stock before paying: https://zentechelectronics.com/collections/smartphones\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-42',
@@ -260,7 +260,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Which tier best describes how you use your phone every day?',
     ].join('\n'),
-    firstComment: `Browse all Samsung tiers (Cash, Trade-In, and Lipa Pole Pole): https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Browse all Samsung tiers (Cash, Trade-In, and Lipa Pole Pole): https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-47',
@@ -274,7 +274,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Do you run one dual-SIM phone or carry two separate phones?',
     ].join('\n'),
-    firstComment: `Affordable dedicated business phones from KSh 11,000: https://zentechelectronics.com/collections/phones-under-20k\n${SHOP_FOOTER}`,
+    firstComment: `Affordable dedicated business phones from KSh 11,000: https://zentechelectronics.com/collections/smartphones-under-20k-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-48',
@@ -288,7 +288,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Would you rock a Galaxy Z Fold as your daily phone, or do you prefer a classic solid slab phone?',
     ].join('\n'),
-    firstComment: `Check live Galaxy Z Fold and Samsung flagship stock: https://zentechelectronics.com/collections/samsung-phones\n${SHOP_FOOTER}`,
+    firstComment: `Check live Galaxy Z Fold and Samsung flagship stock: https://zentechelectronics.com/collections/samsung-phones-kenya\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-49',
@@ -412,7 +412,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Do you travel with a laptop power bank or hunt for wall sockets at Java and Artcaffe?',
     ].join('\n'),
-    firstComment: `Browse Anker, UGREEN, and Oraimo fast power banks: https://zentechelectronics.com/collections/power-banks\n${SHOP_FOOTER}`,
+    firstComment: `Browse Anker, UGREEN, and Oraimo fast power banks: https://zentechelectronics.com/collections/powerbank\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-57',
@@ -457,7 +457,7 @@ export const FACEBOOK_PART_2 = [
       '',
       'Save this quick chart and check the wattage printed on your brick tonight.',
     ].join('\n'),
-    firstComment: `Genuine fast-charging USB-C PD adapters and cables in stock: https://zentechelectronics.com/collections/chargers-cables\n${SHOP_FOOTER}`,
+    firstComment: `Genuine fast-charging USB-C PD adapters and cables in stock: https://zentechelectronics.com/collections/chargers-cable\n${SHOP_FOOTER}`,
   },
   {
     id: 'fb-60',
