@@ -151,39 +151,186 @@ export async function publishToInstagram({ text, imageUrl, refCode, trendAngle, 
   }
 }
 
-// 4. META THREADS (Direct Threads API)
-export async function publishToThreads({ text, imageUrl, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'threads', id: 'dry_threads' };
+// 4. META THREADS (Direct Threads API — Text, Single Image, Carousel, Poll, Topic Tag, Replies)
+function sanitizeThreadsTopicTag(tag) {
+  if (!tag) return null;
+  const clean = String(tag).replace(/[.&\\r\\n#]/g, '').trim().slice(0, 50);
+  return clean || null;
+}
+
+async function waitForThreadsContainer(containerId, token, maxAttempts = 8) {
+  for (let i = 0; i < maxAttempts; i++) {
+    await new Promise(r => setTimeout(r, 2500));
+    try {
+      const sRes = await fetch(`https://graph.threads.net/v1.0/${containerId}?fields=status,error_message&access_token=${encodeURIComponent(token)}`);
+      const sData = await sRes.json();
+      if (sData.status === 'FINISHED') return true;
+      if (sData.status === 'ERROR') throw new Error(`Threads container error: ${sData.error_message || JSON.stringify(sData)}`);
+    } catch (e) {
+      if (String(e.message).startsWith('Threads container error:')) throw e;
+    }
+  }
+  return true;
+}
+
+export async function publishToThreads(
+  { text, imageUrl = null, imageUrls = null, pollOptions = null, topicTag = null, replyToId = null, refCode, trendAngle, format },
+  { dryRun = true } = {}
+) {
+  const isCarousel = Array.isArray(imageUrls) && imageUrls.length >= 2;
+  const isPoll = !imageUrl && !isCarousel && Array.isArray(pollOptions) && pollOptions.length >= 2;
+  if (dryRun) {
+    return {
+      ok: true,
+      dryRun: true,
+      channel: 'threads',
+      id: `dry_threads_${Date.now()}`,
+      mediaType: isCarousel ? 'CAROUSEL' : (imageUrl ? 'IMAGE' : 'TEXT'),
+      isPoll,
+      topicTag: sanitizeThreadsTopicTag(topicTag),
+      replyToId,
+    };
+  }
   try {
     const token = process.env.THREADS_TOKEN;
     const uid = process.env.THREADS_USER_ID;
     if (!token || !uid) throw new Error('THREADS_TOKEN or THREADS_USER_ID missing');
 
-    const params = new URLSearchParams({
-      media_type: imageUrl ? 'IMAGE' : 'TEXT',
-      text: text.slice(0, 495),
-      access_token: token,
-    });
-    if (imageUrl) params.set('image_url', imageUrl);
+    const cleanTag = sanitizeThreadsTopicTag(topicTag);
+    let containerId = null;
 
-    const cRes = await fetch(`https://graph.threads.net/v1.0/${uid}/threads`, { method: 'POST', body: params });
-    const cData = await cRes.json();
-    if (!cData.id) throw new Error('Threads container failed: ' + JSON.stringify(cData));
+    if (isCarousel) {
+      const childIds = [];
+      for (const url of imageUrls.slice(0, 10)) {
+        const childParams = new URLSearchParams({
+          media_type: 'IMAGE',
+          image_url: url,
+          is_carousel_item: 'true',
+          access_token: token,
+        });
+        const cr = await fetch(`https://graph.threads.net/v1.0/${uid}/threads`, { method: 'POST', body: childParams });
+        const cd = await cr.json();
+        if (!cd.id) throw new Error('Threads carousel child failed: ' + JSON.stringify(cd));
+        childIds.push(cd.id);
+      }
+      await new Promise(r => setTimeout(r, 3000));
+      const parentParams = new URLSearchParams({
+        media_type: 'CAROUSEL',
+        children: childIds.join(','),
+        text: text.slice(0, 495),
+        access_token: token,
+      });
+      if (cleanTag) parentParams.set('topic_tag', cleanTag);
+      if (replyToId) parentParams.set('reply_to_id', replyToId);
 
-    await new Promise(r => setTimeout(r, 3000));
+      const cRes = await fetch(`https://graph.threads.net/v1.0/${uid}/threads`, { method: 'POST', body: parentParams });
+      const cData = await cRes.json();
+      if (!cData.id) throw new Error('Threads carousel parent failed: ' + JSON.stringify(cData));
+      containerId = cData.id;
+    } else {
+      const params = new URLSearchParams({
+        media_type: imageUrl ? 'IMAGE' : 'TEXT',
+        text: text.slice(0, 495),
+        access_token: token,
+      });
+      if (imageUrl) params.set('image_url', imageUrl);
+      if (cleanTag) params.set('topic_tag', cleanTag);
+      if (replyToId) params.set('reply_to_id', replyToId);
+      if (isPoll) {
+        const keys = ['option_a', 'option_b', 'option_c', 'option_d'];
+        const pollObj = {};
+        pollOptions.slice(0, 4).forEach((opt, idx) => {
+          pollObj[keys[idx]] = String(opt).trim().slice(0, 25);
+        });
+        params.set('poll_attachment', JSON.stringify(pollObj));
+      }
+
+      const cRes = await fetch(`https://graph.threads.net/v1.0/${uid}/threads`, { method: 'POST', body: params });
+      const cData = await cRes.json();
+      if (!cData.id) throw new Error('Threads container failed: ' + JSON.stringify(cData));
+      containerId = cData.id;
+    }
+
+    await waitForThreadsContainer(containerId, token, isCarousel ? 10 : 5);
     const pRes = await fetch(`https://graph.threads.net/v1.0/${uid}/threads_publish`, {
       method: 'POST',
-      body: new URLSearchParams({ creation_id: cData.id, access_token: token }),
+      body: new URLSearchParams({ creation_id: containerId, access_token: token }),
     });
     const pData = await pRes.json();
     if (!pData.id) throw new Error('Threads publish failed: ' + JSON.stringify(pData));
 
-    const entry = { publishedAt: new Date().toISOString(), channel: 'threads', refCode, trendAngle, format, id: pData.id };
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'threads',
+      refCode,
+      trendAngle,
+      format,
+      id: pData.id,
+      mediaType: isCarousel ? 'CAROUSEL' : (imageUrl ? 'IMAGE' : 'TEXT'),
+      isPoll,
+      topicTag: cleanTag,
+      replyToId,
+    };
     appendPublishLog(entry);
     return { ok: true, entry };
   } catch (err) {
-    return { ok: false, error: err.message, failedFile: recordFailure('threads', refCode, err.message) };
+    return { ok: false, error: err.message, failedFile: recordFailure('threads', refCode, err.message, { text }) };
   }
+}
+
+export async function publishThreadChainToThreads(
+  { posts, imageUrl = null, imageUrls = null, pollOptions = null, topicTag = null, linkReply = null, refCode, trendAngle, format },
+  { dryRun = true } = {}
+) {
+  if (!Array.isArray(posts) || posts.length === 0) {
+    return { ok: false, error: 'publishThreadChainToThreads requires non-empty posts array' };
+  }
+  const postedIds = [];
+  let prevId = null;
+
+  for (let i = 0; i < posts.length; i++) {
+    const res = await publishToThreads(
+      {
+        text: posts[i],
+        imageUrl: i === 0 ? imageUrl : null,
+        imageUrls: i === 0 ? imageUrls : null,
+        pollOptions: i === 0 ? pollOptions : null,
+        topicTag: i === 0 ? topicTag : null,
+        replyToId: prevId,
+        refCode: `${refCode}_P${i + 1}`,
+        trendAngle,
+        format,
+      },
+      { dryRun }
+    );
+    if (!res.ok) return { ok: false, error: `Threads post ${i + 1} failed: ${res.error}`, postedIds };
+    prevId = res.entry?.id || res.id;
+    postedIds.push(prevId);
+    if (!dryRun && i < posts.length - 1) await new Promise(r => setTimeout(r, 2000));
+  }
+
+  let linkReplyId = null;
+  if (linkReply) {
+    if (!dryRun) await new Promise(r => setTimeout(r, 2000));
+    const linkRes = await publishToThreads(
+      {
+        text: linkReply,
+        replyToId: prevId,
+        refCode: `${refCode}_LINK`,
+        trendAngle,
+        format: `${format}_LINK_REPLY`,
+      },
+      { dryRun }
+    );
+    if (linkRes.ok) {
+      linkReplyId = linkRes.entry?.id || linkRes.id;
+      postedIds.push(linkReplyId);
+    } else {
+      console.warn(`[Threads Link Reply Warning] ${linkRes.error}`);
+    }
+  }
+
+  return { ok: true, dryRun, postedIds, rootId: postedIds[0], linkReplyId };
 }
 
 // 5. BLUESKY (Direct AT Protocol — clickable UTM link + flyer image)

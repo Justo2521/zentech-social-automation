@@ -1,0 +1,28 @@
+{
+  "experimentStartDate": "2026-12-29",
+  "winningWeekIndex": 0,
+  "publishedIds": [
+    "th-01"
+  ],
+  "publishedOverrideIds": [],
+  "publishedSlots": {
+    "2026-12-29_slot1": "th-01"
+  },
+  "history": [
+    {
+      "id": "th-01",
+      "dateEat": "2026-12-29",
+      "slot": "slot1",
+      "eatLabel": "08:30 EAT",
+      "week": 1,
+      "format": "poll",
+      "topicTag": "Kenya Tech",
+      "rootId": "18110140460565413",
+      "postedIds": [
+        "18110140460565413"
+      ],
+      "linkReplyId": null,
+      "publishedAt": "2026-12-29T07:43:20.352Z"
+    }
+  ]
+}
