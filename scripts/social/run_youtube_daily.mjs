@@ -114,6 +114,7 @@ async function main() {
       title: selected.title,
       description: selected.description,
       tags: selected.tags || [],
+      firstComment: selected.firstComment || null,
       localVideoPath: selected.videoPath,
       refCode: selected.id,
       trendAngle: selected.topic,

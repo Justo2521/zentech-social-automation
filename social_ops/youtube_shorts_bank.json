@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-29T14:00:00+03:00",
+  "generatedAt": "2026-12-29T14:18:00+03:00",
   "channel": "youtube_shorts",
   "channelId": "UCXlrIUJWQDboizZ2KYV0RmA",
   "cadence": "1/day (3-week Kenya EAT timing experiment)",
+  "playbookVersion": "2026-shorts-bio-funnel",
   "verifiedAudioAndShopify": true,
   "posts": [
     {
@@ -10,131 +11,88 @@
       "videoPath": "social_ops/yt_shorts_media/yt-01-iphone-14-pro-deep-purple-lpp.mp4",
       "durationSec": 10.3,
       "pillar": "iphone-focus",
-      "topic": "iPhone 14 Pro Deep Purple — Cash & Lipa Pole Pole in Nairobi",
-      "title": "iPhone 14 Pro Deep Purple in Nairobi — Cash & Lipa Pole Pole",
-      "description": "Hands-on look at the iPhone 14 Pro in Deep Purple at Zentech Electronics Kenya.\n\nLipa Pole Pole available for iPhones — ask us for current upfront terms or check live cash pricing on our site.\n\nProduct page: https://zentechelectronics.com/products/apple-iphone-14-pro\nAll iPhones: https://zentechelectronics.com/collections/iphones\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#iPhoneKenya #iPhone14Pro #LipaPolePole #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "iPhone Kenya",
-        "iPhone 14 Pro Nairobi",
-        "Lipa Pole Pole iPhone",
-        "Zentech Electronics",
-        "Nairobi CBD",
-        "Shorts"
-      ]
+      "topic": "iPhone 11 to 17 Pro Max Lipa Pole Pole in Nairobi",
+      "title": "iPhone 11 to 17 Pro Max Lipa Pole Pole in Nairobi",
+      "description": "Looking to upgrade your iPhone in Nairobi without draining your savings? Lipa Pole Pole is available across iPhones from iPhone 11 up to iPhone 17 Pro Max at Zentech Electronics Kenya.\n\nWhether you want a clean Ex-UK iPhone 14 Pro (like the Deep Purple unit in this clip) or a sealed iPhone 17 Pro Max, you can verify the serial and IMEI right at our counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live cash prices, or WhatsApp +254 739 238 917 for current Lipa Pole Pole terms.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#KenyaTech #iPhoneKenya #LipaPolePole #iPhone14Pro",
+      "firstComment": "Which iPhone are you eyeing next — 13, 14 Pro, or 17 Pro Max? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["iPhone Kenya", "Lipa Pole Pole iPhone", "iPhone 14 Pro Nairobi", "iPhone 17 Pro Max Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-02",
       "videoPath": "social_ops/yt_shorts_media/yt-02-samsung-galaxy-s25-ultra-unboxing.mp4",
       "durationSec": 44.9,
       "pillar": "samsung-flagship",
-      "topic": "Samsung Galaxy S25 Ultra 256GB Customer Unboxing & iPhone Data Transfer",
-      "title": "Switching from iPhone to Samsung Galaxy S25 Ultra in Nairobi CBD",
-      "description": "A client walked into our Nairobi CBD shop to unbox a Samsung Galaxy S25 Ultra (256GB, 2-year warranty) and transfer everything smoothly from iPhone to Samsung right at the counter.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-s25-ultra-6-8-amoled-snapdragon-8-elite-200mp-camera-5g-s-pen\nAll Samsung phones: https://zentechelectronics.com/collections/samsung-phones-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyS25Ultra #SamsungKenya #NairobiTech #iPhoneToSamsung #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung S25 Ultra Kenya",
-        "Galaxy S25 Ultra Unboxing",
-        "iPhone to Samsung Transfer",
-        "Zentech Electronics",
-        "Nairobi CBD",
-        "Shorts"
-      ]
+      "topic": "Switching from iPhone to Samsung Galaxy S25 Ultra in Nairobi",
+      "title": "Switching from iPhone to Galaxy S25 Ultra in Nairobi",
+      "description": "A client walked into our Nairobi CBD shop to unbox a Samsung Galaxy S25 Ultra (256GB, 2-year warranty) and transfer all their data smoothly from iPhone to Samsung right at our counter.\n\nWhen you buy a flagship in Nairobi, you should be able to inspect the box, verify the IMEI, and leave with your WhatsApp chats, photos, and contacts moved over cleanly.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live Samsung prices, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#SamsungKenya #GalaxyS25Ultra #iPhoneToSamsung #NairobiTech",
+      "firstComment": "Could you switch from iPhone to Samsung Galaxy S25 Ultra, or are you staying put? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung S25 Ultra Kenya", "Galaxy S25 Ultra Unboxing", "iPhone to Samsung", "Zentech Electronics", "Nairobi CBD"]
     },
     {
       "id": "yt-03",
       "videoPath": "social_ops/yt_shorts_media/yt-03-iphone-17-lipa-pole-pole-kenya.mp4",
       "durationSec": 28.7,
       "pillar": "iphone-focus",
-      "topic": "iPhone 17 Lipa Pole Pole — 40% Deposit & 6-Month Plan in Kenya",
-      "title": "How iPhone 17 Lipa Pole Pole Works in Kenya (40% Deposit, 6 Months)",
-      "description": "Want to upgrade to the iPhone 17 in Nairobi without paying full cash upfront? Pay 40% deposit, walk home with the phone, and clear the balance over up to 6 months.\n\nCheck live iPhone 17 cash price & specs: https://zentechelectronics.com/products/apple-iphone-17-256gb-oled-a19-dual-cameras\nAll iPhones: https://zentechelectronics.com/collections/iphones\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#iPhone17Kenya #LipaPolePole #iPhoneKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "iPhone 17 Kenya",
-        "iPhone 17 Lipa Pole Pole",
-        "iPhone Installments Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "iPhone 17 Lipa Pole Pole — 40% Deposit & 6-Month Plan",
+      "title": "How iPhone 17 Lipa Pole Pole Works in Kenya (40% Deposit)",
+      "description": "Want the iPhone 17 in Nairobi without paying full cash upfront? Here is how our iPhone 17 Lipa Pole Pole plan works: pay a 40% deposit, walk home with your phone, and clear the balance over up to 6 months.\n\nYou can also buy cash outright and inspect the sealed box and serial number right at our counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to see live iPhone 17 pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#iPhone17Kenya #LipaPolePole #iPhoneNairobi #KenyaTech",
+      "firstComment": "Cash outright or 40% deposit over 6 months — how do you prefer upgrading your iPhone? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["iPhone 17 Kenya", "iPhone 17 Lipa Pole Pole", "iPhone Installments Nairobi", "Zentech Electronics"]
     },
     {
       "id": "yt-04",
       "videoPath": "social_ops/yt_shorts_media/yt-04-samsung-galaxy-s24-ultra-4-features.mp4",
       "durationSec": 37.8,
       "pillar": "samsung-flagship",
-      "topic": "Samsung Galaxy S24 Ultra — 4 Features (Dual Rec, Split Screen, Text Extract, Pause Video)",
-      "title": "4 Samsung Galaxy S24 Ultra Features Most Kenyan Buyers Miss",
-      "description": "Four reasons the Samsung Galaxy S24 Ultra (512GB) stands out for creators and power users in Nairobi:\n1. Record with front and back cameras at the same time\n2. True split-screen multitasking\n3. Extract notes straight from text on screen\n4. Pause while recording video and resume later\n\nCheck live price & stock: https://zentechelectronics.com/products/samsung-galaxy-s24-ultra-price-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyS24Ultra #SamsungTips #SamsungKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung S24 Ultra Kenya",
-        "Galaxy S24 Ultra Features",
-        "Samsung Tips Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "4 Samsung Galaxy S24 Ultra Features Most Kenyan Buyers Miss",
+      "title": "4 Galaxy S24 Ultra Features Most Buyers Miss",
+      "description": "Four everyday features that make the Samsung Galaxy S24 Ultra (512GB) a powerhouse for Kenyan creators and professionals:\n1. Record with front and back cameras at the same time\n2. True split-screen multitasking with two apps open together\n3. Extract notes straight from text on your screen\n4. Pause while recording video and resume later in one clip\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live S24 Ultra stock and pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyS24Ultra #SamsungTips #SamsungKenya #NairobiCreators",
+      "firstComment": "Which of those 4 S24 Ultra features would you actually use every week? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung S24 Ultra Kenya", "Galaxy S24 Ultra Features", "Samsung Tips", "Zentech Electronics"]
     },
     {
       "id": "yt-05",
       "videoPath": "social_ops/yt_shorts_media/yt-05-oraimo-boompop-pro-vs-boompop-n.mp4",
       "durationSec": 33.7,
       "pillar": "audio-accessories",
-      "topic": "Oraimo BoomPop Pro (ANC, 65h, KSh 5,500) vs BoomPop N (82h, KSh 4,500)",
-      "title": "Oraimo BoomPop Pro (ANC) vs BoomPop N (82-Hour Battery) in Kenya",
-      "description": "Comparing two popular Oraimo wireless over-ear headphones at Zentech Electronics Kenya:\n- Oraimo BoomPop Pro (OHP-917): Active Noise Cancellation for clear meetings, 65 hours playtime — KSh 5,500\n- Oraimo BoomPop N (OHP-915N): Deep bass, 82 hours playtime — KSh 4,500\n\nBoomPop Pro: https://zentechelectronics.com/products/oraimo-boompop-pro-ohp-917\nBoomPop N: https://zentechelectronics.com/products/oraimo-boompop-n-ohp-915n-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#OraimoKenya #BoomPopPro #HeadphonesKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Oraimo BoomPop Pro Kenya",
-        "Oraimo BoomPop N",
-        "ANC Headphones Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Oraimo BoomPop Pro (ANC, 65h) vs BoomPop N (82h) in Kenya",
+      "title": "Oraimo BoomPop Pro (ANC) vs BoomPop N (82-Hour Battery)",
+      "description": "Choosing between the Oraimo BoomPop Pro (OHP-917) and Oraimo BoomPop N (OHP-915N) in Nairobi? Here is the exact difference:\n- BoomPop Pro (KSh 5,500): Active Noise Cancellation for clearer meetings and calls, with 65 hours of playtime.\n- BoomPop N (KSh 4,500): Deep bass everyday listening, with 82 hours of playtime.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to order, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#OraimoKenya #BoomPopPro #HeadphonesKenya #NairobiTech",
+      "firstComment": "ANC for quiet calls (65h) or extra battery life (82h) — which Oraimo pair fits your week? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Oraimo BoomPop Pro Kenya", "Oraimo BoomPop N", "ANC Headphones Nairobi", "Zentech Electronics"]
     },
     {
       "id": "yt-06",
       "videoPath": "social_ops/yt_shorts_media/yt-06-hp-zbook-15-g8-32gb-workstation.mp4",
       "durationSec": 33.5,
       "pillar": "workstation-laptops",
-      "topic": "HP ZBook 15 G8 (Core i5 11th Gen, 32GB RAM, 512GB SSD) Workstation",
-      "title": "HP ZBook 15 G8 (32GB RAM, 512GB SSD) — Heavy-Duty Laptop in Nairobi",
-      "description": "Meet the HP ZBook 15 G8 mobile workstation: Intel Core i5 11th Gen, 32GB RAM, and 512GB SSD built for engineering, CAD, editing, and heavy multitasking.\n\nTest at our counter in Nairobi CBD before paying.\n\nBrowse laptops in Kenya: https://zentechelectronics.com/collections/laptops\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#HPZBook #WorkstationLaptop #LaptopsKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "HP ZBook 15 G8 Kenya",
-        "32GB RAM Laptop Nairobi",
-        "Workstation Laptop Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "HP ZBook 15 G8 (Core i5 11th Gen, 32GB RAM, 512GB SSD)",
+      "title": "HP ZBook 15 G8 (32GB RAM) Workstation in Nairobi",
+      "description": "If regular consumer laptops freeze when you open AutoCAD, ArchiCAD, Premiere Pro, or heavy data models, meet the HP ZBook 15 G8 mobile workstation.\n\nThis unit packs an Intel Core i5 11th Gen processor, 32GB RAM, and a 512GB SSD in a durable metal chassis you can test at our counter in Nairobi CBD before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to browse workstation laptops, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#HPZBook #WorkstationLaptop #LaptopsKenya #NairobiEngineers",
+      "firstComment": "What heavy software are you running that finally made you upgrade to 32GB RAM? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["HP ZBook 15 G8 Kenya", "32GB RAM Laptop Nairobi", "Workstation Laptop Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-07",
       "videoPath": "social_ops/yt_shorts_media/yt-07-elimutab-et05-pro-et04-et06-kids-tablets.mp4",
       "durationSec": 38.9,
       "pillar": "kids-education",
-      "topic": "ElimuTab Kids Learning Tablets (ET05 Pro, ET04, ET06) — CBC Enabled",
-      "title": "ElimuTab Kids Tablets in Kenya (ET05 Pro, ET04 & 10-Inch ET06)",
-      "description": "CBC-enabled kids learning tablets ready for schoolwork and home revision — comparing the ElimuTab ET05 Pro, ET04, and the bigger 10-inch ET06 with protective case.\n\nElimuTab ET05 Pro: https://zentechelectronics.com/products/elimutab-et05-pro\nElimuTab ET06 (10-inch): https://zentechelectronics.com/products/elimutab-et06-price-in-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#ElimuTab #CBCKenya #KidsTabletKenya #NairobiParents #ZentechElectronics #Shorts",
-      "tags": [
-        "ElimuTab Kenya",
-        "ElimuTab ET05 Pro",
-        "ElimuTab ET06",
-        "CBC Tablet Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "ElimuTab Kids Tablets (ET05 Pro, ET04, 10-Inch ET06)",
+      "title": "ElimuTab Kids Tablets in Kenya (ET05 Pro, ET04 & ET06)",
+      "description": "Looking for a practical CBC-enabled learning tablet for schoolwork and home revision in Kenya? Here is a quick walkthrough of the ElimuTab lineup at Zentech Electronics Kenya — comparing the ET05 Pro, ET04, and the bigger 10-inch ET06 with protective case.\n\nBuilt for learning first, not just mindless scrolling, with durable cases for everyday school use.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live ElimuTab prices, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#ElimuTab #CBCKenya #KidsTabletKenya #NairobiParents",
+      "firstComment": "7-inch compact or 10-inch big screen for your child's CBC homework? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["ElimuTab Kenya", "ElimuTab ET05 Pro", "ElimuTab ET06", "CBC Tablet Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-08",
       "videoPath": "social_ops/yt_shorts_media/yt-08-samsung-galaxy-z-fold-7-sealed-box.mp4",
       "durationSec": 17.7,
       "pillar": "samsung-flagship",
-      "topic": "Samsung Galaxy Z Fold 7 Sealed Box First Look",
+      "topic": "Samsung Galaxy Z Fold 7 Sealed Box in Nairobi CBD",
       "title": "Samsung Galaxy Z Fold 7 Sealed Box in Nairobi CBD",
-      "description": "Up close with the sealed Samsung Galaxy Z Fold 7 retail box at Zentech Electronics Kenya. Inspect the sealed box and verify the serial/IMEI before paying.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-z-fold-7-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyZFold7 #SamsungKenya #FoldablePhone #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung Galaxy Z Fold 7 Kenya",
-        "Z Fold 7 Price Nairobi",
-        "Samsung Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "description": "Up close with the sealed Samsung Galaxy Z Fold 7 retail box at Zentech Electronics Kenya.\n\nFor sealed flagship units, we always let you inspect the sealed box and verify the serial and IMEI before paying so you buy with complete confidence in Nairobi CBD.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live Galaxy Z Fold 7 pricing and specs, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyZFold7 #SamsungKenya #FoldablePhone #NairobiTech",
+      "firstComment": "Would you daily-drive the Galaxy Z Fold 7 as both your phone and work tablet? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung Galaxy Z Fold 7 Kenya", "Z Fold 7 Nairobi", "Samsung Foldable", "Zentech Electronics"]
     },
     {
       "id": "yt-09",
@@ -142,95 +100,65 @@
       "durationSec": 24.4,
       "pillar": "office-setup",
       "topic": "15.6-Inch Touchscreen Portable Monitor (Plug & Play)",
-      "title": "15.6-Inch Touchscreen Portable Monitor — Plug & Play Dual Screen",
-      "description": "Double your laptop workspace anywhere in Nairobi with a 15.6-inch touchscreen plug-and-play portable monitor.\n\nSee portable monitors & live pricing: https://zentechelectronics.com/products/v2com-portable-monitor-p4-tq-touchscreen-price-in-kenya\nAll monitors: https://zentechelectronics.com/collections/monitors\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#PortableMonitor #TouchscreenMonitor #MonitorsKenya #RemoteWorkKenya #ZentechElectronics #Shorts",
-      "tags": [
-        "Portable Monitor Kenya",
-        "Touchscreen Portable Monitor",
-        "Dual Screen Nairobi",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "title": "15.6-Inch Touchscreen Portable Monitor in Nairobi",
+      "description": "Working remotely or travelling with one small laptop screen? This 15.6-inch touchscreen plug-and-play portable monitor gives you an instant second screen anywhere in Nairobi.\n\nIdeal for Excel, coding, trading charts, client presentations, and video timelines without carrying a heavy desktop display.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to see live portable monitor pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#PortableMonitor #TouchscreenMonitor #MonitorsKenya #RemoteWorkKenya",
+      "firstComment": "Once you work on two screens, can you ever go back to one laptop display? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Portable Monitor Kenya", "Touchscreen Monitor Nairobi", "Dual Screen Laptop", "Zentech Electronics"]
     },
     {
       "id": "yt-10",
       "videoPath": "social_ops/yt_shorts_media/yt-10-lenovo-thinkpad-t470s-touchscreen.mp4",
       "durationSec": 26.2,
       "pillar": "workstation-laptops",
-      "topic": "Lenovo ThinkPad T470s (7th Gen Core i5, Touchscreen, 8GB/256GB)",
-      "title": "Lenovo ThinkPad T470s Touchscreen (Core i5, 8GB/256GB) in Nairobi",
-      "description": "Clean Lenovo ThinkPad T470s — 7th Gen Intel Core i5, touchscreen display, 8GB RAM, and 256GB SSD. Budget-friendly business machine you can test at our counter before paying.\n\nCheck live price & specs: https://zentechelectronics.com/products/lenovo-thinkpad-t470-intel-core-i5-7th-gen-8gb-ram-500gb-hdd-14-inches-price-in-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#ThinkPadT470s #LenovoKenya #LaptopsKenya #NairobiCBD #ZentechElectronics #Shorts",
-      "tags": [
-        "Lenovo ThinkPad T470s Kenya",
-        "Touchscreen Laptop Nairobi",
-        "Budget Laptop Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Lenovo ThinkPad T470s Touchscreen (Core i5, 8GB/256GB)",
+      "title": "Lenovo ThinkPad T470s Touchscreen (Core i5, 8GB/256GB)",
+      "description": "Clean Ex-UK Lenovo ThinkPad T470s with 7th Gen Intel Core i5, touchscreen display, 8GB RAM, and 256GB SSD — a reliable, budget-friendly business laptop for campus, remote work, and office tasks in Kenya.\n\nTest the keyboard, touchscreen, ports, and battery at our Nairobi CBD counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live ThinkPad prices, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#ThinkPadT470s #LenovoKenya #LaptopsKenya #NairobiCBD",
+      "firstComment": "ThinkPad T470s or HP EliteBook for a budget work laptop in Nairobi — which one wins? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Lenovo ThinkPad T470s Kenya", "Touchscreen Laptop Nairobi", "Ex-UK Laptops Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-11",
       "videoPath": "social_ops/yt_shorts_media/yt-11-samsung-galaxy-a17-sealed-box.mp4",
       "durationSec": 10.5,
       "pillar": "samsung-lpp",
-      "topic": "Samsung Galaxy A17 Sealed Box — 24 Months Warranty (KSh 22,500)",
-      "title": "Samsung Galaxy A17 Sealed Box (24-Month Warranty) in Kenya",
-      "description": "Sealed Samsung Galaxy A17 with 6.7-inch Super AMOLED display, 50MP OIS camera, and 24-month East Africa warranty. Cash & Lipa Pole Pole available.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-a17-price-in-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyA17 #SamsungKenya #LipaPolePole #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung Galaxy A17 Kenya",
-        "Samsung A17 Price",
-        "Lipa Pole Pole Samsung",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Samsung Galaxy A17 Sealed Box — 24-Month Warranty",
+      "title": "Samsung Galaxy A17 Sealed Box (24-Month Warranty)",
+      "description": "Fresh sealed Samsung Galaxy A17 stock with a 6.7-inch Super AMOLED display, 50MP OIS camera, and official 24-month East Africa warranty.\n\nInspect the sealed box and verify the IMEI before paying. Available on cash and Lipa Pole Pole — ask us for current Deposit and Today upfront figures.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live Galaxy A17 pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyA17 #SamsungKenya #LipaPolePole #BudgetPhonesKenya",
+      "firstComment": "Under KSh 25,000 in Kenya — are you picking Samsung Galaxy A17 or Redmi Note 14? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung Galaxy A17 Kenya", "Samsung A17 Price", "Lipa Pole Pole Samsung", "Zentech Electronics"]
     },
     {
       "id": "yt-12",
       "videoPath": "social_ops/yt_shorts_media/yt-12-lenovo-thinkpad-x270-core-i5.mp4",
       "durationSec": 24.2,
       "pillar": "workstation-laptops",
-      "topic": "Lenovo ThinkPad X270 (6th Gen Core i5, 8GB/256GB) — Affordable Compact Laptop",
-      "title": "Lenovo ThinkPad X270 (Core i5, 8GB/256GB) — Clean Compact Laptop",
-      "description": "Need a compact, reliable laptop for campus, office work, or light daily use? The Lenovo ThinkPad X270 (Core i5 6th Gen, 8GB RAM, 256GB SSD) is clean and ready to test at our counter.\n\nCheck live price & specs: https://zentechelectronics.com/products/refurbished-lenovo-x270-core-i5-8gb-ram-256gb-ssd-price-in-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#ThinkPadX270 #LaptopsKenya #StudentLaptopKenya #NairobiCBD #ZentechElectronics #Shorts",
-      "tags": [
-        "Lenovo ThinkPad X270 Kenya",
-        "Affordable Laptop Nairobi",
-        "Student Laptop Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Lenovo ThinkPad X270 (Core i5, 8GB/256GB) Compact Laptop",
+      "title": "Lenovo ThinkPad X270 (Core i5, 8GB/256GB) Under 22K",
+      "description": "Need a compact, tough, affordable laptop for campus, emails, browsing, and everyday office work? The Lenovo ThinkPad X270 (Core i5 6th Gen, 8GB RAM, 256GB SSD) is light in your backpack and built to last.\n\nTest it in person at our Nairobi CBD counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live X270 stock and pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#ThinkPadX270 #StudentLaptopKenya #LaptopsNairobi #KenyaTech",
+      "firstComment": "Compact 12.5-inch ThinkPad X270 or 14-inch screen for campus and daily commutes? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Lenovo ThinkPad X270 Kenya", "Affordable Laptop Nairobi", "Student Laptop Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-13",
       "videoPath": "social_ops/yt_shorts_media/yt-13-samsung-galaxy-z-fold-5-512gb-hands-on.mp4",
-      "durationSec": 20,
+      "durationSec": 20.0,
       "pillar": "samsung-flagship",
       "topic": "Samsung Galaxy Z Fold 5 (512GB) Hands-On in Nairobi",
-      "title": "Samsung Galaxy Z Fold 5 (512GB) Hands-On at Our Nairobi Counter",
-      "description": "Up-close hands-on with the Samsung Galaxy Z Fold 5 512GB — 7.6-inch 120Hz folding AMOLED display for multitasking, emails, and media. Test hinge and screen at our counter before paying.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyZFold5 #SamsungKenya #FoldablePhone #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung Z Fold 5 Kenya",
-        "Z Fold 5 512GB Nairobi",
-        "Samsung Foldable",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "title": "Samsung Galaxy Z Fold 5 (512GB) Hands-On in Nairobi",
+      "description": "Up-close hands-on with a clean Ex-UK Samsung Galaxy Z Fold 5 512GB — massive 7.6-inch 120Hz folding AMOLED display for multitasking, spreadsheets, PDFs, and media.\n\nTest the hinge, inner screen, cameras, and IMEI at our Nairobi CBD counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live Z Fold 5 pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyZFold5 #SamsungKenya #FoldablePhones #NairobiTech",
+      "firstComment": "Would you pick an Ex-UK Galaxy Z Fold 5 512GB over a standard slab flagship at the same budget? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung Z Fold 5 Kenya", "Z Fold 5 512GB Nairobi", "Samsung Foldable Kenya", "Zentech Electronics"]
     },
     {
       "id": "yt-14",
       "videoPath": "social_ops/yt_shorts_media/yt-14-samsung-galaxy-z-flip-4-bora-purple.mp4",
-      "durationSec": 5,
+      "durationSec": 5.0,
       "pillar": "samsung-flagship",
       "topic": "Samsung Galaxy Z Flip 4 Bora Purple Fan-Out",
-      "title": "Samsung Galaxy Z Flip 4 Bora Purple — Clean Units in Nairobi",
-      "description": "Compact foldable design in Bora Purple — Samsung Galaxy Z Flip 4 units ready for counter inspection at Zentech Electronics Kenya.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-z-flip-4-ex-uk-us-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyZFlip4 #SamsungKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung Z Flip 4 Kenya",
-        "Galaxy Z Flip Nairobi",
-        "Bora Purple",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "title": "Samsung Galaxy Z Flip 4 Bora Purple in Nairobi",
+      "description": "Compact pocket-sized foldable style in Bora Purple — clean Samsung Galaxy Z Flip 4 units ready for physical inspection at Zentech Electronics Kenya.\n\nTest the fold, display, and cameras at our counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live Z Flip 4 pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyZFlip4 #BoraPurple #SamsungKenya #NairobiTech",
+      "firstComment": "Team Z Flip for pocket size or Team Z Fold for the big screen? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung Z Flip 4 Kenya", "Galaxy Z Flip Nairobi", "Bora Purple", "Zentech Electronics"]
     },
     {
       "id": "yt-15",
@@ -238,75 +166,54 @@
       "durationSec": 10.9,
       "pillar": "samsung-flagship",
       "topic": "Samsung Galaxy S22 Ultra Color Lineup on Counter",
-      "title": "Samsung Galaxy S22 Ultra Lineup — Pick Your Color in Nairobi",
-      "description": "Burgundy, Green, White, and Phantom Black — Samsung Galaxy S22 Ultra units ready to inspect at our Nairobi CBD counter before paying.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-s22-ultra-ex-uk-us-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyS22Ultra #SamsungKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung S22 Ultra Kenya",
-        "Galaxy S22 Ultra Nairobi",
-        "Samsung Stock Kenya",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "title": "Samsung Galaxy S22 Ultra — Pick Your Color in Nairobi",
+      "description": "Burgundy, Green, White, or Phantom Black — clean Samsung Galaxy S22 Ultra units lined up and ready for counter testing in Nairobi CBD.\n\nBuilt-in S-Pen, 108MP zoom camera, and flagship AMOLED display at a fraction of new flagship pricing.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live S22 Ultra prices, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyS22Ultra #SamsungKenya #SamsungUltra #NairobiCBD",
+      "firstComment": "Burgundy, Green, White, or Phantom Black — which S22 Ultra color are you picking? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung S22 Ultra Kenya", "Galaxy S22 Ultra Nairobi", "Samsung Stock", "Zentech Electronics"]
     },
     {
       "id": "yt-16",
       "videoPath": "social_ops/yt_shorts_media/yt-16-samsung-galaxy-s23-ultra-lavender-green.mp4",
       "durationSec": 10.7,
       "pillar": "samsung-flagship",
-      "topic": "Samsung Galaxy S23 Ultra — Lavender & Green Hands-On",
-      "title": "Samsung Galaxy S23 Ultra Lavender & Green — Nairobi Shop Look",
-      "description": "Two clean Samsung Galaxy S23 Ultra finishes — Lavender and Green — ready to inspect and test at Zentech Electronics Kenya.\n\nCheck live price & specs: https://zentechelectronics.com/products/samsung-galaxy-s23-ultra-ex-uk-us-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#GalaxyS23Ultra #SamsungKenya #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung S23 Ultra Kenya",
-        "Galaxy S23 Ultra Nairobi",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Samsung Galaxy S23 Ultra Lavender & Green — Nairobi Shop Look",
+      "title": "Samsung Galaxy S23 Ultra Lavender vs Green in Nairobi",
+      "description": "Two clean Samsung Galaxy S23 Ultra finishes — Lavender and Green — ready to inspect and test at Zentech Electronics Kenya.\n\n200MP camera, Snapdragon performance, and built-in S-Pen. Test everything at our counter in Nairobi CBD before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to check live S23 Ultra pricing, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#GalaxyS23Ultra #SamsungKenya #NairobiTech #KenyaPhones",
+      "firstComment": "Lavender or Green on the Galaxy S23 Ultra — which finish looks cleaner in person? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung S23 Ultra Kenya", "Galaxy S23 Ultra Nairobi", "Zentech Electronics"]
     },
     {
       "id": "yt-17",
       "videoPath": "social_ops/yt_shorts_media/yt-17-lenovo-thinkpad-clean-unit-closeup.mp4",
       "durationSec": 22.4,
       "pillar": "workstation-laptops",
-      "topic": "Lenovo ThinkPad Clean Unit Close-Up",
-      "title": "Clean Lenovo ThinkPad Close-Up — Test Before Paying in Nairobi",
-      "description": "Up-close build, hinge, and keyboard inspection of a clean Lenovo ThinkPad at Zentech Electronics Kenya. Test the screen, ports, and battery at our counter before paying.\n\nBrowse laptops: https://zentechelectronics.com/collections/laptops\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#LenovoThinkPad #LaptopsKenya #NairobiCBD #ZentechElectronics #Shorts",
-      "tags": [
-        "Lenovo ThinkPad Kenya",
-        "Laptops Nairobi CBD",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Clean Lenovo ThinkPad Close-Up — Last Piece Check",
+      "title": "Clean Lenovo ThinkPad Close-Up — Test Before Paying",
+      "description": "Up-close build, hinge, and keyboard inspection of a clean Ex-UK Lenovo ThinkPad at Zentech Electronics Kenya.\n\nAlways test the screen, keyboard, USB ports, and battery health at our Nairobi CBD counter before paying.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to see current ThinkPad stock, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#LenovoThinkPad #LaptopsKenya #ExUKLaptops #NairobiCBD",
+      "firstComment": "What is the first thing you test when buying a laptop in Nairobi CBD? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Lenovo ThinkPad Kenya", "Laptops Nairobi CBD", "Ex-UK ThinkPad", "Zentech Electronics"]
     },
     {
       "id": "yt-18",
       "videoPath": "social_ops/yt_shorts_media/yt-18-samsung-galaxy-s-series-counter-lineup.mp4",
       "durationSec": 12.5,
       "pillar": "samsung-flagship",
-      "topic": "Samsung Galaxy S-Series Counter Lineup",
-      "title": "Samsung Galaxy S-Series Lineup at Our Nairobi CBD Counter",
-      "description": "Rows of clean Samsung Galaxy S-series units ready for physical inspection at Zentech Electronics Kenya. Check storage, battery health, and IMEI at the counter before paying.\n\nBrowse Samsung phones: https://zentechelectronics.com/collections/samsung-phones-kenya\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#SamsungKenya #GalaxySSeries #NairobiTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Samsung S Series Kenya",
-        "Samsung Phones Nairobi",
-        "Zentech Electronics",
-        "Shorts"
-      ]
+      "topic": "Samsung Galaxy S-Series Counter Lineup in Nairobi CBD",
+      "title": "Samsung Galaxy S-Series Lineup at Our Nairobi Counter",
+      "description": "Rows of clean Samsung Galaxy S-series units ready for physical inspection at Zentech Electronics Kenya.\n\nCompare display sizes, storage tiers, battery health, and IMEI right at the counter before you pay.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to browse current Samsung stock, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#SamsungKenya #GalaxySSeries #NairobiTech #KenyaTech",
+      "firstComment": "Compact Galaxy S-series or big Ultra screen — which size feels right in your hand? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Samsung S Series Kenya", "Samsung Phones Nairobi", "Zentech Electronics"]
     },
     {
       "id": "yt-19",
       "videoPath": "social_ops/yt_shorts_media/yt-19-zentech-nairobi-cbd-shop-vibes.mp4",
       "durationSec": 7.3,
       "pillar": "shop-culture",
-      "topic": "Zentech Nairobi Shop Energy — Phones & Oraimo Accessories",
-      "title": "Good Vibes at Our Nairobi CBD Electronics Shop",
-      "description": "Real people, real stock, and zero guesswork at Zentech Electronics Kenya.\n\nBrowse our live catalog: https://zentechelectronics.com\n\nVisit our shop: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD\nCall / WhatsApp: +254 739 238 917\n\n#NairobiCBD #KenyaTech #ZentechElectronics #Shorts",
-      "tags": [
-        "Zentech Electronics",
-        "Nairobi CBD Shop",
-        "Kenya Tech",
-        "Shorts"
-      ]
+      "topic": "Zentech Nairobi CBD Shop Energy — Real People, Real Stock",
+      "title": "Real Stock & Good Vibes at Our Nairobi CBD Shop",
+      "description": "Buying electronics in Nairobi should not feel like gambling. Real people, real stock, and transparent counter checks at Zentech Electronics Kenya.\n\nTap @Zentechelectronicskenya for the clickable store link (Link in bio) to browse our live catalog, or WhatsApp +254 739 238 917.\n\nShop location: The Bazaar Plaza, Moi Avenue, 10th Floor, Wing A, Suite 1038, Nairobi CBD.\n\n#NairobiCBD #KenyaTech #ZentechElectronics #MoiAvenue",
+      "firstComment": "Have you visited Suite 1038 at The Bazaar Plaza yet, or do you prefer same-day delivery? Tap @Zentechelectronicskenya for the clickable store link in bio, or WhatsApp +254 739 238 917.",
+      "tags": ["Zentech Electronics", "Nairobi CBD Shop", "Kenya Tech", "Moi Avenue"]
     }
   ]
 }

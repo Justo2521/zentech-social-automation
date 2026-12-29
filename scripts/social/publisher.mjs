@@ -892,9 +892,9 @@ export async function publishToGbp({ summary, actionUrl, imageUrl, refCode, tren
   }
 }
 
-// 8. YOUTUBE SHORTS (Direct YouTube Data API v3 — real MP4 upload or legacy 10s 9:16 flyer fallback)
-export async function publishToYouTubeShorts({ title, description, tags = [], localVideoPath, localImagePath, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'youtube', id: 'dry_yt', title, localVideoPath: localVideoPath || localImagePath };
+// 8. YOUTUBE SHORTS (Direct YouTube Data API v3 — real MP4 upload + auto first comment)
+export async function publishToYouTubeShorts({ title, description, tags = [], firstComment = null, localVideoPath, localImagePath, refCode, trendAngle, format }, { dryRun = true } = {}) {
+  if (dryRun) return { ok: true, dryRun: true, channel: 'youtube', id: 'dry_yt', title, hasFirstComment: Boolean(firstComment), localVideoPath: localVideoPath || localImagePath };
   try {
     let auth;
     if (process.env.YOUTUBE_CLIENT_ID && process.env.YOUTUBE_CLIENT_SECRET && process.env.YOUTUBE_REFRESH_TOKEN) {
@@ -936,12 +936,12 @@ export async function publishToYouTubeShorts({ title, description, tags = [], lo
     }
 
     const videoBuf = fs.readFileSync(mp4Path);
-    const cleanTitle = title.includes('#Shorts') ? title.slice(0, 100) : `${title.slice(0, 91)} #Shorts`;
+    const cleanTitle = title.slice(0, 100);
     const meta = {
       snippet: {
         title: cleanTitle,
         description: description.slice(0, 4800),
-        tags: Array.isArray(tags) && tags.length ? tags.slice(0, 15) : ['ZentechElectronics', 'KenyaTech', 'Nairobi', 'Shorts'],
+        tags: Array.isArray(tags) && tags.length ? tags.slice(0, 15) : ['ZentechElectronics', 'KenyaTech', 'Nairobi'],
         categoryId: '28',
       },
       status: { privacyStatus: 'public', selfDeclaredMadeForKids: false },
@@ -968,9 +968,27 @@ export async function publishToYouTubeShorts({ title, description, tags = [], lo
     const upData = await upRes.json();
     if (!upData.id) throw new Error('YouTube upload failed: ' + JSON.stringify(upData));
 
-    const entry = { publishedAt: new Date().toISOString(), channel: 'youtube', refCode, trendAngle, format, id: upData.id, url: `https://youtube.com/shorts/${upData.id}` };
+    let firstCommentId = null;
+    if (firstComment) {
+      try {
+        const cRes = await fetch('https://www.googleapis.com/youtube/v3/commentThreads?part=snippet', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            snippet: {
+              videoId: upData.id,
+              topLevelComment: { snippet: { textOriginal: firstComment } },
+            },
+          }),
+        });
+        const cData = await cRes.json();
+        if (cRes.ok && cData.id) firstCommentId = cData.id;
+      } catch {}
+    }
+
+    const entry = { publishedAt: new Date().toISOString(), channel: 'youtube', refCode, trendAngle, format, id: upData.id, url: `https://youtube.com/shorts/${upData.id}`, firstCommentId };
     appendPublishLog(entry);
-    return { ok: true, entry };
+    return { ok: true, entry, firstCommentId };
   } catch (err) {
     return { ok: false, error: err.message, failedFile: recordFailure('youtube', refCode, err.message) };
   }
