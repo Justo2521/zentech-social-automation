@@ -1,0 +1,18 @@
+[
+  {
+    "id": "bsky-ny-2027",
+    "scheduledDate": "2027-01-01",
+    "slot": "slot1",
+    "format": "SHOP_PHOTO",
+    "pillar": "Seasonal",
+    "posts": [
+      "Happy New Year 2027 from all of us at Zentech Electronics Kenya. Wishing Nairobi's builders, engineers, founders, and creators a high-uptime year ahead. Here is to zero dropped calls, clean hardware, and smarter upgrades. https://zentechelectronics.com #KenyaTech #Nairobi"
+    ],
+    "localImages": [
+      {
+        "path": "social_ops/special_media/ny_2027_x.jpg",
+        "alt": "Happy New Year 2027 greeting graphic from Zentech Electronics Kenya in Nairobi CBD."
+      }
+    ]
+  }
+]

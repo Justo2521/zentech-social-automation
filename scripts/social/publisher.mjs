@@ -333,49 +333,170 @@ export async function publishThreadChainToThreads(
   return { ok: true, dryRun, postedIds, rootId: postedIds[0], linkReplyId };
 }
 
-// 5. BLUESKY (Direct AT Protocol — clickable UTM link + flyer image)
-export async function publishToBluesky({ text, linkDisplay, linkUrl, localImagePath, altText, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'bluesky', id: 'dry_bsky' };
-  try {
-    const handle = (process.env.BSKY_HANDLE || '').replace(/^https?:\/\/bsky\.app\/profile\//i, '').replace(/^@/, '').trim();
-    const pass = (process.env.BSKY_APP_PASSWORD || '').trim();
-    if (!handle || !pass) throw new Error('BSKY_HANDLE or BSKY_APP_PASSWORD missing');
+// 5. BLUESKY (Direct AT Protocol — Rich Link Cards, Multi-Image + Alt Text, Auto Facets, Native Threads)
+function buildBlueskyFacets(text, linkDisplay = null, linkUrl = null) {
+  const enc = new TextEncoder();
+  const facets = [];
+  const usedRanges = [];
 
-    const sessRes = await fetch('https://bsky.social/xrpc/com.atproto.server.createSession', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ identifier: handle, password: pass }),
+  const byteOffset = (charIdx) => enc.encode(text.slice(0, charIdx)).length;
+  const overlaps = (s, e) => usedRanges.some(([rs, re]) => s < re && e > rs);
+
+  if (linkDisplay && linkUrl && text.includes(linkDisplay)) {
+    const idx = text.indexOf(linkDisplay);
+    const byteStart = byteOffset(idx);
+    const byteEnd = byteStart + enc.encode(linkDisplay).length;
+    facets.push({
+      index: { byteStart, byteEnd },
+      features: [{ $type: 'app.bsky.richtext.facet#link', uri: linkUrl }],
     });
-    const sess = await sessRes.json();
-    if (!sess.accessJwt) throw new Error('Bluesky login failed: ' + JSON.stringify(sess));
+    usedRanges.push([byteStart, byteEnd]);
+  }
+
+  // Auto-detect https:// URLs in text
+  const urlRe = /https?:\/\/[^\s)>,]+/g;
+  let m;
+  while ((m = urlRe.exec(text)) !== null) {
+    const raw = m[0].replace(/[.,;:!?]+$/, '');
+    const byteStart = byteOffset(m.index);
+    const byteEnd = byteStart + enc.encode(raw).length;
+    if (!overlaps(byteStart, byteEnd)) {
+      facets.push({
+        index: { byteStart, byteEnd },
+        features: [{ $type: 'app.bsky.richtext.facet#link', uri: raw }],
+      });
+      usedRanges.push([byteStart, byteEnd]);
+    }
+  }
+
+  // Auto-detect #Hashtags (Bluesky Discovery & Custom Feeds)
+  const tagRe = /(^|[\s(])#([A-Za-z][A-Za-z0-9_]{1,40})\b/g;
+  while ((m = tagRe.exec(text)) !== null) {
+    const hashIdx = m.index + m[1].length;
+    const tagStr = `#${m[2]}`;
+    const byteStart = byteOffset(hashIdx);
+    const byteEnd = byteStart + enc.encode(tagStr).length;
+    if (!overlaps(byteStart, byteEnd)) {
+      facets.push({
+        index: { byteStart, byteEnd },
+        features: [{ $type: 'app.bsky.richtext.facet#tag', tag: m[2] }],
+      });
+      usedRanges.push([byteStart, byteEnd]);
+    }
+  }
+
+  facets.sort((a, b) => a.index.byteStart - b.index.byteStart);
+  return facets;
+}
+
+async function createBlueskySession() {
+  const handle = (process.env.BSKY_HANDLE || '').replace(/^https?:\/\/bsky\.app\/profile\//i, '').replace(/^@/, '').trim();
+  const pass = (process.env.BSKY_APP_PASSWORD || '').trim();
+  if (!handle || !pass) throw new Error('BSKY_HANDLE or BSKY_APP_PASSWORD missing');
+
+  const sessRes = await fetch('https://bsky.social/xrpc/com.atproto.server.createSession', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ identifier: handle, password: pass }),
+  });
+  const sess = await sessRes.json();
+  if (!sess.accessJwt) throw new Error('Bluesky login failed: ' + JSON.stringify(sess));
+  return sess;
+}
+
+async function uploadBlueskyImageBlob(accessJwt, localPath, maxDim = 1400, quality = 85) {
+  const abs = path.resolve(localPath);
+  if (!fs.existsSync(abs)) throw new Error(`Bluesky image not found: ${abs}`);
+  const { data, info } = await sharp(abs)
+    .resize(maxDim, maxDim, { fit: 'inside', withoutEnlargement: true })
+    .jpeg({ quality, mozjpeg: true })
+    .toBuffer({ resolveWithObject: true });
+
+  const bRes = await fetch('https://bsky.social/xrpc/com.atproto.repo.uploadBlob', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${accessJwt}`, 'Content-Type': 'image/jpeg' },
+    body: data,
+  });
+  const bJson = await bRes.json();
+  if (!bJson.blob) throw new Error('Bluesky uploadBlob failed: ' + JSON.stringify(bJson));
+  return { blob: bJson.blob, width: info.width, height: info.height };
+}
+
+export async function publishToBluesky(
+  {
+    text,
+    linkDisplay = null,
+    linkUrl = null,
+    localImagePath = null,
+    altText = null,
+    localImages = null,
+    linkCard = null,
+    reply = null,
+    session = null,
+    refCode,
+    trendAngle,
+    format,
+  },
+  { dryRun = true } = {}
+) {
+  if (dryRun) {
+    return {
+      ok: true,
+      dryRun: true,
+      channel: 'bluesky',
+      id: `dry_bsky_${Date.now()}`,
+      uri: `at://did:plc:dry/app.bsky.feed.post/dry_${Date.now()}`,
+      cid: `bafydry${Date.now()}`,
+      hasLinkCard: Boolean(linkCard),
+      imageCount: Array.isArray(localImages) ? localImages.length : (localImagePath ? 1 : 0),
+    };
+  }
+  try {
+    const sess = session || await createBlueskySession();
 
     let embed;
-    if (localImagePath && fs.existsSync(localImagePath)) {
-      const jpgBuf = await sharp(localImagePath).resize(900, 1125, { fit: 'inside' }).jpeg({ quality: 85 }).toBuffer();
-      const bRes = await fetch('https://bsky.social/xrpc/com.atproto.repo.uploadBlob', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${sess.accessJwt}`, 'Content-Type': 'image/jpeg' },
-        body: jpgBuf,
-      });
-      const bJson = await bRes.json();
-      if (bJson.blob) {
-        embed = {
-          $type: 'app.bsky.embed.images',
-          images: [{ alt: (altText || text).slice(0, 120), image: bJson.blob }],
-        };
+    const imgList = Array.isArray(localImages) && localImages.length > 0
+      ? localImages
+      : (localImagePath ? [{ path: localImagePath, alt: altText || text }] : []);
+
+    if (imgList.length > 0) {
+      const uploaded = [];
+      for (const item of imgList.slice(0, 4)) {
+        const imgPath = typeof item === 'string' ? item : item.path;
+        const imgAlt = (typeof item === 'string' ? (altText || text) : (item.alt || altText || text)).slice(0, 1000);
+        const up = await uploadBlueskyImageBlob(sess.accessJwt, imgPath, 1400, 85);
+        uploaded.push({
+          alt: imgAlt,
+          image: up.blob,
+          aspectRatio: { width: up.width, height: up.height },
+        });
       }
+      embed = { $type: 'app.bsky.embed.images', images: uploaded };
+    } else if (linkCard && linkCard.uri) {
+      const external = {
+        uri: linkCard.uri,
+        title: String(linkCard.title || 'Zentech Electronics Kenya').slice(0, 120),
+        description: String(linkCard.description || 'Verified tech and electronics in Nairobi CBD.').slice(0, 240),
+      };
+      if (linkCard.thumbPath && fs.existsSync(path.resolve(linkCard.thumbPath))) {
+        const upThumb = await uploadBlueskyImageBlob(sess.accessJwt, linkCard.thumbPath, 1000, 82);
+        external.thumb = upThumb.blob;
+      }
+      embed = { $type: 'app.bsky.embed.external', external };
     }
 
-    const enc = new TextEncoder();
-    const facets = [];
-    if (linkDisplay && linkUrl && text.includes(linkDisplay)) {
-      const idx = text.indexOf(linkDisplay);
-      const start = enc.encode(text.slice(0, idx)).length;
-      facets.push({
-        index: { byteStart: start, byteEnd: start + enc.encode(linkDisplay).length },
-        features: [{ $type: 'app.bsky.richtext.facet#link', uri: linkUrl }],
-      });
-    }
+    const cleanText = String(text).slice(0, 300);
+    const facets = buildBlueskyFacets(cleanText, linkDisplay, linkUrl);
+
+    const record = {
+      $type: 'app.bsky.feed.post',
+      text: cleanText,
+      langs: ['en'],
+      createdAt: new Date().toISOString(),
+    };
+    if (facets.length > 0) record.facets = facets;
+    if (embed) record.embed = embed;
+    if (reply && reply.root && reply.parent) record.reply = reply;
 
     const postRes = await fetch('https://bsky.social/xrpc/com.atproto.repo.createRecord', {
       method: 'POST',
@@ -383,19 +504,79 @@ export async function publishToBluesky({ text, linkDisplay, linkUrl, localImageP
       body: JSON.stringify({
         repo: sess.did,
         collection: 'app.bsky.feed.post',
-        record: { $type: 'app.bsky.feed.post', text: text.slice(0, 298), facets, createdAt: new Date().toISOString(), ...(embed ? { embed } : {}) },
+        record,
       }),
     });
     const postJson = await postRes.json();
-    if (!postJson.uri) throw new Error('Bluesky post failed: ' + JSON.stringify(postJson));
+    if (!postJson.uri || !postJson.cid) throw new Error('Bluesky post failed: ' + JSON.stringify(postJson));
 
     const rkey = postJson.uri.split('/').pop();
-    const entry = { publishedAt: new Date().toISOString(), channel: 'bluesky', refCode, trendAngle, format, id: rkey, url: `https://bsky.app/profile/${sess.handle}/post/${rkey}` };
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'bluesky',
+      refCode,
+      trendAngle,
+      format,
+      id: rkey,
+      uri: postJson.uri,
+      cid: postJson.cid,
+      url: `https://bsky.app/profile/${sess.handle}/post/${rkey}`,
+    };
     appendPublishLog(entry);
     return { ok: true, entry };
   } catch (err) {
-    return { ok: false, error: err.message, failedFile: recordFailure('bluesky', refCode, err.message) };
+    return { ok: false, error: err.message, failedFile: recordFailure('bluesky', refCode, err.message, { text }) };
   }
+}
+
+export async function publishThreadToBluesky(
+  { posts, localImages = null, linkCard = null, refCode, trendAngle, format },
+  { dryRun = true } = {}
+) {
+  if (!Array.isArray(posts) || posts.length === 0) {
+    return { ok: false, error: 'publishThreadToBluesky requires non-empty posts array' };
+  }
+  const sess = dryRun ? null : await createBlueskySession();
+  const posted = [];
+  let rootRef = null;
+  let parentRef = null;
+
+  for (let i = 0; i < posts.length; i++) {
+    const isFirst = i === 0;
+    const isLast = i === posts.length - 1;
+    const itemImages = isFirst && Array.isArray(localImages) && localImages.length > 0 ? localImages : null;
+    // Attach linkCard to the last post (or first post if single-post and no images)
+    const itemCard = linkCard && ((posts.length === 1 && !itemImages) || (posts.length > 1 && isLast)) ? linkCard : null;
+
+    const res = await publishToBluesky(
+      {
+        text: posts[i],
+        localImages: itemImages,
+        linkCard: itemCard,
+        reply: rootRef && parentRef ? { root: rootRef, parent: parentRef } : null,
+        session: sess,
+        refCode: posts.length > 1 ? `${refCode}_P${i + 1}` : refCode,
+        trendAngle,
+        format,
+      },
+      { dryRun }
+    );
+    if (!res.ok) return { ok: false, error: `Bluesky post ${i + 1} failed: ${res.error}`, posted };
+
+    const ref = { uri: res.entry?.uri || res.uri, cid: res.entry?.cid || res.cid };
+    if (!rootRef) rootRef = ref;
+    parentRef = ref;
+    posted.push(res.entry || res);
+    if (!dryRun && i < posts.length - 1) await new Promise(r => setTimeout(r, 1200));
+  }
+
+  return {
+    ok: true,
+    dryRun,
+    posted,
+    rootId: posted[0]?.id,
+    rootUrl: posted[0]?.url || null,
+  };
 }
 
 // 6. X / TWITTER (Direct OAuth 2.0 with auto-refresh + R2 token persistence for GitHub Actions)

@@ -1,0 +1,75 @@
+name: Bluesky Daily Engine (2x/day EAT Experiment)
+
+on:
+  schedule:
+    # Week 1: 08:45 EAT (05:45 UTC) & 13:15 EAT (10:15 UTC)
+    - cron: '45 5 * * *'
+    - cron: '15 10 * * *'
+    # Week 2: 10:00 EAT (07:00 UTC) & 17:00 EAT (14:00 UTC)
+    - cron: '0 7 * * *'
+    - cron: '0 14 * * *'
+    # Week 3: 11:30 EAT (08:30 UTC) & 20:00 EAT (17:00 UTC)
+    - cron: '30 8 * * *'
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Force slot (slot1, slot2, or auto)'
+        required: false
+        default: 'auto'
+      mode:
+        description: 'Run mode (live or dry-run)'
+        required: false
+        default: 'dry-run'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-bluesky:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore .env from ENV_FILE secret
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" > .env
+          fi
+
+      - name: Run Bluesky Daily Publisher
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ github.event.inputs.mode }}" = "live" ]; then
+              ARGS="$ARGS --live"
+            fi
+            if [ "${{ github.event.inputs.slot }}" = "slot1" ] || [ "${{ github.event.inputs.slot }}" = "slot2" ]; then
+              ARGS="$ARGS --slot=${{ github.event.inputs.slot }}"
+            fi
+          else
+            ARGS="--live"
+          fi
+          node scripts/social/run_bluesky_daily.mjs $ARGS
+
+      - name: Commit updated Bluesky state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/bluesky_state.json social_ops/state/publish_log.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(bluesky): update daily publish state"
+            git push
+          fi
