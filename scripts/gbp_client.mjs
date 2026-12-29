@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import fs from 'fs';
 import { OAuth2Client } from 'google-auth-library';
 
@@ -12,8 +13,15 @@ export const GBP_CONFIG = {
 };
 
 export async function getGBPClient() {
+  // Cloud-first: use GBP_CLIENT_ID / GBP_CLIENT_SECRET / GBP_REFRESH_TOKEN from .env / GitHub ENV_FILE
+  if (process.env.GBP_CLIENT_ID && process.env.GBP_CLIENT_SECRET && process.env.GBP_REFRESH_TOKEN) {
+    const oAuth2Client = new OAuth2Client(process.env.GBP_CLIENT_ID, process.env.GBP_CLIENT_SECRET);
+    oAuth2Client.setCredentials({ refresh_token: process.env.GBP_REFRESH_TOKEN });
+    return oAuth2Client;
+  }
+
   if (!fs.existsSync(SECRET_PATH) || !fs.existsSync(TOKEN_PATH)) {
-    throw new Error('GBP credentials not found in secrets/');
+    throw new Error('GBP credentials not found in .env (GBP_CLIENT_ID/SECRET/REFRESH_TOKEN) or secrets/');
   }
 
   const rawCreds = JSON.parse(fs.readFileSync(SECRET_PATH, 'utf8'));

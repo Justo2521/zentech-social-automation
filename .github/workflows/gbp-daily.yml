@@ -1,0 +1,54 @@
+name: Zentech Google Business Profile Daily Automation (1x/Day)
+
+on:
+  schedule:
+    # Daily at 10:00 EAT (07:00 UTC)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run in dry-run mode (true = no live post)'
+        required: true
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  gbp-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore .env from single ENV_FILE secret
+        env:
+          ENV_FILE_CONTENT: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -n "$ENV_FILE_CONTENT" ]; then
+            printf '%s\n' "$ENV_FILE_CONTENT" > .env
+          fi
+
+      - name: Run GBP Daily Publisher
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/social/run_gbp_daily.mjs --force
+          else
+            node scripts/social/run_gbp_daily.mjs --live
+          fi
+
+      - name: Commit updated GBP state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/gbp_state.json || true
+          git diff --staged --quiet || (git commit -m "chore(gbp): record published daily post state" && git pull --rebase origin main || true && git push origin HEAD:main)
