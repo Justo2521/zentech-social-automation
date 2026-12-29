@@ -1,0 +1,25 @@
+{
+  "experimentStartDate": "2026-12-29",
+  "winningWeekIndex": 0,
+  "publishedIds": [
+    "li-01"
+  ],
+  "publishedOverrideIds": [],
+  "publishedSlots": {
+    "2026-12-29:slot2": "li-01"
+  },
+  "history": [
+    {
+      "postId": "li-01",
+      "isOverride": false,
+      "slot": "slot2",
+      "eatDate": "2026-12-29",
+      "eatWindow": "19:30 EAT",
+      "experimentWeek": 1,
+      "visualType": "scrappy_existing",
+      "pillar": "office-hardware",
+      "bufferPostId": "6b33fd9b929979eff761c9b8",
+      "publishedAt": "2026-12-29T18:36:21.859Z"
+    }
+  ]
+}

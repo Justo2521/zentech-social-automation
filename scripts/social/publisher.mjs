@@ -33,10 +33,26 @@ function recordFailure(channel, refCode, errorMsg, payload = {}) {
 }
 
 // 1. BUFFER API (LinkedIn Personal, TikTok, Substack, Pinterest)
-export async function publishToBufferChannel({ channel, text, imageUrl, altText, firstComment, pinterestMeta, refCode, trendAngle, format }, { dryRun = true } = {}) {
+export async function publishToBufferChannel({ channel, text, imageUrl, imageUrls, altText, firstComment, pinterestMeta, tiktokMeta, refCode, trendAngle, format }, { dryRun = true } = {}) {
   const channelId = BUFFER_CHANNELS[channel];
   if (!channelId) return { ok: false, error: `Unknown Buffer channel: ${channel}` };
-  if (dryRun) return { ok: true, dryRun: true, channel, id: `dry_${channel}`, hasFirstComment: Boolean(firstComment), pinterestMeta: pinterestMeta || null };
+  const resolvedImages = Array.isArray(imageUrls) && imageUrls.length > 0
+    ? imageUrls.slice(0, 10)
+    : imageUrl
+      ? [imageUrl]
+      : [];
+  if (dryRun) {
+    return {
+      ok: true,
+      dryRun: true,
+      channel,
+      id: `dry_${channel}`,
+      assetCount: resolvedImages.length,
+      hasFirstComment: Boolean(firstComment),
+      pinterestMeta: pinterestMeta || null,
+      tiktokMeta: tiktokMeta || null,
+    };
+  }
 
   try {
     const token = process.env.BUFFER_API_KEY;
@@ -48,8 +64,15 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
       schedulingType: 'automatic',
       mode: 'shareNow',
     };
-    if (imageUrl) {
-      input.assets = [{ image: { url: imageUrl, metadata: { altText: (altText || text).slice(0, 120) } } }];
+    if (resolvedImages.length > 0) {
+      input.assets = resolvedImages.map((url, idx) => ({
+        image: {
+          url,
+          metadata: {
+            altText: (Array.isArray(altText) ? altText[idx] : altText || text || '').slice(0, 120),
+          },
+        },
+      }));
     }
     if (channel === 'linkedin' && firstComment) {
       input.metadata = { linkedin: { firstComment } };
@@ -63,6 +86,15 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
         },
       };
     }
+    if (channel === 'tiktok' && tiktokMeta) {
+      const tt = {
+        isAiGenerated: Boolean(tiktokMeta.isAiGenerated ?? false),
+      };
+      if (tiktokMeta.title) {
+        tt.title = String(tiktokMeta.title).slice(0, 90);
+      }
+      input.metadata = { ...(input.metadata || {}), tiktok: tt };
+    }
 
     const mutation = `mutation CreatePost($input: CreatePostInput!) {
       createPost(input: $input) {
@@ -71,15 +103,28 @@ export async function publishToBufferChannel({ channel, text, imageUrl, altText,
       }
     }`;
 
-    const res = await fetch('https://api.buffer.com/graphql', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ query: mutation, variables: { input } }),
-      signal: AbortSignal.timeout(25000),
-    });
-    const json = await res.json();
-    const post = json?.data?.createPost?.post;
-    const errMsg = json?.data?.createPost?.message || json?.errors?.[0]?.message;
+    const sendMutation = async (payloadInput) => {
+      const res = await fetch('https://api.buffer.com/graphql', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ query: mutation, variables: { input: payloadInput } }),
+        signal: AbortSignal.timeout(25000),
+      });
+      return res.json();
+    };
+
+    let json = await sendMutation(input);
+    let post = json?.data?.createPost?.post;
+    let errMsg = json?.data?.createPost?.message || json?.errors?.[0]?.message;
+
+    // Buffer Free plan blocks LinkedIn firstComment — auto-retry cleanly without firstComment
+    if (!post?.id && channel === 'linkedin' && /first comment requires a paid plan/i.test(errMsg || '') && input.metadata?.linkedin?.firstComment) {
+      const fallbackInput = { ...input };
+      delete fallbackInput.metadata;
+      json = await sendMutation(fallbackInput);
+      post = json?.data?.createPost?.post;
+      errMsg = json?.data?.createPost?.message || json?.errors?.[0]?.message;
+    }
     if (!post?.id) throw new Error(errMsg || JSON.stringify(json));
 
     const entry = { publishedAt: new Date().toISOString(), channel, refCode, trendAngle, format, id: post.id, schedulingType: post.schedulingType, externalLink: post.externalLink || null };
