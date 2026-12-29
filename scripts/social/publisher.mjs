@@ -1011,7 +1011,11 @@ async function getValidXAccessToken() {
   let tok = null;
 
   if (isR2Configured()) {
-    tok = await loadXTokensFromR2();
+    try {
+      tok = await loadXTokensFromR2();
+    } catch (e) {
+      console.warn('[X] R2 token load failed, falling back to local token file:', e.message);
+    }
   }
   if (!tok && fs.existsSync(tokenPath)) {
     tok = JSON.parse(fs.readFileSync(tokenPath, 'utf8'));
@@ -1041,7 +1045,11 @@ async function getValidXAccessToken() {
 
   const updated = { ...fresh, saved_at: new Date().toISOString() };
   if (isR2Configured()) {
-    await saveXTokensToR2(updated);
+    try {
+      await saveXTokensToR2(updated);
+    } catch (e) {
+      console.warn('[X] R2 token save failed (continuing with local token file):', e.message);
+    }
   }
   if (fs.existsSync(path.dirname(tokenPath))) {
     fs.writeFileSync(tokenPath, JSON.stringify(updated, null, 2));
