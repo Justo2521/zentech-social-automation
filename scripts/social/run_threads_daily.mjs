@@ -2,7 +2,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { publishThreadChainToThreads } from './publisher.mjs';
-import { isR2Configured, putR2Object } from './r2_storage.mjs';
+import { uploadImagesToShopifyCdn } from './shopify_cdn_upload.mjs';
 
 const BANK_PATH = path.resolve('social_ops/threads_60_bank.json');
 const OVERRIDE_PATH = path.resolve('social_ops/threads_override.json');
@@ -86,21 +86,14 @@ function pickNextPost(bank, overrides, state, slot, todayEat) {
 async function uploadImagesToR2(localImages, postId) {
   if (!localImages?.length) return [];
   if (DRY_RUN) {
-    return localImages.map((p, i) => `https://r2-dry-run.local/threads/${postId}_${i}_${path.basename(p)}`);
+    return localImages.map((p, i) => `https://shopify-cdn-dry-run.local/threads/${postId}_${i}_${path.basename(p)}`);
   }
-  if (!isR2Configured()) {
-    throw new Error('Cloudflare R2 is required to host public HTTPS image URLs for Threads API');
-  }
-  const urls = [];
-  for (let i = 0; i < localImages.length; i++) {
-    const abs = path.resolve(localImages[i]);
+  const absPaths = localImages.map((p) => {
+    const abs = path.resolve(p);
     if (!fs.existsSync(abs)) throw new Error(`Missing local image: ${abs}`);
-    const buf = fs.readFileSync(abs);
-    const key = `threads/${postId}_${i}_${path.basename(abs)}`;
-    const url = await putR2Object(key, buf, 'image/jpeg');
-    urls.push(url);
-  }
-  return urls;
+    return abs;
+  });
+  return await uploadImagesToShopifyCdn(absPaths, `zentech-th-${postId}`);
 }
 
 async function main() {

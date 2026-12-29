@@ -2,7 +2,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { publishToBufferChannel } from './publisher.mjs';
-import { isR2Configured, putR2Object } from './r2_storage.mjs';
+import { uploadImagesToShopifyCdn } from './shopify_cdn_upload.mjs';
 
 const BANK_PATH = path.resolve('social_ops/linkedin_60_bank.json');
 const OVERRIDE_PATH = path.resolve('social_ops/linkedin_override.json');
@@ -146,14 +146,11 @@ async function main() {
   let imageUrl = post.r2Url || null;
   if (!imageUrl && post.localJpg && fs.existsSync(path.resolve(post.localJpg))) {
     if (!DRY_RUN) {
-      if (!isR2Configured()) {
-        throw new Error('Cloudflare R2 credentials missing in .env — cannot upload LinkedIn visual to public R2 URL.');
-      }
-      const buf = fs.readFileSync(path.resolve(post.localJpg));
-      imageUrl = await putR2Object(post.r2Key || `linkedin_month1/${path.basename(post.localJpg)}`, buf, 'image/jpeg');
-      console.log(`Uploaded to Cloudflare R2: ${imageUrl}`);
+      const [cdnUrl] = await uploadImagesToShopifyCdn([path.resolve(post.localJpg)], `zentech-li-${post.id}`);
+      imageUrl = cdnUrl;
+      console.log(`Uploaded to Shopify CDN: ${imageUrl}`);
     } else {
-      imageUrl = `https://r2-dry-run.local/${post.r2Key || path.basename(post.localJpg)}`;
+      imageUrl = `https://shopify-cdn-dry-run.local/${post.id}.jpg`;
     }
   }
   console.log(`Image URL: ${imageUrl || '(missing)'}`);
