@@ -1,0 +1,1096 @@
+{
+  "generatedAt": "2026-12-29T19:08:48.445Z",
+  "totalCarousels": 60,
+  "cadence": "2/day (12:30 EAT & 19:30 EAT) — 30 days autonomous via Buffer automatic",
+  "formatCounts": {
+    "battle": 14,
+    "checklist": 12,
+    "tier_drop": 12,
+    "lpp_reality": 10,
+    "hero_search": 12
+  },
+  "items": [
+    {
+      "id": "tt-d01-s1",
+      "day": 1,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "obsidian",
+      "handleA": "apple-iphone-xr-all-day-battery-amp-powerful-performance-6-1-inch-liquid-retina-hd-display-the-a12-bionic-chip-and-an-advanced-12mp-camera",
+      "handleB": "samsung-galaxy-a17-price-in-kenya",
+      "label": "iPhone vs Samsung",
+      "approxK": 24
+    },
+    {
+      "id": "tt-d01-s2",
+      "day": 1,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "editorialLight",
+      "key": "exuk-iphone-5pt",
+      "kicker": "EX-UK IPHONE CHECKLIST NAIROBI",
+      "hook": "Buying an Ex-UK iPhone in Nairobi? Check These 4 Things First",
+      "sub": "Save this before sending M-Pesa on Moi Avenue.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "True Tone & Original Display",
+          "body": "Open Control Center brightness slider — missing True Tone often flags a swapped screen."
+        },
+        {
+          "num": "02",
+          "title": "Parts & Service History",
+          "body": "Settings -> General -> About must show zero Unknown Part alerts on display or camera."
+        },
+        {
+          "num": "03",
+          "title": "Face ID & Camera 0.5x/3x",
+          "body": "Register your own Face ID and test ultrawide + telephoto zoom live at our counter."
+        },
+        {
+          "num": "04",
+          "title": "Zero MDM & Clean iCloud",
+          "body": "Confirm Settings shows Sign in to your iPhone and zero Remote Management profiles."
+        }
+      ],
+      "catFilter": "iphone",
+      "hashtags": "#iPhoneKenya #ExUKiPhoneNairobi #NairobiTech #MoiAvenue #PhonesInKenya",
+      "pickHandles": [
+        "apple-iphone-13-pro-max",
+        "apple-iphone-16-pro"
+      ]
+    },
+    {
+      "id": "tt-d02-s1",
+      "day": 2,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "cobalt",
+      "key": "tier-1",
+      "label": "3 Smartphones Under KSh 20,000",
+      "handles": [
+        "itel-a06-2gb-32gb-affordable-large-display-8mp-camera",
+        "itel-a200-plus-kenya",
+        "products-tecno-spark-50-6700mah-50mp-128gb-kenya"
+      ],
+      "hashtags": "#BudgetPhonesKenya #PhonesUnder20K #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d02-s2",
+      "day": 2,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "lpp_reality",
+      "theme": "charcoalMint",
+      "handle": "zte-a76-price-in-kenya",
+      "short": "ZTE A76",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d03-s1",
+      "day": 3,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "hero_search",
+      "theme": "obsidian",
+      "handle": "iphone-17-pro-max-6-9-oled-fast-a19-pro-chip-prices-in-kenya",
+      "short": "Apple iPhone 17 Pro Max",
+      "cat": "iphone"
+    },
+    {
+      "id": "tt-d03-s2",
+      "day": 3,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "editorialLight",
+      "handleA": "iphone-11-dual-camera-a13-bionic-all-day-battery-life-6-1-inch-liquid-retina-hd-display",
+      "handleB": "samsung-galaxy-s20-plus-5g-128gb",
+      "label": "iPhone vs Samsung",
+      "approxK": 29
+    },
+    {
+      "id": "tt-d04-s1",
+      "day": 4,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "checklist",
+      "theme": "cobalt",
+      "key": "moi-avenue-brokers",
+      "kicker": "MOI AVENUE PHONE SHOPPING GUIDE",
+      "hook": "Stop Getting Hijacked by Moi Avenue Street Brokers",
+      "sub": "4 rules for buying safely around The Bazaar Plaza.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Walk Straight to the Suite",
+          "body": "Never follow street touts claiming a shop moved — take the lift straight to 10th Flr Suite 1038."
+        },
+        {
+          "num": "02",
+          "title": "Verify Live Website Price",
+          "body": "Cross-check zentechelectronics.com before paying so nobody adds a broker commission."
+        },
+        {
+          "num": "03",
+          "title": "Test Before M-Pesa Leaves",
+          "body": "Sealed boxes: verify IMEI first. Ex-UK units: test SIM, Wi-Fi, cameras & speakers at the counter."
+        },
+        {
+          "num": "04",
+          "title": "Official Receipt & Serial",
+          "body": "Always leave with a stamped receipt matching your exact device IMEI or serial number."
+        }
+      ],
+      "catFilter": "smartphone",
+      "hashtags": "#MoiAvenue #NairobiCBD #PhonesInKenya #BazaarPlaza #NairobiTech",
+      "pickHandles": [
+        "samsung-galaxy-a37-5g-256gb-kenya",
+        "samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support"
+      ]
+    },
+    {
+      "id": "tt-d04-s2",
+      "day": 4,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "tier_drop",
+      "theme": "charcoalMint",
+      "key": "tier-2",
+      "label": "3 Smartphones Under KSh 35,000",
+      "handles": [
+        "oppo-a6x-price-in-kenya",
+        "iphone-11-dual-camera-a13-bionic-all-day-battery-life-6-1-inch-liquid-retina-hd-display",
+        "samsung-galaxy-s22-plus-6-6-amoled-120hz-pro-camera-128gb"
+      ],
+      "hashtags": "#PhonesUnder35K #SamsungKenya #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d05-s1",
+      "day": 5,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "lpp_reality",
+      "theme": "obsidian",
+      "handle": "samsung-galaxy-a06-6-7-display-50mp-camera-5000mah-battery",
+      "short": "Samsung Galaxy A06",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d05-s2",
+      "day": 5,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "editorialLight",
+      "handle": "apple-iphone-18-pro",
+      "short": "Apple iPhone 18 Pro",
+      "cat": "iphone"
+    },
+    {
+      "id": "tt-d06-s1",
+      "day": 6,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "cobalt",
+      "handleA": "apple-iphone-xs-powerful-performance-sleek-design-5-8-inch-super-retina-oled-display-powerful-a12-bionic-chip-and-an-advanced-dual-camera-system",
+      "handleB": "samsung-galaxy-s20-plus-5g-128gb",
+      "label": "iPhone vs Samsung",
+      "approxK": 31
+    },
+    {
+      "id": "tt-d06-s2",
+      "day": 6,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "charcoalMint",
+      "key": "esim-vs-physical-ke",
+      "kicker": "ESIM VS PHYSICAL SIM KENYA",
+      "hook": "eSIM iPhone in Kenya: Scam or Actually Easier?",
+      "sub": "What Safaricom & Airtel buyers need to know before buying.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Safaricom & Airtel Both Work",
+          "body": "Both networks issue official eSIM QR profiles at their shops with your National ID."
+        },
+        {
+          "num": "02",
+          "title": "Why eSIM iPhones Cost Less",
+          "body": "US-spec eSIM models often cost KSh 5K–10K less than dual-SIM versions with identical hardware."
+        },
+        {
+          "num": "03",
+          "title": "Extra Theft Protection",
+          "body": "A thief cannot eject an eSIM card — Find My iPhone stays reachable longer on mobile data."
+        },
+        {
+          "num": "04",
+          "title": "When to Pick Physical SIM",
+          "body": "If you swap SIM cards weekly between phones, pick a Physical SIM iPhone or Samsung."
+        }
+      ],
+      "catFilter": "iphone",
+      "hashtags": "#eSIMKenya #Safaricom #iPhoneKenya #NairobiTech #PhonesInKenya",
+      "pickHandles": [
+        "apple-iphone-13-pro-max",
+        "apple-iphone-16-pro"
+      ]
+    },
+    {
+      "id": "tt-d07-s1",
+      "day": 7,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "obsidian",
+      "key": "tier-3",
+      "label": "3 iPhones Under KSh 55,000",
+      "handles": [
+        "apple-iphone-xr-all-day-battery-amp-powerful-performance-6-1-inch-liquid-retina-hd-display-the-a12-bionic-chip-and-an-advanced-12mp-camera",
+        "apple-iphone-13-mini",
+        "iphone-12-pro-max-5g-a14-bionic-pro-camera-system-lidar-scanner"
+      ],
+      "hashtags": "#iPhoneKenya #ExUKiPhone #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d07-s2",
+      "day": 7,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "lpp_reality",
+      "theme": "editorialLight",
+      "handle": "samsung-galaxy-a07-kenya",
+      "short": "Samsung Galaxy A07",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d08-s1",
+      "day": 8,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "hero_search",
+      "theme": "cobalt",
+      "handle": "apple-iphone-18-pro-max",
+      "short": "Apple iPhone 18 Pro Max",
+      "cat": "iphone"
+    },
+    {
+      "id": "tt-d08-s2",
+      "day": 8,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "charcoalMint",
+      "handleA": "apple-iphone-12",
+      "handleB": "samsung-galaxy-s21-plus-6-7-amoled-8gb-ram-128gb-storage",
+      "label": "iPhone vs Samsung",
+      "approxK": 33
+    },
+    {
+      "id": "tt-d09-s1",
+      "day": 9,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "checklist",
+      "theme": "obsidian",
+      "key": "lpp-docs-nairobi",
+      "kicker": "LIPA POLE POLE NAIROBI GUIDE",
+      "hook": "What You Actually Need for Lipa Pole Pole in Nairobi",
+      "sub": "Zero surprises before walking into Suite 1038.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Original National ID",
+          "body": "Bring your physical Kenyan National ID for instant partner verification at our counter."
+        },
+        {
+          "num": "02",
+          "title": "Active M-Pesa Line",
+          "body": "Your Safaricom line must be registered in your own ID name with active M-Pesa history."
+        },
+        {
+          "num": "03",
+          "title": "Upfront Deposit Ready",
+          "body": "Have your chosen upfront Deposit + Today total ready via M-Pesa (no hidden broker fees)."
+        },
+        {
+          "num": "04",
+          "title": "Qualifying Smartphone Models",
+          "body": "Lipa Pole Pole applies to stocked qualifying smartphones — ask our desk for your exact model."
+        }
+      ],
+      "catFilter": "smartphone",
+      "hashtags": "#LipaPolePole #LipaMdogoMdogo #NairobiPhones #SamsungKenya #iPhoneKenya",
+      "pickHandles": [
+        "samsung-galaxy-a37-5g-256gb-kenya",
+        "samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support"
+      ]
+    },
+    {
+      "id": "tt-d09-s2",
+      "day": 9,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "tier_drop",
+      "theme": "editorialLight",
+      "key": "tier-4",
+      "label": "3 Phones Between KSh 55K & 80K",
+      "handles": [
+        "samsung-galaxy-s22-ultra-6-8-amoled-108mp-camera-s-pen",
+        "apple-iphone-13-pro-max",
+        "iphone-16e-6-1-oled-a17-chip-5g-12mp-camera-ios-18"
+      ],
+      "hashtags": "#iPhone15Kenya #SamsungS24FE #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d10-s1",
+      "day": 10,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "lpp_reality",
+      "theme": "cobalt",
+      "handle": "tecno-spark-40-4gb-ram-128gb-rom-battery-5000mah-display-6-6-main-camera-50mp-front-camera-8mp",
+      "short": "Tecno Spark 40",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d10-s2",
+      "day": 10,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "charcoalMint",
+      "handle": "apple-iphone-duo-kenya",
+      "short": "Apple iPhone Duo",
+      "cat": "iphone"
+    },
+    {
+      "id": "tt-d11-s1",
+      "day": 11,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "obsidian",
+      "handleA": "apple-iphone-12-mini",
+      "handleB": "samsung-galaxy-s21-plus-6-7-amoled-8gb-ram-128gb-storage",
+      "label": "iPhone vs Samsung",
+      "approxK": 33
+    },
+    {
+      "id": "tt-d11-s2",
+      "day": 11,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "editorialLight",
+      "key": "battery-health-myth",
+      "kicker": "IPHONE BATTERY HEALTH MYTH",
+      "hook": "Why a \"100% Battery\" Ex-UK iPhone Can Be a Red Flag",
+      "sub": "Read this before chasing the highest percentage.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Boosted BMS Chips Exist",
+          "body": "Some shady stalls reprogram old batteries to display 100% while draining in 3 hours."
+        },
+        {
+          "num": "02",
+          "title": "Honest 85%–92% Original Wins",
+          "body": "An untouched Apple factory cell at 87% outlasts a cheap aftermarket 100% replacement."
+        },
+        {
+          "num": "03",
+          "title": "Check Cycle Count & Heat",
+          "body": "Test 5 minutes of 4K video recording at our counter — bad cells overheat and drop fast."
+        },
+        {
+          "num": "04",
+          "title": "Use a Real 20W USB-C Brick",
+          "body": "Cheap KSh 300 chargers destroy charging ICs; pair your iPhone with a proper PD adapter."
+        }
+      ],
+      "catFilter": "iphone",
+      "hashtags": "#iPhoneBattery #ExUKiPhone #NairobiTech #PhonesInKenya #iPhoneTips",
+      "pickHandles": [
+        "apple-iphone-13-pro-max",
+        "apple-iphone-16-pro"
+      ]
+    },
+    {
+      "id": "tt-d12-s1",
+      "day": 12,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "cobalt",
+      "key": "tier-5",
+      "label": "3 Flagship Phones Over KSh 80,000",
+      "handles": [
+        "iphone-16e-6-1-oled-a17-chip-5g-12mp-camera-ios-18",
+        "iphone-16-pro-max-price-in-kenya",
+        "apple-iphone-duo-kenya"
+      ],
+      "hashtags": "#iPhone16ProMax #GalaxyS25Ultra #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d12-s2",
+      "day": 12,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "lpp_reality",
+      "theme": "charcoalMint",
+      "handle": "samsung-galaxy-a16-6-7-super-amoled-display-50mp-triple-camera-5000mah-battery",
+      "short": "Samsung Galaxy A16",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d13-s1",
+      "day": 13,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "hero_search",
+      "theme": "obsidian",
+      "handle": "samsung-galaxy-s25-ultra-6-8-amoled-snapdragon-8-elite-200mp-camera-5g-s-pen",
+      "short": "Samsung Galaxy S25 Ultra",
+      "cat": "smartphone"
+    },
+    {
+      "id": "tt-d13-s2",
+      "day": 13,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "editorialLight",
+      "handleA": "iphone-11-pro-triple-cameras-super-retina-xdr-display-amp-a13-chip",
+      "handleB": "samsung-galaxy-note-20-6-7-super-amoled-128gb-256gb-s-pen",
+      "label": "iPhone vs Samsung",
+      "approxK": 35
+    },
+    {
+      "id": "tt-d14-s1",
+      "day": 14,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "checklist",
+      "theme": "cobalt",
+      "key": "sealed-box-imei",
+      "kicker": "SEALED PHONE IMEI CHECK KENYA",
+      "hook": "How to Spot a Re-Sealed Phone Box in 60 Seconds",
+      "sub": "4 checks you run at our counter before paying.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Factory Pull-Tabs Not Shrink Wrap",
+          "body": "Modern iPhones and Samsung Galaxy boxes use paper tear-strips, never loose plastic shrink wrap."
+        },
+        {
+          "num": "02",
+          "title": "Match Box IMEI to Phone IMEI",
+          "body": "Dial *#06# right after opening and confirm the IMEI matches the box sticker digit for digit."
+        },
+        {
+          "num": "03",
+          "title": "Official Warranty Portal Check",
+          "body": "Verify serial activation status on Apple Check Coverage or Samsung warranty lookup."
+        },
+        {
+          "num": "04",
+          "title": "Zero Pre-Installed Apps",
+          "body": "A genuine sealed phone boots straight to the Hello / Welcome setup screen."
+        }
+      ],
+      "catFilter": "smartphone",
+      "hashtags": "#SamsungKenya #iPhoneKenya #PhonesInKenya #NairobiCBD #TechTipsKE",
+      "pickHandles": [
+        "samsung-galaxy-a37-5g-256gb-kenya",
+        "samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support"
+      ]
+    },
+    {
+      "id": "tt-d14-s2",
+      "day": 14,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "tier_drop",
+      "theme": "charcoalMint",
+      "key": "tier-6",
+      "label": "3 Samsung Phones Worth Buying Now",
+      "handles": [
+        "samsung-galaxy-a07-kenya",
+        "samsung-galaxy-a37-5g-256gb-kenya",
+        "samsung-galaxy-s24-ultra-price-kenya"
+      ],
+      "hashtags": "#SamsungKenya #GalaxyA56 #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d15-s1",
+      "day": 15,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "lpp_reality",
+      "theme": "obsidian",
+      "handle": "samsung-galaxy-a17-price-in-kenya",
+      "short": "Samsung Galaxy A17 4G & 5G",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d15-s2",
+      "day": 15,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "editorialLight",
+      "handle": "samsung-galaxy-s26-ultra-price-kenya",
+      "short": "Samsung Galaxy S26 Ultra",
+      "cat": "smartphone"
+    },
+    {
+      "id": "tt-d16-s1",
+      "day": 16,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "cobalt",
+      "handleA": "apple-iphone-xr-all-day-battery-amp-powerful-performance-6-1-inch-liquid-retina-hd-display-the-a12-bionic-chip-and-an-advanced-12mp-camera",
+      "handleB": "iphone-11-dual-camera-a13-bionic-all-day-battery-life-6-1-inch-liquid-retina-hd-display",
+      "label": "iPhone Face-Off",
+      "approxK": 28
+    },
+    {
+      "id": "tt-d16-s2",
+      "day": 16,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "charcoalMint",
+      "key": "trade-in-prep-nairobi",
+      "kicker": "NAIROBI PHONE TRADE-IN GUIDE",
+      "hook": "Get Maximum Value on Your iPhone or Samsung Trade-In",
+      "sub": "4 quick steps before walking into Bazaar Plaza Suite 1038.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "iPhone & Samsung Only",
+          "body": "Zentech Trade-In accepts qualifying working iPhone and Samsung smartphones for counter valuation."
+        },
+        {
+          "num": "02",
+          "title": "Back Up & Know Your Password",
+          "body": "Back up WhatsApp & photos first — Find My iPhone / Google FRP must be signed out cleanly."
+        },
+        {
+          "num": "03",
+          "title": "Clean Condition Boosts Quote",
+          "body": "Intact screen, working Face ID/fingerprint, and original cameras give you the highest top-up value."
+        },
+        {
+          "num": "04",
+          "title": "Physical Valuation at Suite 1038",
+          "body": "Final trade-in value is confirmed on the spot after a 5-minute physical check at our counter."
+        }
+      ],
+      "catFilter": "iphone",
+      "hashtags": "#TradeInNairobi #iPhoneTradeIn #SamsungTradeIn #NairobiTech #BazaarPlaza",
+      "pickHandles": [
+        "apple-iphone-13-pro-max",
+        "apple-iphone-16-pro"
+      ]
+    },
+    {
+      "id": "tt-d17-s1",
+      "day": 17,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "obsidian",
+      "key": "tier-7",
+      "label": "3 Pro iPhones In Stock Today",
+      "handles": [
+        "iphone-12-pro-max-5g-a14-bionic-pro-camera-system-lidar-scanner",
+        "apple-iphone-17-256gb-oled-a19-dual-cameras",
+        "apple-iphone-18-pro-max"
+      ],
+      "hashtags": "#iPhoneProKenya #NairobiTech #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d17-s2",
+      "day": 17,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "lpp_reality",
+      "theme": "editorialLight",
+      "handle": "tecno-camon-40-price-in-kenya",
+      "short": "Tecno Camon 40",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d18-s1",
+      "day": 18,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "hero_search",
+      "theme": "cobalt",
+      "handle": "samsung-galaxy-z-fold-8-ultra-kenya",
+      "short": "Samsung Galaxy Z Fold 8 Ultra",
+      "cat": "smartphone"
+    },
+    {
+      "id": "tt-d18-s2",
+      "day": 18,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "charcoalMint",
+      "handleA": "iphone-11-dual-camera-a13-bionic-all-day-battery-life-6-1-inch-liquid-retina-hd-display",
+      "handleB": "apple-iphone-xs-powerful-performance-sleek-design-5-8-inch-super-retina-oled-display-powerful-a12-bionic-chip-and-an-advanced-dual-camera-system",
+      "label": "iPhone Face-Off",
+      "approxK": 32
+    },
+    {
+      "id": "tt-d19-s1",
+      "day": 19,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "checklist",
+      "theme": "obsidian",
+      "key": "laptop-buying-nairobi",
+      "kicker": "LAPTOP BUYING CHECKLIST KENYA",
+      "hook": "4 Specs to Check Before Buying Any Laptop in Nairobi",
+      "sub": "Avoid slow machines that lag on Chrome and Excel.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "NVMe SSD Over Old HDD",
+          "body": "Never buy a spinning hard drive in 2026 — an NVMe SSD boots Windows in under 12 seconds."
+        },
+        {
+          "num": "02",
+          "title": "16GB RAM for Heavy Work",
+          "body": "8GB handles browsing and docs; 16GB RAM is the real sweet spot for coding, design & tabs."
+        },
+        {
+          "num": "03",
+          "title": "Check Battery Cycle & Charger",
+          "body": "Test the original charger wattage and check battery wear report before leaving the counter."
+        },
+        {
+          "num": "04",
+          "title": "IPS / Retina Screen Test",
+          "body": "Inspect white and black backgrounds for dead pixels, pressure spots, and hinge tightness."
+        }
+      ],
+      "catFilter": "laptop",
+      "hashtags": "#LaptopsInKenya #NairobiTech #CampusLaptopsKE #MacBookKenya #BazaarPlaza",
+      "pickHandles": [
+        "lenovo-thinkpad-e580-core-i3-8th-gen-8gb-256gb-ssd-price-in-kenya",
+        "hp-elitebook-830-g6-x360-8th-gen-13-3-display-touchscreen-price-in-kenya-copy"
+      ]
+    },
+    {
+      "id": "tt-d19-s2",
+      "day": 19,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "tier_drop",
+      "theme": "editorialLight",
+      "key": "tier-8",
+      "label": "3 Laptops Ready for Campus & Work",
+      "handles": [
+        "refurbished-lenovo-thinkpad-yoga-11e-intel-celeron-4gb-ram-500-gb-hdd-touch-screen-11-6-display-price-in-kenya",
+        "hp-elitebook-830-g5-13-3-i7-8th-16gb-256gb-kenya",
+        "apple-macbook-air-m4-chip-mw123-16gb-ram-256-512-gb-ssd-13-price-in-kenya"
+      ],
+      "hashtags": "#LaptopsInKenya #NairobiTech #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d20-s1",
+      "day": 20,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "lpp_reality",
+      "theme": "cobalt",
+      "handle": "tecno-spark-40-pro-plus-8gb-128gb-8gb-256gb-kenya",
+      "short": "Tecno Spark 40 Pro+",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d20-s2",
+      "day": 20,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "charcoalMint",
+      "handle": "hp-chromebook-11-x360-g3-touch-4gb-32gb-kenya",
+      "short": "HP Chromebook 11 x360 G3 Education Edition",
+      "cat": "laptop"
+    },
+    {
+      "id": "tt-d21-s1",
+      "day": 21,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "obsidian",
+      "handleA": "apple-iphone-xs-powerful-performance-sleek-design-5-8-inch-super-retina-oled-display-powerful-a12-bionic-chip-and-an-advanced-dual-camera-system",
+      "handleB": "apple-iphone-12",
+      "label": "iPhone Face-Off",
+      "approxK": 35
+    },
+    {
+      "id": "tt-d21-s2",
+      "day": 21,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "editorialLight",
+      "key": "smart-tv-nairobi",
+      "kicker": "SMART TV BUYING GUIDE KENYA",
+      "hook": "Buying a Smart TV in Nairobi? Don’t Miss These 4 Checks",
+      "sub": "Protect your screen from KPLC power surges and bad panels.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Google TV / WebOS vs Generic",
+          "body": "Official Google TV, Tizen, or WebOS gives smooth Netflix, YouTube & Showmax updates."
+        },
+        {
+          "num": "02",
+          "title": "Match Size to Room Distance",
+          "body": "43\" fits bedrooms; 50\"–55\" is the sweet spot for standard Nairobi living rooms; 65\"+ for wide lounges."
+        },
+        {
+          "num": "03",
+          "title": "Always Add a TV Guard",
+          "body": "KPLC voltage spikes kill power boards — a simple surge protector saves a KSh 50K+ TV."
+        },
+        {
+          "num": "04",
+          "title": "Test Dead Pixels & HDMI Ports",
+          "body": "Confirm crisp panel uniformity, Wi-Fi pairing, and remote response before sealing for delivery."
+        }
+      ],
+      "catFilter": "tv",
+      "hashtags": "#SmartTVKenya #TVPricesInKenya #NairobiHomes #HomeSetupKE #ZentechKenya",
+      "pickHandles": [
+        "vision-plus-50-inch-4k-qled-vp8850qv-50-inch-price-kenya",
+        "hisense-65a6qken-65-inch-4k-tv-price-kenya"
+      ]
+    },
+    {
+      "id": "tt-d22-s1",
+      "day": 22,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "cobalt",
+      "key": "tier-9",
+      "label": "3 Smart TVs for Nairobi Living Rooms",
+      "handles": [
+        "vision-plus-32-inch-hd-qled-vp8832qa-32-inch-price-kenya",
+        "vision-plus-55-inch-4k-qled-vp8855qv-55-inch-price-kenya",
+        "tcl-75c7l-75-inch-tv-price-kenya"
+      ],
+      "hashtags": "#SmartTVKenya #TVPricesInKenya #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d22-s2",
+      "day": 22,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "lpp_reality",
+      "theme": "charcoalMint",
+      "handle": "infinix-hot-70-price-kenya",
+      "short": "Infinix HOT 70 256GB",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d23-s1",
+      "day": 23,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "hero_search",
+      "theme": "obsidian",
+      "handle": "refurbished-lenovo-thinkpad-yoga-11e-intel-celeron-4gb-ram-500-gb-hdd-touch-screen-11-6-display-price-in-kenya",
+      "short": "Lenovo ThinkPad Yoga 11e",
+      "cat": "laptop"
+    },
+    {
+      "id": "tt-d23-s2",
+      "day": 23,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "editorialLight",
+      "handleA": "apple-iphone-12",
+      "handleB": "apple-iphone-12-mini",
+      "label": "iPhone Face-Off",
+      "approxK": 36
+    },
+    {
+      "id": "tt-d24-s1",
+      "day": 24,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "checklist",
+      "theme": "cobalt",
+      "key": "jbl-original-check",
+      "kicker": "ORIGINAL JBL SPEAKER CHECK KE",
+      "hook": "How to Tell Original JBL from Fake River Road Copies",
+      "sub": "4 instant checks before you pay for bass.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "JBL Portable App Pairing",
+          "body": "Genuine JBL Charge, Flip & Xtreme speakers pair instantly inside the official JBL Portable app."
+        },
+        {
+          "num": "02",
+          "title": "Weight & Passive Radiators",
+          "body": "Real JBL units feel dense with firm rubber side radiators that flex cleanly on deep bass."
+        },
+        {
+          "num": "03",
+          "title": "Clean USB-C Port & Serial",
+          "body": "Look for crisp laser-etched serial numbers and zero sloppy glue around the waterproof flap."
+        },
+        {
+          "num": "04",
+          "title": "Test at Low & High Volume",
+          "body": "Fakes distort harshly above 70% volume — test clear vocals and bass at Suite 1038."
+        }
+      ],
+      "catFilter": "audio",
+      "hashtags": "#JBLKenya #BluetoothSpeakersKE #NairobiAudio #JBLPartyBox #ZentechKenya",
+      "pickHandles": [
+        "jbl-tune-680nc-wireless-anc-headphones-price-in-kenya",
+        "jbl-quantum-650-wireless-gaming-headset-price-in-kenya"
+      ]
+    },
+    {
+      "id": "tt-d24-s2",
+      "day": 24,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "tier_drop",
+      "theme": "charcoalMint",
+      "key": "tier-10",
+      "label": "3 Speakers & Headphones In Stock",
+      "handles": [
+        "promate-lumitower-kenya",
+        "logitech-h650e-business-usb-headset-with-noise-cancelling-mic-price-in-kenya",
+        "jbl-partybox-720-with-battery-price-in-kenya"
+      ],
+      "hashtags": "#JBLKenya #AudioKenya #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d25-s1",
+      "day": 25,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "lpp_reality",
+      "theme": "obsidian",
+      "handle": "tecno-camon-40-pro-5g-8gb-ram-256-gb-rom-5000mah-battery-6-78-50mp-8mp-selfie-50mp-price-in-kenya",
+      "short": "Tecno Camon 40 Pro",
+      "hasLppTable": true
+    },
+    {
+      "id": "tt-d25-s2",
+      "day": 25,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "editorialLight",
+      "handle": "vitron-32-inch-frameless-hd-smart-android-tv-price-in-kenya",
+      "short": "Vitron 32-inch Frameless HD Smart Android TV",
+      "cat": "tv"
+    },
+    {
+      "id": "tt-d26-s1",
+      "day": 26,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "cobalt",
+      "handleA": "samsung-galaxy-a06-6-7-display-50mp-camera-5000mah-battery",
+      "handleB": "samsung-galaxy-a07-kenya",
+      "label": "Samsung Face-Off",
+      "approxK": 15
+    },
+    {
+      "id": "tt-d26-s2",
+      "day": 26,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "charcoalMint",
+      "key": "storage-128-vs-256",
+      "kicker": "128GB VS 256GB PHONE GUIDE",
+      "hook": "Is 128GB Enough in 2026 — Or Will You Regret Not Getting 256GB?",
+      "sub": "Save this before picking your next iPhone or Samsung.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "WhatsApp Media Eats 20GB+",
+          "body": "Kenyan WhatsApp groups, voice notes, and HD videos quietly fill 20–35GB in year one."
+        },
+        {
+          "num": "02",
+          "title": "4K60 Video & ProRAW",
+          "body": "If you shoot TikToks, Reels, or 48MP photos weekly, 128GB fills up fast — pick 256GB."
+        },
+        {
+          "num": "03",
+          "title": "When 128GB Makes Sense",
+          "body": "Light photo users who stream music and use cloud backup save KSh 6K–10K with 128GB."
+        },
+        {
+          "num": "04",
+          "title": "Higher Resale & Trade-In Value",
+          "body": "256GB Pro iPhones and Samsung Ultras hold noticeably stronger trade-in value in Nairobi."
+        }
+      ],
+      "catFilter": "iphone",
+      "hashtags": "#iPhoneKenya #SamsungKenya #PhonesInKenya #NairobiTech #TechTipsKE",
+      "pickHandles": [
+        "apple-iphone-13-pro-max",
+        "apple-iphone-16-pro"
+      ]
+    },
+    {
+      "id": "tt-d27-s1",
+      "day": 27,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "obsidian",
+      "key": "tier-11",
+      "label": "3 Lipa Pole Pole Phones In Stock",
+      "handles": [
+        "zte-a76-price-in-kenya",
+        "iphone-12-pro-5g-a14-bionic-pro-camera-system-lidar-scanner",
+        "apple-iphone-17-256gb-oled-a19-dual-cameras"
+      ],
+      "hashtags": "#LipaPolePole #NairobiPhones #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d27-s2",
+      "day": 27,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "editorialLight",
+      "handle": "vision-plus-32-inch-hd-qled-vp8832qa-32-inch-price-kenya",
+      "short": "Vision Plus VP8832QA 32-Inch HD QLED Android Smart TV",
+      "cat": "tv"
+    },
+    {
+      "id": "tt-d28-s1",
+      "day": 28,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "cobalt",
+      "handleA": "samsung-galaxy-a07-kenya",
+      "handleB": "samsung-galaxy-m14-128gb-50mp-camera-6000mah-battery",
+      "label": "Samsung Face-Off",
+      "approxK": 17
+    },
+    {
+      "id": "tt-d28-s2",
+      "day": 28,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "checklist",
+      "theme": "charcoalMint",
+      "key": "5g-kenya-reality",
+      "kicker": "5G PHONES IN KENYA REALITY",
+      "hook": "Do You Really Need a 5G Phone in Nairobi Right Now?",
+      "sub": "Honest 4G vs 5G breakdown before you spend.",
+      "cards": [
+        {
+          "num": "01",
+          "title": "Strong in CBD & Major Estates",
+          "body": "Safaricom & Airtel 5G cover Nairobi CBD, Westlands, Kilimani, Karen & major Kenyan towns."
+        },
+        {
+          "num": "02",
+          "title": "5G Usually Means Faster Chip",
+          "body": "Beyond network speed, 5G versions (like Galaxy A17 5G / A56 5G) often pack faster processors."
+        },
+        {
+          "num": "03",
+          "title": "Battery Tip: Auto 5G Mode",
+          "body": "Switch to 5G Auto in settings so your phone drops to 4G in weak signal areas to save battery."
+        },
+        {
+          "num": "04",
+          "title": "Under KSh 20K? 4G Still Wins",
+          "body": "On strict sub-20K budgets, prioritize a better screen and RAM over forcing a weak 5G chip."
+        }
+      ],
+      "catFilter": "smartphone",
+      "hashtags": "#5GKenya #Safaricom5G #PhonesInKenya #NairobiTech #SamsungKenya",
+      "pickHandles": [
+        "samsung-galaxy-a37-5g-256gb-kenya",
+        "samsung-galaxy-z-fold-5-7-6-amoled-256gb-s-pen-support"
+      ]
+    },
+    {
+      "id": "tt-d29-s1",
+      "day": 29,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "tier_drop",
+      "theme": "obsidian",
+      "key": "tier-12",
+      "label": "3 Ex-UK iPhones Ready to Counter-Test",
+      "handles": [
+        "iphone-11-dual-camera-a13-bionic-all-day-battery-life-6-1-inch-liquid-retina-hd-display",
+        "apple-iphone-13-pro",
+        "iphone-16-pro-max-price-in-kenya"
+      ],
+      "hashtags": "#ExUKiPhone #iPhoneNairobi #PhonesInKenya #NairobiTech #ZentechKenya"
+    },
+    {
+      "id": "tt-d29-s2",
+      "day": 29,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "hero_search",
+      "theme": "editorialLight",
+      "handle": "promate-lumitower-kenya",
+      "short": "Promate LumiTower Portable Bluetooth Speaker with 360° RGB Ambient Light & Deep Bass",
+      "cat": "audio"
+    },
+    {
+      "id": "tt-d30-s1",
+      "day": 30,
+      "slot": "slot1",
+      "eat": "12:30 EAT",
+      "format": "battle",
+      "theme": "cobalt",
+      "handleA": "samsung-galaxy-m14-128gb-50mp-camera-6000mah-battery",
+      "handleB": "samsung-galaxy-a16-6-7-super-amoled-display-50mp-triple-camera-5000mah-battery",
+      "label": "Samsung Face-Off",
+      "approxK": 18
+    },
+    {
+      "id": "tt-d30-s2",
+      "day": 30,
+      "slot": "slot2",
+      "eat": "19:30 EAT",
+      "format": "battle",
+      "theme": "charcoalMint",
+      "handleA": "itel-a06-2gb-32gb-affordable-large-display-8mp-camera",
+      "handleB": "itel-a05s-kenya",
+      "label": "Smartphone Face-Off",
+      "approxK": 10
+    }
+  ]
+}

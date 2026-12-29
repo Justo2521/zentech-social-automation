@@ -1,0 +1,68 @@
+name: Zentech TikTok Photo Mode Automation (2x/Day Autonomous)
+
+on:
+  schedule:
+    # Slot 1: 12:30 EAT (09:30 UTC)
+    - cron: '30 9 * * *'
+    # Slot 2: 19:30 EAT (16:30 UTC)
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Slot to run (auto, slot1, slot2)'
+        required: true
+        default: 'auto'
+      dry_run:
+        description: 'Dry run without posting (true/false)'
+        required: true
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  tiktok-carousel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore .env from single ENV_FILE secret
+        env:
+          ENV_FILE_CONTENT: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -n "$ENV_FILE_CONTENT" ]; then
+            printf '%s\n' "$ENV_FILE_CONTENT" > .env
+          fi
+
+      - name: Run TikTok Daily Photo Mode Publisher
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            ARGS=""
+            if [ "${{ inputs.slot }}" != "auto" ]; then
+              ARGS="$ARGS --slot=${{ inputs.slot }}"
+            fi
+            if [ "${{ inputs.dry_run }}" = "true" ]; then
+              node scripts/social/run_tiktok_daily.mjs $ARGS --ignore-schedule
+            else
+              node scripts/social/run_tiktok_daily.mjs $ARGS --live
+            fi
+          else
+            node scripts/social/run_tiktok_daily.mjs --live
+          fi
+
+      - name: Commit updated TikTok state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/tiktok_state.json social_ops/state/publish_log.json || true
+          git diff --staged --quiet || (git commit -m "chore(tiktok): record published carousel state" && git pull --rebase origin main || true && git push origin HEAD:main)

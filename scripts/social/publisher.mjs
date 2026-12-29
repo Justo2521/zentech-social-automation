@@ -33,7 +33,7 @@ function recordFailure(channel, refCode, errorMsg, payload = {}) {
 }
 
 // 1. BUFFER API (LinkedIn Personal, TikTok, Substack, Pinterest)
-export async function publishToBufferChannel({ channel, text, imageUrl, imageUrls, altText, firstComment, pinterestMeta, tiktokMeta, refCode, trendAngle, format }, { dryRun = true } = {}) {
+export async function publishToBufferChannel({ channel, text, imageUrl, imageUrls, altText, firstComment, pinterestMeta, tiktokMeta, schedulingType = 'automatic', refCode, trendAngle, format }, { dryRun = true } = {}) {
   const channelId = BUFFER_CHANNELS[channel];
   if (!channelId) return { ok: false, error: `Unknown Buffer channel: ${channel}` };
   const resolvedImages = Array.isArray(imageUrls) && imageUrls.length > 0
@@ -61,7 +61,7 @@ export async function publishToBufferChannel({ channel, text, imageUrl, imageUrl
     const input = {
       channelId,
       text,
-      schedulingType: 'automatic',
+      schedulingType,
       mode: 'shareNow',
     };
     if (resolvedImages.length > 0) {
