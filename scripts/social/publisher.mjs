@@ -440,6 +440,88 @@ export async function publishToInstagram(
   }
 }
 
+// 3b. INSTAGRAM REELS (Direct Meta Graph API — media_type=REELS + Auto First Comment)
+export async function publishReelToInstagram(
+  { videoUrl, text = '', shareToFeed = true, firstComment = null, refCode, trendAngle = 'fast-cut-reel', format = 'ig-reel-9x16' },
+  { dryRun = true } = {}
+) {
+  if (dryRun) {
+    return { ok: true, dryRun: true, channel: 'instagram_reel', id: `dry_ig_reel_${Date.now()}` };
+  }
+  try {
+    const token = process.env.META_SYSTEM_USER_TOKEN;
+    const igId = process.env.IG_USER_ID;
+    if (!token || !igId) throw new Error('META_SYSTEM_USER_TOKEN or IG_USER_ID missing');
+    if (!videoUrl) throw new Error('Instagram Reel requires videoUrl');
+
+    const cRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        media_type: 'REELS',
+        video_url: videoUrl,
+        caption: text,
+        share_to_feed: shareToFeed,
+        access_token: token,
+      }),
+    });
+    const cData = await cRes.json();
+    if (!cData.id) throw new Error('IG Reel container failed: ' + JSON.stringify(cData));
+
+    // Poll until FINISHED (videos can take 15-45s)
+    await waitForIgContainer(cData.id, token, 25);
+
+    const pRes = await fetch(`https://graph.facebook.com/v22.0/${igId}/media_publish`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ creation_id: cData.id, access_token: token }),
+    });
+    const pData = await pRes.json();
+    if (!pData.id) throw new Error('IG Reel publish failed: ' + JSON.stringify(pData));
+
+    let permalink = null;
+    try {
+      const pmRes = await fetch(`https://graph.facebook.com/v22.0/${pData.id}?fields=permalink&access_token=${encodeURIComponent(token)}`);
+      const pmData = await pmRes.json();
+      if (pmData.permalink) permalink = pmData.permalink;
+    } catch {}
+
+    let firstCommentId = null;
+    let firstCommentError = null;
+    if (firstComment && pData.id) {
+      try {
+        await new Promise(r => setTimeout(r, 2500));
+        const cmRes = await fetch(`https://graph.facebook.com/v22.0/${pData.id}/comments`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: firstComment, access_token: token }),
+        });
+        const cmData = await cmRes.json();
+        if (cmData.id) firstCommentId = cmData.id;
+        else firstCommentError = JSON.stringify(cmData);
+      } catch (ce) {
+        firstCommentError = ce.message;
+      }
+    }
+
+    const entry = {
+      publishedAt: new Date().toISOString(),
+      channel: 'instagram_reel',
+      refCode,
+      trendAngle,
+      format,
+      id: pData.id,
+      permalink,
+      firstCommentId,
+      firstCommentError,
+    };
+    appendPublishLog(entry);
+    return { ok: true, entry, permalink, firstCommentId, firstCommentError };
+  } catch (err) {
+    return { ok: false, error: err.message, failedFile: recordFailure('instagram_reel', refCode, err.message) };
+  }
+}
+
 // 4. META THREADS (Direct Threads API — Text, Single Image, Carousel, Poll, Topic Tag, Replies)
 function sanitizeThreadsTopicTag(tag) {
   if (!tag) return null;

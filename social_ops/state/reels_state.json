@@ -1,0 +1,24 @@
+{
+  "publishedIds": [
+    "reel-01"
+  ],
+  "publishedDates": {
+    "2026-12-29": "reel-01"
+  },
+  "history": [
+    {
+      "id": "reel-01",
+      "dateEat": "2026-12-29",
+      "hook": "3 IPHONES WORTH CHECKING IN NAIROBI",
+      "products": [
+        "Apple iPhone 12 (Ex-UK) (KSh 36,000)",
+        "Apple iPhone 12 Mini (Ex-UK) (KSh 36,000)",
+        "Apple iPhone 13 Mini (Ex-UK) (KSh 40,000)"
+      ],
+      "mediaId": "18018791888761637",
+      "permalink": "https://www.instagram.com/reel/DhiIob6McP4/",
+      "firstCommentId": "18126985720947688",
+      "publishedAt": "2026-12-29T13:00:55.806Z"
+    }
+  ]
+}

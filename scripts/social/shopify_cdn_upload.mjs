@@ -105,3 +105,89 @@ export async function uploadImagesToShopifyCdn(filePaths, prefix = 'social-ig') 
 
   throw new Error('Timed out waiting for Shopify CDN image URLs');
 }
+
+export async function uploadVideoToShopifyCdn(videoPath, prefix = 'social-reel') {
+  const abs = path.resolve(videoPath);
+  const stat = fs.statSync(abs);
+  const filename = `${prefix}-${path.basename(abs)}`;
+
+  const stageRes = await shopify.throttledGraphql(
+    `mutation stagedUploadsCreate($input: [StagedUploadInput!]!) {
+      stagedUploadsCreate(input: $input) {
+        stagedTargets {
+          url
+          resourceUrl
+          parameters { name value }
+        }
+        userErrors { field message }
+      }
+    }`,
+    {
+      input: [
+        {
+          filename,
+          mimeType: 'video/mp4',
+          httpMethod: 'POST',
+          resource: 'VIDEO',
+          fileSize: String(stat.size),
+        },
+      ],
+    }
+  );
+
+  const target = stageRes.stagedUploadsCreate?.stagedTargets?.[0];
+  if (!target) throw new Error(`stagedUploadsCreate(VIDEO) failed: ${JSON.stringify(stageRes)}`);
+
+  const form = new FormData();
+  for (const param of target.parameters) form.append(param.name, param.value);
+  const buf = fs.readFileSync(abs);
+  form.append('file', new Blob([buf], { type: 'video/mp4' }), filename);
+  const up = await fetch(target.url, { method: 'POST', body: form });
+  if (!up.ok) throw new Error(`Video staged upload failed: ${up.status} ${await up.text()}`);
+
+  const createRes = await shopify.throttledGraphql(
+    `mutation fileCreate($files: [FileCreateInput!]!) {
+      fileCreate(files: $files) {
+        files {
+          id
+          fileStatus
+        }
+        userErrors { field message }
+      }
+    }`,
+    {
+      files: [
+        {
+          alt: filename,
+          contentType: 'VIDEO',
+          originalSource: target.resourceUrl,
+        },
+      ],
+    }
+  );
+
+  const fileId = createRes.fileCreate?.files?.[0]?.id;
+  if (!fileId) throw new Error(`fileCreate(VIDEO) failed: ${JSON.stringify(createRes)}`);
+
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const qRes = await shopify.throttledGraphql(
+      `query($id: ID!) {
+        node(id: $id) {
+          ... on Video {
+            id
+            fileStatus
+            sources { url format mimeType }
+          }
+        }
+      }`,
+      { id: fileId }
+    );
+    const node = qRes?.node;
+    const mp4 = (node?.sources || []).find(s => /mp4/i.test(s.format || s.mimeType || s.url));
+    if (mp4?.url) return mp4.url;
+    if (node?.fileStatus === 'FAILED') throw new Error(`Shopify video processing failed: ${JSON.stringify(node)}`);
+    await new Promise(r => setTimeout(r, 2500));
+  }
+
+  throw new Error('Timed out waiting for Shopify CDN video URL');
+}

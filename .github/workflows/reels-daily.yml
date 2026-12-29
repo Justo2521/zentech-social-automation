@@ -1,0 +1,74 @@
+name: Zentech Instagram Fast-Cut Reels Engine
+
+on:
+  schedule:
+    # Mon / Wed / Fri at 19:00 EAT (16:00 UTC)
+    - cron: '0 16 * * 1,3,5'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Publish live Reel to Instagram? (true/false)'
+        required: false
+        default: 'false'
+      force:
+        description: 'Ignore same-day guard? (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zentech-reels-daily
+  cancel-in-progress: false
+
+jobs:
+  run-reels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Materialize .env from secret
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -z "$ENV_FILE" ]; then
+            echo "ERROR: ENV_FILE secret is missing"
+            exit 1
+          fi
+          printf '%s\n' "$ENV_FILE" > .env
+
+      - name: Run Fast-Cut Reels Runner
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.live }}" = "true" ]; then
+            ARGS="$ARGS --live"
+          fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          node scripts/social/run_reels_daily.mjs $ARGS
+
+      - name: Commit updated Reels state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/reels_state.json social_ops/state/publish_log.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(reels): update state after Fast-Cut Reel publish"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
