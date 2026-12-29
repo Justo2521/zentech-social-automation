@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "x-01",
+    "day": 1,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "new-year-kot",
+    "image": null,
+    "tweets": [
+      "Before January hits properly: what is the one piece of tech that survived your entire 2026 without letting you down once? Phone, laptop, power bank, or router. Drop it below."
+    ]
+  },
+  {
+    "id": "x-02",
+    "day": 1,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "iphone-focus",
+    "image": "social_ops/x_90_media/real_09_red_iphones_fan.jpg",
+    "imageDesc": "Four red iPhones fanned in hand (real counter photo)",
+    "tweets": [
+      "Every January, Nairobi splits into two camps: people who paid KSh 160k for the latest Pro Max and people quietly running a clean iPhone 14 or 15 at half the price with zero stress. Both work fine if you know which tier actually fits your usage."
+    ]
+  },
+  {
+    "id": "x-03",
+    "day": 1,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_14.jpg",
+    "imageDesc": "Nairobi iPhone price ladder chart (reused LI visual)",
+    "tweets": [
+      "Going into 2027, the Nairobi iPhone price ladder has 3 real sweet spots and 2 traps. Here is how the numbers actually break down before you spend your January cash (1/3)",
+      "1. Ex-UK iPhone 14 (KSh 44k) or iPhone 15 (KSh 63.5k): USB-C on the 15, clean 48MP main camera, still gets years of iOS updates. The trap here is buying blind without checking True Tone, Face ID, and real battery cycles (2/3)",
+      "2. Sealed iPhone 16e (KSh 80k) vs iPhone 17 (KSh 120k): 16e gives you A18 + USB-C in a sealed box. iPhone 17 finally adds 120Hz ProMotion and 256GB base storage, making it the first standard iPhone that does not feel cut down (3/3)"
+    ]
+  },
+  {
+    "id": "x-04",
+    "day": 2,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "battery-longevity",
+    "image": null,
+    "tweets": [
+      "Unpopular Nairobi tech opinion: 80% of people complaining about \"bad phone battery\" are charging a KSh 100,000 phone with a KSh 400 cable they bought in traffic."
+    ]
+  },
+  {
+    "id": "x-05",
+    "day": 2,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "battery-longevity",
+    "image": "social_ops/x_90_media/real_02_ugreen_powerbank.jpg",
+    "imageDesc": "UGREEN Nexode 30W fast-charging power bank box (real photo)",
+    "tweets": [
+      "Traveling back from shags with 14% battery and a dead power bank is how people end up stranded at a stage. A proper 30W PD power bank charges both your phone and earbuds fast without cooking the battery cell."
+    ]
+  },
+  {
+    "id": "x-06",
+    "day": 2,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "scam-prevention",
+    "image": "social_ops/linkedin_60_jpg/post_09.jpg",
+    "imageDesc": "Handwritten checklist: How to verify a sealed phone box in Nairobi (reused LI visual)",
+    "tweets": [
+      "A fake plastic wrap costs KSh 50 in town. Before you hand over cash for any \"sealed\" iPhone or Samsung this year, check the pull-tab tear strip, match the box IMEI to the receipt, and run the serial on Apple or Samsung check before leaving the counter."
+    ]
+  },
+  {
+    "id": "x-07",
+    "day": 3,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "samsung-focus",
+    "image": null,
+    "tweets": [
+      "Honest question for Samsung users in Kenya: if your budget is strictly KSh 45,000 today, are you taking a sealed Galaxy A56 5G (256GB) or a clean Ex-UK Galaxy S24? And why?"
+    ]
+  },
+  {
+    "id": "x-08",
+    "day": 3,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_13_s25_fe_sealed_boxes.jpg",
+    "imageDesc": "Sealed Samsung Galaxy S25 FE boxes with 24-month warranty stickers (real photo)",
+    "tweets": [
+      "Samsung Galaxy S25 FE sits quietly at KSh 62,500 with a 6.7-inch 120Hz AMOLED, 3x optical telephoto, and 24-month East Africa warranty. For most buyers who do not need an S Pen, it gives 85% of the Ultra experience for almost KSh 47,000 less."
+    ]
+  },
+  {
+    "id": "x-09",
+    "day": 3,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "samsung-focus",
+    "image": "social_ops/linkedin_60_jpg/post_16.jpg",
+    "imageDesc": "Samsung flagship price ladder in Nairobi chart (reused LI visual)",
+    "linkReply": "Full live Samsung lineup and specs: https://zentechelectronics.com/collections/samsung-phones",
+    "tweets": [
+      "Samsung Kenya lineup in 2027 is confusing if you only look at model numbers. Here is the clean 3-tier breakdown from KSh 18k to KSh 109k so you do not overpay (1/3)",
+      "Entry & Midrange (Sealed): Galaxy A16 (KSh 18.2k) and A26 5G (KSh 26.8k) cover daily WhatsApp and M-Pesa cleanly. Galaxy A36 5G (KSh 33.6k) and A56 5G (KSh 42.5k) bring 120Hz AMOLED, 45W fast charging, and 6 years of updates (2/3)",
+      "Flagship tier: S25 FE (KSh 62.5k) is the value king, S25 (KSh 82k) is for compact-phone fans, and S25 Ultra (KSh 109k) is for heavy camera, DeX, and S Pen users. Pick the tier that matches your work, not hype (3/3)"
+    ]
+  },
+  {
+    "id": "x-10",
+    "day": 4,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Monday is back-to-office for most of Nairobi. What is slower right now: your office laptop booting Windows 11, or your brain remembering your email password?"
+    ]
+  },
+  {
+    "id": "x-11",
+    "day": 4,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_10_thinkpad_black.jpg",
+    "imageDesc": "Matte black Lenovo ThinkPad business laptop open on desk (real photo)",
+    "tweets": [
+      "A clean Ex-UK Lenovo ThinkPad T460s or X270 at KSh 19,500 to KSh 22,500 will outlast a KSh 55,000 plastic consumer laptop by years. Magnesium chassis, spill-resistant keyboard, and parts you can actually find in Nairobi."
+    ]
+  },
+  {
+    "id": "x-12",
+    "day": 4,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/linkedin_60_jpg/post_28.jpg",
+    "imageDesc": "Windows 11 + Teams RAM consumption chart (reused LI visual)",
+    "tweets": [
+      "In 2027, 4GB RAM on Windows 11 is not a laptop, it is a patience test. Chrome with 8 tabs plus Microsoft Teams already eats over 5GB. If you are buying a work or campus machine this January, 8GB RAM is the floor and 16GB is the sweet spot."
+    ]
+  },
+  {
+    "id": "x-13",
+    "day": 5,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "njaanuary-campus",
+    "image": null,
+    "tweets": [
+      "Njaanuary rule for campus students buying a laptop this week: skip the flashy brand-new Celeron with 4GB RAM. A clean Ex-UK Core i5 with an SSD at KSh 22,000 runs twice as fast and survives four years of backpack abuse."
+    ]
+  },
+  {
+    "id": "x-14",
+    "day": 5,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_11_elitebook_silver.jpg",
+    "imageDesc": "Silver HP EliteBook business laptop on desk (real photo)",
+    "tweets": [
+      "HP EliteBook 840 G6 with Core i7, 16GB RAM, and 512GB NVMe SSD sits around KSh 28,500 Ex-UK. Aluminium body, backlit keyboard, USB-C, and enough RAM to run Excel, VS Code, and 20 browser tabs without freezing."
+    ]
+  },
+  {
+    "id": "x-15",
+    "day": 5,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "office-hardware",
+    "image": "social_ops/linkedin_60_jpg/post_38.jpg",
+    "imageDesc": "ThinkPad vs EliteBook vs Latitude decision matrix (reused LI visual)",
+    "tweets": [
+      "Parents and campus students keep asking: between Ex-UK ThinkPad, HP EliteBook, and Dell Latitude, which one should you actually buy under KSh 30,000? Quick 3-point breakdown (1/3)",
+      "ThinkPad (T460s / T470s / X270): legendary keyboard for writers, coders, and accountants. Easy to upgrade RAM and SSD. Looks plain, built like a brick (2/3)",
+      "HP EliteBook (840 G5/G6): sleekest aluminium look for client meetings and lectures, great speakers. Dell Latitude (5490 / 7480): easiest to service and super reliable cooling. Always test the battery, screen hinges, and BIOS lock at the counter first (3/3)"
+    ]
+  },
+  {
+    "id": "x-16",
+    "day": 6,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "kplc-power",
+    "image": null,
+    "tweets": [
+      "How many hours of KPLC blackout does it take before your neighbourhood WhatsApp group turns into a United Nations security council?"
+    ]
+  },
+  {
+    "id": "x-17",
+    "day": 6,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "kplc-power",
+    "image": "social_ops/linkedin_60_jpg/post_17.jpg",
+    "imageDesc": "650VA UPS vs real runtime chart during KPLC outages (reused LI visual)",
+    "tweets": [
+      "A 650VA UPS was never designed to run your whole desk for 3 hours. Its job is giving you 10 to 15 minutes to save your work and shut down safely so a KPLC surge does not fry your motherboard. Know what you are buying before the lights go out."
+    ]
+  },
+  {
+    "id": "x-18",
+    "day": 6,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "kplc-power",
+    "image": "social_ops/linkedin_60_jpg/post_37.jpg",
+    "imageDesc": "UPS vs EcoFlow Portable Power Station comparison matrix (reused LI visual)",
+    "linkReply": "Compare UPS units and EcoFlow power stations in stock: https://zentechelectronics.com/collections/uninterruptible-power-supply-upss",
+    "tweets": [
+      "Most Nairobi remote workers buy the wrong backup power setup because nobody explains the difference between a KSh 7,000 UPS and a KSh 33,400 portable power station. Here is the math (1/3)",
+      "A standard 650VA-1000VA UPS uses a lead-acid battery meant for short 10-20 min shutdowns and surge protection. Drain it to zero every blackout and the battery dies in 6 months (2/3)",
+      "If you need to stay on Zoom with Wi-Fi and a laptop for 4 to 8 hours, you need a dedicated mini DC router UPS (keeps fibre on for 6+ hours) or a LiFePO4 power station like EcoFlow River 3. Different tools for different outages (3/3)"
+    ]
+  },
+  {
+    "id": "x-19",
+    "day": 7,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "trade-in",
+    "image": null,
+    "tweets": [
+      "Be honest: how many old working phones are currently sitting in your bedroom drawer losing KSh 2,000 in resale value every couple of months because you \"might need a backup\"?"
+    ]
+  },
+  {
+    "id": "x-20",
+    "day": 7,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "trade-in",
+    "image": "social_ops/linkedin_60_jpg/post_30.jpg",
+    "imageDesc": "Drawer depreciation chart for idle iPhones and Samsungs (reused LI visual)",
+    "tweets": [
+      "In Njaanuary, nobody wants to drop KSh 110,000 cash out of pocket for a phone upgrade. Trading in a clean working iPhone or Samsung knocks a serious chunk off the top-up before you even touch your M-Pesa."
+    ]
+  },
+  {
+    "id": "x-21",
+    "day": 7,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "trade-in",
+    "image": "social_ops/linkedin_60_jpg/post_36.jpg",
+    "imageDesc": "How a KSh 2,000 case protects KSh 20,000 in trade-in value matrix (reused LI visual)",
+    "tweets": [
+      "People think going \"caseless\" looks clean until trade-in day. One hairline crack on the back glass or deep scratch on the screen instantly cuts KSh 15,000 to KSh 25,000 off your valuation. A KSh 1,500 case and glass guard is the cheapest insurance in Nairobi."
+    ]
+  },
+  {
+    "id": "x-22",
+    "day": 8,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Printing school fee structures, CVs, and January forms on a cheap cartridge printer is a quiet financial scam. Two sets of genuine cartridges cost more than the printer itself."
+    ]
+  },
+  {
+    "id": "x-23",
+    "day": 8,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_03_hp_smart_tank.jpg",
+    "imageDesc": "HP Smart Tank wireless ink-tank printer box (real photo)",
+    "tweets": [
+      "This is why small offices and cyber cafes switch to ink-tank printers like HP Smart Tank or Epson EcoTank. Higher upfront price on day one, then you print thousands of pages on KSh 1,200 ink bottles instead of bleeding money every two weeks."
+    ]
+  },
+  {
+    "id": "x-24",
+    "day": 8,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/linkedin_60_jpg/post_20.jpg",
+    "imageDesc": "Cost-per-page chart: Cartridge vs EcoTank/Smart Tank printers (reused LI visual)",
+    "tweets": [
+      "Do the 12-month math before buying any office printer: a KSh 8,500 cartridge printer doing 400 pages a month easily crosses KSh 45,000 in ink within a year. An ink-tank machine pays for itself before June."
+    ]
+  },
+  {
+    "id": "x-25",
+    "day": 9,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "lipa-pole-pole",
+    "image": null,
+    "tweets": [
+      "Quick KOT check: when you see a phone advertised on Lipa Pole Pole, what is the FIRST question you ask? Deposit amount, weekly payment, or total cost at the end?"
+    ]
+  },
+  {
+    "id": "x-26",
+    "day": 9,
+    "slot": "slot2",
+    "type": "scrappy_note",
+    "pillar": "lipa-pole-pole",
+    "image": "social_ops/linkedin_60_jpg/post_48.jpg",
+    "imageDesc": "Handwritten note: 4 questions to ask before signing any Lipa Pole Pole plan (reused LI visual)",
+    "tweets": [
+      "Lipa Pole Pole is not a trap when you read the numbers calmly. Before you sign any installment plan in Kenya, ask four things: exact deposit today, weekly or monthly figure, lock-app policy, and total repayment if you clear early."
+    ]
+  },
+  {
+    "id": "x-27",
+    "day": 9,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "lipa-pole-pole",
+    "image": "social_ops/linkedin_60_jpg/post_32.jpg",
+    "imageDesc": "Cash vs Lipa Pole Pole decision matrix for Kenyan buyers (reused LI visual)",
+    "linkReply": "See phones with transparent cash and Lipa Pole Pole options: https://zentechelectronics.com/collections/lipa-pole-pole",
+    "tweets": [
+      "There is no shame in Lipa Pole Pole and no trophy for draining your emergency fund to pay cash. Here is how smart Nairobi buyers decide which route makes sense (1/3)",
+      "Pay cash if you have the full amount sitting idle without touching rent, school fees, or business stock. Cash always gives you the lowest total price and zero device-lock software (2/3)",
+      "Use Lipa Pole Pole when the phone makes you money (content, Uber, deliveries, WhatsApp sales) and keeping KSh 30k-60k in your business earns more than the financing margin. Never finance a phone just for vibes (3/3)"
+    ]
+  },
+  {
+    "id": "x-28",
+    "day": 10,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-samsung-data",
+    "image": null,
+    "tweets": [
+      "Be brutally honest: if you stripped the logos off the back, could most people in Nairobi actually tell the difference between a photo shot on an iPhone 15 Pro and a Samsung S25 Ultra?"
+    ]
+  },
+  {
+    "id": "x-29",
+    "day": 10,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_06_samsung_ultra_hand.jpg",
+    "imageDesc": "Hand holding two Samsung Galaxy S Ultra flagships (real counter photo)",
+    "tweets": [
+      "Samsung Galaxy S25 Ultra (KSh 109,000) vs S24 Ultra (KSh 88,000): both give you the 200MP camera, titanium frame, and built-in S Pen. S25 Ultra brings the Snapdragon 8 Elite and rounded corners that stop digging into your palm."
+    ]
+  },
+  {
+    "id": "x-30",
+    "day": 10,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "iphone-samsung-data",
+    "image": "social_ops/linkedin_60_jpg/post_26.jpg",
+    "imageDesc": "Price gap chart: Galaxy S25 Ultra vs iPhone 17 Pro Max (reused LI visual)",
+    "tweets": [
+      "A KSh 51,000 gap separates the Galaxy S25 Ultra (KSh 109,000) from the iPhone 17 Pro Max (KSh 160,000) in Nairobi right now. That difference alone buys a clean Ex-UK ThinkPad AND a 24-inch monitor for your desk."
+    ]
+  },
+  {
+    "id": "x-31",
+    "day": 11,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Once you experience 14-hour real battery life on an Apple Silicon MacBook during a Nairobi blackout, going back to a laptop that dies in 90 minutes feels like punishment."
+    ]
+  },
+  {
+    "id": "x-32",
+    "day": 11,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_12_macbook_sysinfo.jpg",
+    "imageDesc": "MacBook displaying System Information specs screen at counter (real photo)",
+    "tweets": [
+      "Buying a pre-owned or Ex-UK MacBook in Nairobi? Open System Information before paying. Check three lines: Battery Cycle Count, MDM/Remote Management status (must be clean), and exact chip/RAM spec. Takes 45 seconds."
+    ]
+  },
+  {
+    "id": "x-33",
+    "day": 11,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_08_macbook_air_silver.jpg",
+    "imageDesc": "Clean silver MacBook Air on desk (real photo)",
+    "tweets": [
+      "The MacBook trap people fall into: buying an old Intel MacBook just because it has an Apple logo and looks cheap. For the same money, an M-series MacBook or a 10th-Gen Ex-UK EliteBook runs cooler, quieter, and twice as fast."
+    ]
+  },
+  {
+    "id": "x-34",
+    "day": 12,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "scam-prevention",
+    "image": null,
+    "tweets": [
+      "If a phone seller on Instagram refuses to let you inspect the device in person and insists on \"send KSh 2,000 commitment fee first so our rider dispatches\", close the chat immediately. That is not a business, that is a script."
+    ]
+  },
+  {
+    "id": "x-35",
+    "day": 12,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "iphone-focus",
+    "image": "social_ops/x_90_media/real_19_iphone_about_screen.jpg",
+    "imageDesc": "Hand holding iPhone on Settings About verification screen (real photo)",
+    "tweets": [
+      "Settings > General > About tells you more than any seller pitch. Model number starting with M means retail unit, F means Apple refurbished, N means replacement. Check Carrier Lock says \"No SIM restrictions\" before paying."
+    ]
+  },
+  {
+    "id": "x-36",
+    "day": 12,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "buying-checklist",
+    "image": "social_ops/linkedin_60_jpg/post_46.jpg",
+    "imageDesc": "Handwritten whiteboard: 30-second counter verification check (reused LI visual)",
+    "linkReply": "Browse verified Ex-UK and sealed iPhones in stock: https://zentechelectronics.com/collections/iphones",
+    "tweets": [
+      "Buying a clean Ex-UK iPhone or Samsung in Nairobi is smart, not risky — as long as you run a 90-second counter test before paying. Save this checklist (1/3)",
+      "On Samsung: dial *#0*# to open the hidden diagnostics menu. Tap Red, Green, Blue for dead pixels or burn-in, Touch to trace the whole screen, and Speaker/Vibration. If *#0*# does not open on a standard model, pause and inspect closely (2/3)",
+      "On iPhone: check True Tone in Control Center (missing True Tone often means a non-original screen swap), test Face ID, confirm \"No SIM restrictions\" in About, and check Parts & Service History. Zero guesswork (3/3)"
+    ]
+  },
+  {
+    "id": "x-37",
+    "day": 13,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-samsung-data",
+    "image": null,
+    "tweets": [
+      "In 2027, buying a 64GB phone is basically signing a contract to delete your own photos every Friday afternoon just so WhatsApp can open."
+    ]
+  },
+  {
+    "id": "x-38",
+    "day": 13,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "iphone-samsung-data",
+    "image": "social_ops/linkedin_60_jpg/post_22.jpg",
+    "imageDesc": "128GB vs 256GB storage consumption chart for Kenyan users (reused LI visual)",
+    "tweets": [
+      "Even 128GB fills up fast if you run WhatsApp Business, shoot 4K video, and keep 20 Kenyan family and chama groups with auto-download on. If you plan to keep your next phone 3+ years, 256GB pays for itself in sanity."
+    ]
+  },
+  {
+    "id": "x-39",
+    "day": 13,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_49.jpg",
+    "imageDesc": "Handwritten index card: iPhone storage tier guide (reused LI visual)",
+    "tweets": [
+      "A quick iPhone storage rule: 128GB is fine if you pay for iCloud and clear videos monthly. 256GB is the sweet spot for almost everyone in Nairobi. 512GB is only necessary if you shoot ProRes video or run a business page off your phone."
+    ]
+  },
+  {
+    "id": "x-40",
+    "day": 14,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "market-data",
+    "image": null,
+    "tweets": [
+      "Why do Kenyan corporate and field sales teams overwhelmingly standardize on Samsung Galaxy A-Series instead of cheaper off-brand phones? Because a dead phone in the field costs more in lost sales than the KSh 6,000 you tried to save."
+    ]
+  },
+  {
+    "id": "x-41",
+    "day": 14,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "market-data",
+    "image": "social_ops/linkedin_60_jpg/post_11.jpg",
+    "imageDesc": "Kenya smartphone market share bar chart (reused LI visual)",
+    "tweets": [
+      "Samsung holds over 31% of Kenya smartphone share — more than double the next closest single brand. Huge reason: local East Africa warranty, easy resale value when upgrading, and Knox security for business teams."
+    ]
+  },
+  {
+    "id": "x-42",
+    "day": 14,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_23_samsung_sealed_row.jpg",
+    "imageDesc": "Row of sealed Samsung Galaxy boxes with 24-month warranty badges (real photo)",
+    "tweets": [
+      "Look at the blue 24-month badge on official East Africa Samsung units. Parallel-import boxes without local warranty might be KSh 2,000 cheaper today, until you need a screen or motherboard claim and get told it is not covered locally."
+    ]
+  },
+  {
+    "id": "x-43",
+    "day": 15,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "networking",
+    "image": null,
+    "tweets": [
+      "Be honest: is your home Wi-Fi router sitting on the floor behind the TV cabinet right now while you blame Safaricom or Zuku for buffering in the bedroom?"
+    ]
+  },
+  {
+    "id": "x-44",
+    "day": 15,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "networking",
+    "image": "social_ops/linkedin_60_jpg/post_29.jpg",
+    "imageDesc": "Wi-Fi signal loss through Kenyan concrete walls chart (reused LI visual)",
+    "tweets": [
+      "Kenyan apartments are built with thick stone and concrete walls, not American drywall. A free single-band ISP router tucked in the living room corner loses over 60% of its speed by the time it hits the second bedroom."
+    ]
+  },
+  {
+    "id": "x-45",
+    "day": 15,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "networking",
+    "image": "social_ops/linkedin_60_jpg/post_56.jpg",
+    "imageDesc": "Handwritten sticky note: Router placement checklist (reused LI visual)",
+    "linkReply": "See dual-band routers and mesh Wi-Fi systems in stock: https://zentechelectronics.com/collections/networking",
+    "tweets": [
+      "Before upgrading your monthly internet package from 20Mbps to 40Mbps, fix your home Wi-Fi physics first. 3 things that solve 80% of Nairobi dead zones (1/3)",
+      "1. Elevate the router off the floor and away from the TV, microwave, and metal shelves. 5GHz is fast but hates thick walls; 2.4GHz travels further through stone (2/3)",
+      "2. For 2-bedroom+ apartments or maisonettes, stop buying KSh 2,000 wall-plug repeaters that cut speed in half. Run a proper Dual-Band gigabit router or a 2-node Mesh system (TP-Link Deco / Tenda Nova) for smooth room-to-room handoff (3/3)"
+    ]
+  },
+  {
+    "id": "x-46",
+    "day": 16,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "scam-prevention",
+    "image": null,
+    "tweets": [
+      "A 4-year-old Ex-UK iPhone 12 showing \"100% Battery Health\" is not a miracle. Either the battery was replaced (which is fine if disclosed) or someone boosted the BMS chip to fake the percentage."
+    ]
+  },
+  {
+    "id": "x-47",
+    "day": 16,
+    "slot": "slot2",
+    "type": "scrappy_note",
+    "pillar": "scam-prevention",
+    "image": "social_ops/linkedin_60_jpg/post_53.jpg",
+    "imageDesc": "Handwritten index card: How to spot boosted iPhone battery health (reused LI visual)",
+    "tweets": [
+      "An honest Ex-UK iPhone with 86% to 92% original Apple battery will outlast a sketchy \"100%\" boosted battery that drops from 40% to 10% in twenty minutes. Ask for real battery honesty, not magic numbers."
+    ]
+  },
+  {
+    "id": "x-48",
+    "day": 16,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "iphone-focus",
+    "image": "social_ops/x_90_media/real_07_iphone_pro_hand.jpg",
+    "imageDesc": "Hand holding iPhone Pro with live iOS screen (real counter photo)",
+    "tweets": [
+      "If you buy a clean Ex-UK iPhone 15 Pro (KSh 77,000) or 14 Pro (KSh 68,500), plug it into 3uTools or check battery drain during a 5-minute camera + 4K recording test at the counter. Real cells hold steady."
+    ]
+  },
+  {
+    "id": "x-49",
+    "day": 17,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-focus",
+    "image": null,
+    "tweets": [
+      "Kenyan iPhone buyers: do you prefer physical SIM + eSIM, or are you completely fine with US eSIM-only models now that Safaricom and Airtel both support eSIM smoothly?"
+    ]
+  },
+  {
+    "id": "x-50",
+    "day": 17,
+    "slot": "slot2",
+    "type": "editorial_matrix",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_39.jpg",
+    "imageDesc": "US eSIM-only vs Global Physical SIM iPhone comparison matrix (reused LI visual)",
+    "tweets": [
+      "This catches a lot of buyers off guard: US iPhone 14, 15, 16, and 17 units have NO physical SIM tray (dual eSIM only). Safaricom and Airtel eSIM activation takes 10 minutes at a shop, and you actually get slightly better theft protection since a thief cannot eject your SIM."
+    ]
+  },
+  {
+    "id": "x-51",
+    "day": 17,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_57.jpg",
+    "imageDesc": "Handwritten index card: iPhone 16e breakdown (reused LI visual)",
+    "tweets": [
+      "Not everyone who wants a sealed iPhone needs to spend KSh 160,000. The iPhone 16e at KSh 80,000 brings the A18 chip, OLED display, USB-C, 48MP camera, and serious battery life without Pro-tier pricing."
+    ]
+  },
+  {
+    "id": "x-52",
+    "day": 18,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "samsung-focus",
+    "image": null,
+    "tweets": [
+      "If a friend asks you for a reliable Android phone strictly under KSh 35,000 in Kenya right now — zero bloatware ads, clean camera, solid battery — which exact model are you recommending?"
+    ]
+  },
+  {
+    "id": "x-53",
+    "day": 18,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_16_samsung_trio_colors.jpg",
+    "imageDesc": "Three Samsung Galaxy smartphones in blue, black, and mint (real counter photo)",
+    "tweets": [
+      "Galaxy A26 5G (KSh 26,800) vs Galaxy A36 5G (KSh 33,600): both get 120Hz Super AMOLED and IP67 water resistance. A36 adds the Snapdragon 6 Gen 3 chip and 45W fast charging. Quietly two of the cleanest midrange phones in Nairobi."
+    ]
+  },
+  {
+    "id": "x-54",
+    "day": 18,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "samsung-focus",
+    "image": "social_ops/linkedin_60_jpg/post_59.jpg",
+    "imageDesc": "Handwritten note: Smartest Android under KSh 35k checklist (reused LI visual)",
+    "linkReply": "Compare Samsung Galaxy A17, A26, A36, and A56 in stock: https://zentechelectronics.com/collections/samsung-galaxy-a-series",
+    "tweets": [
+      "Why Samsung Galaxy A-Series quietly dominates the KSh 18,000 to KSh 47,000 bracket in Kenya once you look past flashy spec sheets (1/3)",
+      "1. Zero system ads in your settings or lock screen. 2. Official 6-year OS and security updates on A16, A26, A36, and A56 — meaning the phone still runs banking and M-Pesa apps cleanly in 2030 (2/3)",
+      "3. Resale value: try trading in an obscure brand after 18 months vs trading in a Galaxy A36 or A56. A-Series holds liquidity in Nairobi like a Toyota Fielder (3/3)"
+    ]
+  },
+  {
+    "id": "x-55",
+    "day": 19,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Working 8 hours a day on a 13-inch laptop screen hunched over a dining table is why half of Nairobi has neck pain before 30. A 24-inch external monitor is the highest-ROI desk upgrade you can make."
+    ]
+  },
+  {
+    "id": "x-56",
+    "day": 19,
+    "slot": "slot2",
+    "type": "editorial_matrix",
+    "pillar": "office-hardware",
+    "image": "social_ops/linkedin_60_jpg/post_42.jpg",
+    "imageDesc": "External monitor ROI matrix for Excel, QuickBooks, and coding (reused LI visual)",
+    "tweets": [
+      "If you live in Excel, QuickBooks, trading charts, or VS Code, adding a 24-inch FHD IPS monitor cuts constant Alt-Tab switching in half. Your laptop does not need to be replaced; your screen real estate does."
+    ]
+  },
+  {
+    "id": "x-57",
+    "day": 19,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_05_lenovo_business.jpg",
+    "imageDesc": "Lenovo silver business laptop open on desk (real photo)",
+    "tweets": [
+      "Before spending KSh 70,000 on a new laptop because your current one feels slow, check two things: is it still on an old spinning HDD, and is it stuck on 4GB RAM? An NVMe SSD + 8GB RAM upgrade often revives a good Core i5 for under KSh 8,000."
+    ]
+  },
+  {
+    "id": "x-58",
+    "day": 20,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Video editors, architects, and 3D designers in Nairobi: how many times has a client asked for \"one quick render before 5pm\" on a laptop that sounds like a jet engine at JKIA?"
+    ]
+  },
+  {
+    "id": "x-59",
+    "day": 20,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_01_legion_laptop.jpg",
+    "imageDesc": "Lenovo Legion performance laptop open on desk (real photo)",
+    "tweets": [
+      "Integrated graphics are fine for spreadsheets and Zoom. The moment you touch Premiere Pro, AutoCAD, ArchiCAD, Blender, or heavy gaming, dedicated RTX graphics and proper dual-fan cooling (like Lenovo Legion) stop being optional."
+    ]
+  },
+  {
+    "id": "x-60",
+    "day": 20,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_04_convertible_laptop.jpg",
+    "imageDesc": "Convertible business laptop in stand mode (real photo)",
+    "tweets": [
+      "2-in-1 convertible laptops (ThinkPad Yoga, EliteBook x360) are underrated for Nairobi consultants and lecturers. Present slides in tent mode across a coffee table, then flip back to a full keyboard for emails."
+    ]
+  },
+  {
+    "id": "x-61",
+    "day": 21,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-samsung-data",
+    "image": null,
+    "tweets": [
+      "Sticker price lies. Divide your phone price by the number of years it stays fast and gets security updates. A KSh 42,500 phone lasting 5 years costs KSh 8,500/year. A KSh 18,000 phone you replace in 14 months costs more."
+    ]
+  },
+  {
+    "id": "x-62",
+    "day": 21,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "iphone-samsung-data",
+    "image": "social_ops/linkedin_60_jpg/post_19.jpg",
+    "imageDesc": "Cost per year of security updates chart across popular Kenya phones (reused LI visual)",
+    "tweets": [
+      "When you chart cost-per-year-of-updates instead of day-one sticker price, Samsung Galaxy A56, S25 FE, and iPhone 15/16e quietly win the long-term math in Kenya."
+    ]
+  },
+  {
+    "id": "x-63",
+    "day": 21,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "iphone-samsung-data",
+    "image": "social_ops/linkedin_60_jpg/post_31.jpg",
+    "imageDesc": "iPhone vs Samsung workflow decision matrix (reused LI visual)",
+    "linkReply": "Compare iPhones and Samsung flagships side-by-side: https://zentechelectronics.com/collections/smartphones",
+    "tweets": [
+      "Stop arguing iPhone vs Samsung like Premier League clubs. In Nairobi, both are great — they just win different workflows. Here is the honest split (1/3)",
+      "Pick iPhone if you shoot daily Instagram/TikTok video, rely on AirDrop with a MacBook, or want the highest 2-year resale value when upgrading. iOS video stabilization and app optimization still lead (2/3)",
+      "Pick Samsung if you want dual physical SIM flexibility, 45W fast charging, split-screen multitasking, S Pen note-taking, or Samsung DeX turning your phone into a desktop on any monitor. Buy for your workflow, not the group chat (3/3)"
+    ]
+  },
+  {
+    "id": "x-64",
+    "day": 22,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "audio-meetings",
+    "image": null,
+    "tweets": [
+      "Remote workers in Nairobi: clients will forgive a slightly grainy laptop webcam. Nobody forgives a microphone that broadcasts boda bodas, matatu horns, and your neighbour sweeping the balcony."
+    ]
+  },
+  {
+    "id": "x-65",
+    "day": 22,
+    "slot": "slot2",
+    "type": "editorial_matrix",
+    "pillar": "audio-meetings",
+    "image": "social_ops/linkedin_60_jpg/post_41.jpg",
+    "imageDesc": "Meeting audio and headset comparison matrix (reused LI visual)",
+    "tweets": [
+      "Built-in laptop microphones sit right next to the cooling fan and pick up the entire room. A dedicated USB or Bluetooth ANC headset with beam-forming mics instantly makes you sound like you are in a quiet boardroom."
+    ]
+  },
+  {
+    "id": "x-66",
+    "day": 22,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_14_galaxy_watch_box.jpg",
+    "imageDesc": "Sealed Samsung Galaxy Watch box (real photo)",
+    "tweets": [
+      "Biggest underrated perk of a smartwatch in Nairobi CBD: glancing at M-Pesa alerts, Uber arrival, and incoming calls on your wrist without pulling a KSh 110,000 phone out on a crowded street."
+    ]
+  },
+  {
+    "id": "x-67",
+    "day": 23,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "scam-prevention",
+    "image": null,
+    "tweets": [
+      "A stolen laptop in Nairobi should be a painful hardware loss, never a company-ending data disaster. Turn on BitLocker (Windows) or FileVault (Mac) and sync your work folder to the cloud today."
+    ]
+  },
+  {
+    "id": "x-68",
+    "day": 23,
+    "slot": "slot2",
+    "type": "editorial_matrix",
+    "pillar": "scam-prevention",
+    "image": "social_ops/linkedin_60_jpg/post_43.jpg",
+    "imageDesc": "Laptop anti-theft and data protection checklist matrix (reused LI visual)",
+    "tweets": [
+      "Five minutes of setup before anything happens: enable full-disk encryption, activate Find My Device, set a BIOS password, and keep client files synced to Drive or OneDrive. Cheap peace of mind."
+    ]
+  },
+  {
+    "id": "x-69",
+    "day": 23,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/linkedin_60_jpg/post_58.jpg",
+    "imageDesc": "Handwritten whiteboard: CCTV power backup checklist (reused LI visual)",
+    "tweets": [
+      "A CCTV system without a dedicated UPS is just expensive wall decor the exact moment power goes out — which is usually when you needed the footage most. Always pair your NVR and cameras with backup power."
+    ]
+  },
+  {
+    "id": "x-70",
+    "day": 24,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "samsung-focus",
+    "image": null,
+    "tweets": [
+      "Honest question for anyone using a Samsung Galaxy Z Fold in Kenya: once you get used to opening spreadsheets and PDFs on an 8-inch foldable screen, can you ever go back to a regular slab phone?"
+    ]
+  },
+  {
+    "id": "x-71",
+    "day": 24,
+    "slot": "slot2",
+    "type": "editorial_matrix",
+    "pillar": "samsung-focus",
+    "image": "social_ops/linkedin_60_jpg/post_40.jpg",
+    "imageDesc": "Galaxy Z Fold vs Z Flip use-case matrix (reused LI visual)",
+    "tweets": [
+      "People lump Z Fold and Z Flip together, but they are completely different tools. Z Flip is about pocket size and hands-free content shooting. Z Fold is a pocket tablet for founders reviewing decks, invoices, and WhatsApp side-by-side."
+    ]
+  },
+  {
+    "id": "x-72",
+    "day": 24,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "samsung-focus",
+    "image": "social_ops/linkedin_60_jpg/post_51.jpg",
+    "imageDesc": "Handwritten notebook: S Pen real workflows (reused LI visual)",
+    "linkReply": "Explore Samsung Galaxy S25 Ultra and Z Fold models: https://zentechelectronics.com/collections/samsung-s-series",
+    "tweets": [
+      "Most buyers think the Samsung S Ultra S Pen is a gimmick until they use it for one real workday in Nairobi. 3 things it actually replaces (1/3)",
+      "1. Signing PDFs, LPOs, and tenancy agreements cleanly on the spot — no printing, signing, scanning, and re-sending. 2. Popping the pen out on a locked screen to jot a phone number or quote in 2 seconds (2/3)",
+      "3. Precise photo/video timeline scrubbing and remote camera shutter for group shots or product photos. Once you use it for real work, you miss it on every other phone (3/3)"
+    ]
+  },
+  {
+    "id": "x-73",
+    "day": 25,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "payday-wave",
+    "image": null,
+    "tweets": [
+      "Njaanuary is officially entering extra time. Payday is days away. What is the ONE tech upgrade you have been patiently holding off since December?"
+    ]
+  },
+  {
+    "id": "x-74",
+    "day": 25,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_15_samsung_flagships_4.jpg",
+    "imageDesc": "Four Samsung Galaxy S Ultra flagships fanned in hand (real counter photo)",
+    "tweets": [
+      "Before your January salary hits M-Pesa: decide whether you are upgrading for camera quality, battery life, or storage. Walking into a phone upgrade with a clear priority saves you KSh 30,000 in impulse overspending."
+    ]
+  },
+  {
+    "id": "x-75",
+    "day": 25,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_34.jpg",
+    "imageDesc": "How buyers overspend KSh 40k on the wrong iPhone tier matrix (reused LI visual)",
+    "tweets": [
+      "Most people overspend by KSh 40,000 on an iPhone because they buy a Pro model for 3x/5x telephoto zoom and ProRAW features they never open once. Check your actual gallery before choosing standard vs Pro."
+    ]
+  },
+  {
+    "id": "x-76",
+    "day": 26,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "samsung-focus",
+    "image": null,
+    "tweets": [
+      "The toughest KSh 42k-62k decision in Kenya right now: Samsung Galaxy A56 5G (KSh 42.5k), Galaxy A57 5G (KSh 47k), or stretching to Galaxy S25 FE (KSh 62.5k). Where does your money stop?"
+    ]
+  },
+  {
+    "id": "x-77",
+    "day": 26,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_18_samsung_s_series_3.jpg",
+    "imageDesc": "Three Samsung Galaxy S-series phones in hand (real counter photo)",
+    "tweets": [
+      "Simple rule for that bracket: stop at A56/A57 if battery endurance and daily reliability are your #1 goal. Stretch to S25 FE if you want true 3x optical zoom, wireless charging, and Samsung DeX."
+    ]
+  },
+  {
+    "id": "x-78",
+    "day": 26,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "samsung-focus",
+    "image": "social_ops/linkedin_60_jpg/post_35.jpg",
+    "imageDesc": "Galaxy A56 5G vs S25 FE decision matrix (reused LI visual)",
+    "tweets": [
+      "The KSh 20,000 jump from Galaxy A56 5G to S25 FE is not about \"faster WhatsApp\" — both open apps instantly. You are paying strictly for flagship telephoto cameras, wireless charging, and DeX desktop mode."
+    ]
+  },
+  {
+    "id": "x-79",
+    "day": 27,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-focus",
+    "image": null,
+    "tweets": [
+      "Sealed mid-tier phone vs clean Ex-UK flagship at the exact same KSh 63,000 budget. Which camp are you in — fresh factory box or flagship camera and build?"
+    ]
+  },
+  {
+    "id": "x-80",
+    "day": 27,
+    "slot": "slot2",
+    "type": "stat_chart",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_23.jpg",
+    "imageDesc": "When Ex-UK iPhone makes sense vs Sealed chart (reused LI visual)",
+    "tweets": [
+      "Neither Sealed nor Ex-UK is automatically better — it depends on what you value. Ex-UK gives you flagship cameras and titanium/ProMotion for 35-45% less if you test at the counter. Sealed gives you zero battery cycles and full manufacturer warranty."
+    ]
+  },
+  {
+    "id": "x-81",
+    "day": 27,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "iphone-focus",
+    "image": "social_ops/linkedin_60_jpg/post_45.jpg",
+    "imageDesc": "iPhone 17 upgrade breakdown matrix (reused LI visual)",
+    "linkReply": "Check live iPhone 16e and iPhone 17 availability: https://zentechelectronics.com/collections/brand-new-iphones",
+    "tweets": [
+      "The iPhone 17 (KSh 120,000) quietly broke Apple own upsell strategy in Kenya. Here is why fewer buyers need to stretch to Pro Max anymore (1/3)",
+      "For years, Apple held back 120Hz ProMotion and 256GB base storage exclusively for Pro models. The standard iPhone 17 now includes BOTH — 6.3-inch 120Hz OLED, A19 chip, 256GB base, and dual 48MP cameras (2/3)",
+      "Unless you specifically need the 6.9-inch screen or dedicated telephoto lens on the 17 Pro Max (KSh 160k), the standard iPhone 17 saves you KSh 40,000 with zero daily compromises (3/3)"
+    ]
+  },
+  {
+    "id": "x-82",
+    "day": 28,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "office-hardware",
+    "image": null,
+    "tweets": [
+      "Your laptop fan should not sound like a posho mill every time you open Google Meet and two Excel sheets. January payday is a good week to retire that machine."
+    ]
+  },
+  {
+    "id": "x-83",
+    "day": 28,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_22_hp_elitebook_ports.jpg",
+    "imageDesc": "HP EliteBook side profile showing clean chassis and ports (real photo)",
+    "tweets": [
+      "Look at the port selection on a business-class HP EliteBook: full HDMI, USB-A, USB-C, and headphone jack without carrying three dongles in your bag. Built for people who actually plug into boardroom projectors."
+    ]
+  },
+  {
+    "id": "x-84",
+    "day": 28,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "office-hardware",
+    "image": "social_ops/x_90_media/real_21_lenovo_stock_desk.jpg",
+    "imageDesc": "Silver laptop with Lenovo stock boxes on desk (real photo)",
+    "tweets": [
+      "When SMEs buy 5 laptops for new January hires, the mistake is buying 5 different consumer models. Standardizing on one business chassis (EliteBook, ThinkPad, or Latitude) means shared chargers, identical docks, and zero IT headaches."
+    ]
+  },
+  {
+    "id": "x-85",
+    "day": 29,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "iphone-samsung-data",
+    "image": null,
+    "tweets": [
+      "Nairobi founders and sales reps: be honest, how many of you carry an iPhone for personal/content AND a Samsung or rugged Android strictly for WhatsApp Business, M-Pesa Till, and hotspot?"
+    ]
+  },
+  {
+    "id": "x-86",
+    "day": 29,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_20_samsung_flatlay_7.jpg",
+    "imageDesc": "Seven silver/white Samsung Galaxy flagships flatlay (real photo)",
+    "tweets": [
+      "Running a dual-phone setup is not flexing in Nairobi — it is risk management. Your primary phone stays clean and charged while the work line handles 200 daily WhatsApp inquiries, calls, and hotspot duty."
+    ]
+  },
+  {
+    "id": "x-87",
+    "day": 29,
+    "slot": "slot3",
+    "type": "single_visual",
+    "pillar": "battery-longevity",
+    "image": "social_ops/linkedin_60_jpg/post_25.jpg",
+    "imageDesc": "Fast-charging wattage vs actual 0-50% time chart (reused LI visual)",
+    "tweets": [
+      "If your Samsung S25 or iPhone 16 takes over an hour to hit 50%, the phone is not broken — your brick is probably an old 10W adapter. Match your phone to a real 25W-45W USB-C PD/PPS brick and cut charge time in half."
+    ]
+  },
+  {
+    "id": "x-88",
+    "day": 30,
+    "slot": "slot1",
+    "type": "text_debate",
+    "pillar": "brand-trust",
+    "image": null,
+    "tweets": [
+      "Buying electronics in Nairobi should not feel like gambling. Inspect the box or test the device at the counter, verify the serial, get a proper receipt, and pay only when satisfied. That should be the bare minimum."
+    ]
+  },
+  {
+    "id": "x-89",
+    "day": 30,
+    "slot": "slot2",
+    "type": "real_photo",
+    "pillar": "samsung-focus",
+    "image": "social_ops/x_90_media/real_17_samsung_quad_hand.jpg",
+    "imageDesc": "Four Samsung Galaxy smartphones fanned in hand (real counter photo)",
+    "tweets": [
+      "Month-end reminder before you buy any phone this weekend: compare total value — storage tier, local warranty, charging speed, and future trade-in value — not just who shouted the loudest discount."
+    ]
+  },
+  {
+    "id": "x-90",
+    "day": 30,
+    "slot": "slot3",
+    "type": "thread",
+    "pillar": "trade-in",
+    "image": "social_ops/linkedin_60_jpg/post_50.jpg",
+    "imageDesc": "Handwritten whiteboard: Smart 18-month trade-in upgrade cycle (reused LI visual)",
+    "linkReply": "Get an instant Trade-In estimate for your iPhone or Samsung: https://zentechelectronics.com/pages/trade-in-nairobi",
+    "tweets": [
+      "How smart Nairobi professionals upgrade their phone every 18 to 24 months without ever paying full retail price again (1/3)",
+      "Instead of running a phone for 4 years until the screen cracks and resale value hits zero, they keep it in a case and trade it in while it still holds 45% to 60% of its market value (2/3)",
+      "That trade-in value covers almost half of the next iPhone or Samsung. You top up the difference via cash or M-Pesa, transfer your data at the counter, and walk out with a fresh battery and warranty (3/3)"
+    ]
+  }
+]

@@ -302,14 +302,68 @@ export function shouldIncludeLinkOnXToday() {
   return daysSince >= 2.9; // 1 link post every 3 days (3/day X cadence)
 }
 
-export async function publishToX({ text, hasLink = false, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'x', hasLink, id: 'dry_x' };
+async function uploadXMediaV2(accessToken, localImagePath) {
+  if (!localImagePath || !fs.existsSync(localImagePath)) return null;
+  const buf = fs.readFileSync(localImagePath);
+  const ext = path.extname(localImagePath).toLowerCase();
+  const mediaType = ext === '.png' ? 'image/png' : 'image/jpeg';
+
+  const initRes = await fetch('https://api.x.com/2/media/upload/initialize', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ media_type: mediaType, total_bytes: buf.length, media_category: 'tweet_image' }),
+  });
+  const initData = await initRes.json();
+  const mediaId = initData?.data?.id || initData?.media_id_string;
+  if (!initRes.ok || !mediaId) {
+    throw new Error(`X media init HTTP ${initRes.status}: ${JSON.stringify(initData)}`);
+  }
+
+  const form = new FormData();
+  form.append('segment_index', '0');
+  form.append('media', new Blob([buf], { type: mediaType }), path.basename(localImagePath));
+  const appRes = await fetch(`https://api.x.com/2/media/upload/${mediaId}/append`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${accessToken}` },
+    body: form,
+  });
+  if (!appRes.ok) {
+    const errTxt = await appRes.text();
+    throw new Error(`X media append HTTP ${appRes.status}: ${errTxt}`);
+  }
+
+  const finRes = await fetch(`https://api.x.com/2/media/upload/${mediaId}/finalize`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${accessToken}` },
+  });
+  const finData = await finRes.json();
+  if (!finRes.ok) {
+    throw new Error(`X media finalize HTTP ${finRes.status}: ${JSON.stringify(finData)}`);
+  }
+  return mediaId;
+}
+
+export async function publishToX({ text, localImagePath = null, replyToId = null, hasLink = false, refCode, trendAngle, format }, { dryRun = true } = {}) {
+  if (dryRun) return { ok: true, dryRun: true, channel: 'x', hasLink, hasImage: Boolean(localImagePath), replyToId, id: `dry_x_${Date.now()}` };
   try {
     const accessToken = await getValidXAccessToken();
+    let mediaId = null;
+    if (localImagePath && fs.existsSync(localImagePath)) {
+      try {
+        mediaId = await uploadXMediaV2(accessToken, localImagePath);
+      } catch (mediaErr) {
+        console.warn(`[X Media Warning] ${mediaErr.message} — continuing with text-only tweet.`);
+      }
+    }
+
+    const payload = { text: text.slice(0, 278) };
+    if (mediaId) payload.media = { media_ids: [mediaId] };
+    if (replyToId) payload.reply = { in_reply_to_tweet_id: replyToId };
+
     const res = await fetch('https://api.x.com/2/tweets', {
       method: 'POST',
       headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: text.slice(0, 278) }),
+      body: JSON.stringify(payload),
     });
     const data = await res.json();
     if (!data?.data?.id) throw new Error(`X HTTP ${res.status}: ${JSON.stringify(data)}`);
@@ -317,12 +371,63 @@ export async function publishToX({ text, hasLink = false, refCode, trendAngle, f
     if (hasLink) {
       fs.writeFileSync(X_CADENCE_STATE, JSON.stringify({ lastLinkDate: new Date().toISOString() }, null, 2));
     }
-    const entry = { publishedAt: new Date().toISOString(), channel: 'x', hasLink, refCode, trendAngle, format, id: data.data.id };
+    const entry = { publishedAt: new Date().toISOString(), channel: 'x', hasLink, hasImage: Boolean(mediaId), replyToId, refCode, trendAngle, format, id: data.data.id };
     appendPublishLog(entry);
-    return { ok: true, entry };
+    return { ok: true, entry, mediaId };
   } catch (err) {
     return { ok: false, error: err.message, failedFile: recordFailure('x', refCode, err.message) };
   }
+}
+
+export async function publishThreadToX({ tweets, localImagePath = null, linkReply = null, refCode, trendAngle, format }, { dryRun = true } = {}) {
+  if (!Array.isArray(tweets) || tweets.length === 0) {
+    return { ok: false, error: 'publishThreadToX requires non-empty tweets array' };
+  }
+  const postedIds = [];
+  let prevId = null;
+
+  for (let i = 0; i < tweets.length; i++) {
+    const res = await publishToX(
+      {
+        text: tweets[i],
+        localImagePath: i === 0 ? localImagePath : null,
+        replyToId: prevId,
+        hasLink: false,
+        refCode: `${refCode}_T${i + 1}`,
+        trendAngle,
+        format,
+      },
+      { dryRun }
+    );
+    if (!res.ok) return { ok: false, error: `Tweet ${i + 1} failed: ${res.error}`, postedIds };
+    prevId = res.entry?.id || res.id;
+    postedIds.push(prevId);
+    if (!dryRun && i < tweets.length - 1) await new Promise(r => setTimeout(r, 1800));
+  }
+
+  let linkReplyId = null;
+  if (linkReply) {
+    if (!dryRun) await new Promise(r => setTimeout(r, 1800));
+    const linkRes = await publishToX(
+      {
+        text: linkReply,
+        replyToId: prevId,
+        hasLink: true,
+        refCode: `${refCode}_LINK`,
+        trendAngle,
+        format: `${format}_LINK_REPLY`,
+      },
+      { dryRun }
+    );
+    if (linkRes.ok) {
+      linkReplyId = linkRes.entry?.id || linkRes.id;
+      postedIds.push(linkReplyId);
+    } else {
+      console.warn(`[X Link Reply Warning] ${linkRes.error}`);
+    }
+  }
+
+  return { ok: true, dryRun, postedIds, rootId: postedIds[0], linkReplyId };
 }
 
 // 7. GOOGLE BUSINESS PROFILE (Direct GBP API — Mon/Wed/Fri)
