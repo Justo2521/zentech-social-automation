@@ -892,40 +892,58 @@ export async function publishToGbp({ summary, actionUrl, imageUrl, refCode, tren
   }
 }
 
-// 8. YOUTUBE SHORTS (Direct YouTube Data API v3 — 10s 9:16 ffmpeg Short from flyer)
-export async function publishToYouTubeShorts({ title, description, localImagePath, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'youtube', id: 'dry_yt' };
+// 8. YOUTUBE SHORTS (Direct YouTube Data API v3 — real MP4 upload or legacy 10s 9:16 flyer fallback)
+export async function publishToYouTubeShorts({ title, description, tags = [], localVideoPath, localImagePath, refCode, trendAngle, format }, { dryRun = true } = {}) {
+  if (dryRun) return { ok: true, dryRun: true, channel: 'youtube', id: 'dry_yt', title, localVideoPath: localVideoPath || localImagePath };
   try {
-    const secretPath = path.resolve('secrets/client_secret_563136987316-7o16u550bif34qlcgohg0ubm1a04ljdv.apps.googleusercontent.com.json');
-    const tokenPath = path.resolve('secrets/youtube_oauth_token.json');
-    if (!fs.existsSync(tokenPath)) throw new Error('secrets/youtube_oauth_token.json missing');
-
-    const rawCreds = JSON.parse(fs.readFileSync(secretPath, 'utf8'));
-    const creds = rawCreds.installed || rawCreds.web;
-    const tokens = JSON.parse(fs.readFileSync(tokenPath, 'utf8'));
-    const auth = new OAuth2Client(creds.client_id, creds.client_secret);
-    auth.setCredentials(tokens);
+    let auth;
+    if (process.env.YOUTUBE_CLIENT_ID && process.env.YOUTUBE_CLIENT_SECRET && process.env.YOUTUBE_REFRESH_TOKEN) {
+      auth = new OAuth2Client(process.env.YOUTUBE_CLIENT_ID, process.env.YOUTUBE_CLIENT_SECRET);
+      auth.setCredentials({ refresh_token: process.env.YOUTUBE_REFRESH_TOKEN });
+    } else {
+      const secretPath = path.resolve('secrets/client_secret_563136987316-7o16u550bif34qlcgohg0ubm1a04ljdv.apps.googleusercontent.com.json');
+      const tokenPath = path.resolve('secrets/youtube_oauth_token.json');
+      if (!fs.existsSync(tokenPath)) throw new Error('YouTube OAuth credentials missing (set YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN or secrets/youtube_oauth_token.json)');
+      const rawCreds = JSON.parse(fs.readFileSync(secretPath, 'utf8'));
+      const creds = rawCreds.installed || rawCreds.web;
+      const tokens = JSON.parse(fs.readFileSync(tokenPath, 'utf8'));
+      auth = new OAuth2Client(creds.client_id, creds.client_secret);
+      auth.setCredentials(tokens);
+    }
     const accessToken = (await auth.getAccessToken()).token;
 
-    // Render 10-second 1080x1920 vertical MP4 Short from the flyer with royalty-free background music
-    const mp4Path = localImagePath.replace(/\.(png|jpg|jpeg|webp)$/i, '_short.mp4');
-    // Rotate commercial-cleared MP3s from social_ops/assets/sounds/ (zero sine-wave synth)
-    const soundsDir = path.resolve('social_ops/assets/sounds');
-    const mp3s = fs.existsSync(soundsDir) ? fs.readdirSync(soundsDir).filter(f => /\.(mp3|m4a|wav)$/i.test(f)) : [];
-    const bgMusicPath = mp3s.length ? path.join(soundsDir, mp3s[Math.floor(Date.now() / 86400e3) % mp3s.length]) : null;
-    const audioArgs = bgMusicPath && fs.existsSync(bgMusicPath)
-      ? ['-i', bgMusicPath]
-      : ['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100'];
-    execFileSync('ffmpeg', [
-      '-y', '-loop', '1', '-i', localImagePath,
-      ...audioArgs,
-      '-t', '10', '-vf', 'scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black',
-      '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', mp4Path,
-    ], { stdio: 'ignore' });
+    let mp4Path = null;
+    if (localVideoPath) {
+      mp4Path = path.resolve(localVideoPath);
+      if (!fs.existsSync(mp4Path)) throw new Error(`YouTube video file not found: ${mp4Path}`);
+    } else if (localImagePath) {
+      // Legacy fallback: render 10-second 1080x1920 vertical MP4 Short from a flyer
+      mp4Path = localImagePath.replace(/\.(png|jpg|jpeg|webp)$/i, '_short.mp4');
+      const soundsDir = path.resolve('social_ops/assets/sounds');
+      const mp3s = fs.existsSync(soundsDir) ? fs.readdirSync(soundsDir).filter(f => /\.(mp3|m4a|wav)$/i.test(f)) : [];
+      const bgMusicPath = mp3s.length ? path.join(soundsDir, mp3s[Math.floor(Date.now() / 86400e3) % mp3s.length]) : null;
+      const audioArgs = bgMusicPath && fs.existsSync(bgMusicPath)
+        ? ['-i', bgMusicPath]
+        : ['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100'];
+      execFileSync('ffmpeg', [
+        '-y', '-loop', '1', '-i', localImagePath,
+        ...audioArgs,
+        '-t', '10', '-vf', 'scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black',
+        '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', mp4Path,
+      ], { stdio: 'ignore' });
+    } else {
+      throw new Error('publishToYouTubeShorts requires localVideoPath or localImagePath');
+    }
 
     const videoBuf = fs.readFileSync(mp4Path);
+    const cleanTitle = title.includes('#Shorts') ? title.slice(0, 100) : `${title.slice(0, 91)} #Shorts`;
     const meta = {
-      snippet: { title: `${title.slice(0, 88)} #Shorts`, description: description.slice(0, 4800), categoryId: '28' },
+      snippet: {
+        title: cleanTitle,
+        description: description.slice(0, 4800),
+        tags: Array.isArray(tags) && tags.length ? tags.slice(0, 15) : ['ZentechElectronics', 'KenyaTech', 'Nairobi', 'Shorts'],
+        categoryId: '28',
+      },
       status: { privacyStatus: 'public', selfDeclaredMadeForKids: false },
     };
 

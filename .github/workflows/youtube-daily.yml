@@ -1,0 +1,70 @@
+name: Zentech YouTube Shorts Daily (3-Week EAT Experiment)
+
+on:
+  schedule:
+    # Week 1: 12:30 EAT (09:30 UTC)
+    - cron: '30 9 * * *'
+    # Week 2: 18:30 EAT (15:30 UTC)
+    - cron: '30 15 * * *'
+    # Week 3+: 19:30 EAT (16:30 UTC)
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Publish live to YouTube Shorts (true/false)'
+        required: true
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  youtube-short:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Write .env from secret
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" > .env
+          fi
+
+      - name: Run YouTube Shorts daily publisher
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ github.event.inputs.live }}" = "true" ]; then
+              node scripts/social/run_youtube_daily.mjs --live
+            else
+              node scripts/social/run_youtube_daily.mjs --dry-run
+            fi
+          else
+            case "${{ github.event.schedule }}" in
+              '30 9 * * *')  CRON_SLOT="w1_slot1" ;;
+              '30 15 * * *') CRON_SLOT="w2_slot1" ;;
+              '30 16 * * *') CRON_SLOT="w3_slot1" ;;
+              *)             CRON_SLOT="w1_slot1" ;;
+            esac
+            node scripts/social/run_youtube_daily.mjs --cron-slot=$CRON_SLOT --live
+          fi
+
+      - name: Commit updated YouTube state
+        run: |
+          git config user.name "zentech-social-bot"
+          git config user.email "bot@zentechelectronics.com"
+          git add social_ops/state/youtube_state.json social_ops/state/publish_log.json social_ops/youtube_override.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(youtube): log published Short state"
+            git push
+          fi
