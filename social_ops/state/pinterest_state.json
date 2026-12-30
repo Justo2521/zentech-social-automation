@@ -2,12 +2,14 @@
   "publishedIds": [
     "pin-d01-s3",
     "pin-d01-s2",
-    "pin-d02-s3"
+    "pin-d02-s3",
+    "pin-d01-s4"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
     "2026-12-30_slot2": "pin-d01-s2",
-    "2026-12-30_slot3": "pin-d02-s3"
+    "2026-12-30_slot3": "pin-d02-s3",
+    "2026-12-30_slot4": "pin-d01-s4"
   },
   "history": [
     {
@@ -45,6 +47,18 @@
       "bufferId": "6b34eb64efeef029ca01b8ab",
       "pinUrl": "https://www.pinterest.com/pin/969681363544154076",
       "publishedAt": "2026-12-30T11:30:46.070Z"
+    },
+    {
+      "id": "pin-d01-s4",
+      "dateEat": "2026-12-30",
+      "slot": "slot4",
+      "format": "editorial",
+      "boardKey": "budget",
+      "title": "HUAWEI MEDIAPAD T3 Price in Kenya",
+      "destUrl": "https://zentechelectronics.com/products/huawei-mediapad-t3-10-2gb-32gb-price-in-kenya?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b3515a1bb0f54f22d552b26",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544157697",
+      "publishedAt": "2026-12-30T14:30:58.670Z"
     }
   ]
 }
