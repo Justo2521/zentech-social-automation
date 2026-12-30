@@ -2,11 +2,13 @@
   "experimentStartDate": "2026-12-29",
   "winningWeekIndex": 2,
   "publishedIds": [
-    "ig-01"
+    "ig-01",
+    "ig-02"
   ],
   "publishedOverrideIds": [],
   "publishedDates": {
-    "2026-12-29": "ig-01"
+    "2026-12-29": "ig-01",
+    "2026-12-30": "ig-02"
   },
   "history": [
     {
@@ -20,6 +22,18 @@
       "permalink": "https://www.instagram.com/p/DhiD4vuDX-M/",
       "firstCommentId": "18113916176211913",
       "publishedAt": "2026-12-29T12:19:06.684Z"
+    },
+    {
+      "id": "ig-02",
+      "dateEat": "2026-12-30",
+      "slotLabel": "12:30 EAT",
+      "visualStyle": "split-battle",
+      "pillar": "this-vs-that",
+      "topic": "iPhone 15 vs Samsung Galaxy S24+",
+      "mediaId": "18118125547879358",
+      "permalink": "https://www.instagram.com/p/DhlJnr3Iei-/",
+      "firstCommentId": "18135313735883513",
+      "publishedAt": "2026-12-30T17:06:56.123Z"
     }
   ]
 }
