@@ -1,16 +1,7 @@
 name: Zentech Facebook Daily (3-Week EAT Experiment)
 
 on:
-  schedule:
-    # Week 1: 08:00 EAT (05:00 UTC) & 19:30 EAT (16:30 UTC)
-    - cron: '0 5 * * *'
-    - cron: '30 16 * * *'
-    # Week 2: 12:45 EAT (09:45 UTC) & 20:15 EAT (17:15 UTC)
-    - cron: '45 9 * * *'
-    - cron: '15 17 * * *'
-    # Week 3+: 07:30 EAT (04:30 UTC) & 18:30 EAT (15:30 UTC)
-    - cron: '30 4 * * *'
-    - cron: '30 15 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       slot:
@@ -77,5 +68,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(facebook): log published post state"
             git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done
           fi

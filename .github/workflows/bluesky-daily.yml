@@ -1,11 +1,7 @@
 name: Bluesky Daily Engine (2x/day EAT Experiment)
 
 on:
-  schedule:
-    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
-    # Slot 1: 08:43 EAT (05:43 UTC) | Slot 2: 13:27 EAT (10:27 UTC)
-    - cron: '43 5 * * *'
-    - cron: '27 10 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       slot:
@@ -71,5 +67,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(bluesky): update daily publish state"
             git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done
           fi

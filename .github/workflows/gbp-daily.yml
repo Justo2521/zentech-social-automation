@@ -1,9 +1,7 @@
 name: Zentech Google Business Profile Daily Automation (1x/Day)
 
 on:
-  schedule:
-    # Daily odd-minute slot: 10:11 EAT (07:11 UTC)
-    - cron: '11 7 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       dry_run:
@@ -51,4 +49,4 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/gbp_state.json || true
-          git diff --staged --quiet || (git commit -m "chore(gbp): record published daily post state" && git pull --rebase origin main || true && git push origin HEAD:main)
+          git diff --staged --quiet || (git commit -m "chore(gbp): record published daily post state" && git pull --rebase origin main || true && for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done)

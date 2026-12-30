@@ -1,12 +1,7 @@
 name: Zentech X Daily Automation (3x/Day Timing Experiment)
 
 on:
-  schedule:
-    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
-    # Slot 1: 08:07 EAT (05:07 UTC) | Slot 2: 13:07 EAT (10:07 UTC) | Slot 3: 18:37 EAT (15:37 UTC)
-    - cron: '7 5 * * *'
-    - cron: '7 10 * * *'
-    - cron: '37 15 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       slot:
@@ -72,4 +67,4 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/x_state.json social_ops/state/x_cadence_state.json social_ops/state/x_oauth_token.enc || true
-          git diff --staged --quiet || (git commit -m "chore(x): record published tweet state" && git pull --rebase origin main || true && git push origin HEAD:main)
+          git diff --staged --quiet || (git commit -m "chore(x): record published tweet state" && git pull --rebase origin main || true && for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done)

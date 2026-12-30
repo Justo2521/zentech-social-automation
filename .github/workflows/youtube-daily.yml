@@ -1,13 +1,7 @@
 name: Zentech YouTube Shorts Daily (3-Week EAT Experiment)
 
 on:
-  schedule:
-    # Week 1: 12:30 EAT (09:30 UTC)
-    - cron: '30 9 * * *'
-    # Week 2: 18:30 EAT (15:30 UTC)
-    - cron: '30 15 * * *'
-    # Week 3+: 19:30 EAT (16:30 UTC)
-    - cron: '30 16 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       live:
@@ -67,5 +61,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(youtube): log published Short state"
             git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done
           fi

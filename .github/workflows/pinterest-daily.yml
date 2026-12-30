@@ -1,14 +1,7 @@
 name: Zentech Pinterest Fresh Pins Engine (5x/Day)
 
 on:
-  schedule:
-    # 5 spaced odd-minute Nairobi EAT slots (avoids global :00/:30 GitHub cron congestion)
-    # 08:37, 11:37, 14:37, 17:37, 20:37 EAT (UTC = EAT - 3)
-    - cron: '37 5 * * *'
-    - cron: '37 8 * * *'
-    - cron: '37 11 * * *'
-    - cron: '37 14 * * *'
-    - cron: '37 17 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       live:
@@ -87,5 +80,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(pinterest): update state after Fresh Pin publish"
             git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done
           fi

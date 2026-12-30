@@ -1,14 +1,7 @@
 name: Zentech Stories Daily Engine (IG + Facebook)
 
 on:
-  schedule:
-    # 5 Spaced Odd-Minute Nairobi EAT Slots (UTC = EAT - 3):
-    # 08:23, 12:07, 15:23, 18:23, 21:07 EAT
-    - cron: '23 5 * * *'
-    - cron: '7 9 * * *'
-    - cron: '23 12 * * *'
-    - cron: '23 15 * * *'
-    - cron: '7 18 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       live:
@@ -87,5 +80,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(stories): update state after IG+FB story publish"
             git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done
           fi

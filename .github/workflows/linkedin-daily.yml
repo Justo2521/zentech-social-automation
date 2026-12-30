@@ -1,11 +1,7 @@
 name: Zentech LinkedIn Daily Automation (2x/Day Timing Experiment)
 
 on:
-  schedule:
-    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
-    # Slot 1: 08:19 EAT (05:19 UTC) | Slot 2: 19:19 EAT (16:19 UTC)
-    - cron: '19 5 * * *'
-    - cron: '19 16 * * *'
+  # Native cron removed: exact-clock-dispatcher is the single trigger (prevents delayed duplicate posts).
   workflow_dispatch:
     inputs:
       slot:
@@ -70,4 +66,4 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/linkedin_state.json || true
-          git diff --staged --quiet || (git commit -m "chore(linkedin): record published post state" && git pull --rebase origin main || true && git push origin HEAD:main)
+          git diff --staged --quiet || (git commit -m "chore(linkedin): record published post state" && git pull --rebase origin main || true && for i in 1 2 3 4 5; do git push origin HEAD:main && break; git pull --rebase -X theirs origin main || true; sleep $((i*3)); done)
