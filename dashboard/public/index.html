@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Zentech Command Center</title>
+  <link rel="manifest" href="/manifest.json" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #2563eb;
+      --green: #10b981;
+      --red: #ef4444;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 84px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+    select.biz-select {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 600;
+    }
+    .btn {
+      background: var(--accent); color: #fff; border: none; border-radius: 10px;
+      padding: 8px 13px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .btn.secondary { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; }
+    .btn.sm { padding: 6px 10px; font-size: 12px; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    main { max-width: 820px; margin: 0 auto; padding: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
+    @media (min-width: 640px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+    }
+    .stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-val { font-size: 22px; font-weight: 700; margin-top: 6px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; margin-bottom: 10px;
+    }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase;
+    }
+    .b-success { background: rgba(16,185,129,0.16); color: #34d399; }
+    .b-failure { background: rgba(239,68,68,0.16); color: #f87171; }
+    .b-pending { background: rgba(245,158,11,0.16); color: #fbbf24; }
+    .b-neutral { background: rgba(148,163,184,0.16); color: #cbd5e1; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .title { font-size: 15px; font-weight: 700; }
+    .reply-box { display: flex; gap: 8px; margin-top: 10px; }
+    .reply-box input {
+      flex: 1; background: #0f172a; color: var(--text); border: 1px solid #334155;
+      border-radius: 10px; padding: 9px 12px; font-size: 13px;
+    }
+    nav.bottom {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+      background: rgba(11, 17, 32, 0.96); backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
+    }
+    nav.bottom button {
+      background: none; border: none; color: var(--muted); font-size: 12px; font-weight: 600;
+      padding: 8px 4px; border-radius: 10px; cursor: pointer;
+    }
+    nav.bottom button.active { color: #fff; background: rgba(37, 99, 235, 0.22); }
+    .login-wrap {
+      max-width: 380px; margin: 15vh auto; background: var(--card);
+      border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+    }
+    .login-wrap input {
+      width: 100%; margin: 14px 0; padding: 12px; border-radius: 10px;
+      border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 15px;
+    }
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%);
+      background: #1e293b; color: #fff; border: 1px solid #334155;
+      padding: 10px 16px; border-radius: 10px; font-size: 13px; z-index: 50; display: none;
+    }
+    a.link { color: #60a5fa; text-decoration: none; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+  <div id="app"></div>
+
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+
+    const state = {
+      authenticated: false,
+      authEnabled: false,
+      businesses: [],
+      bizId: localStorage.getItem('zt_biz') || 'zentech',
+      tab: 'socials',
+      workflows: null,
+      inbox: null,
+      overview: null,
+      loading: false,
+    };
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(window._t);
+      window._t = setTimeout(() => el.style.display = 'none', 3200);
+    }
+
+    function fmtEat(iso) {
+      if (!iso) return 'Never';
+      try {
+        return new Date(iso).toLocaleString('en-KE', {
+          timeZone: 'Africa/Nairobi', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+        }) + ' EAT';
+      } catch { return iso; }
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    async function api(path, opts = {}) {
+      const res = await fetch(path, {
+        headers: { 'Content-Type': 'application/json' },
+        ...opts,
+      });
+      if (res.status === 401) {
+        state.authenticated = false;
+        render();
+        throw new Error('Login required');
+      }
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Request failed');
+      return data;
+    }
+
+    async function boot() {
+      const auth = await fetch('/api/auth/status').then(r => r.json());
+      state.authEnabled = auth.authEnabled;
+      state.authenticated = auth.authenticated;
+      if (!state.authenticated) return render();
+      const b = await api('/api/businesses');
+      state.businesses = b.businesses || [];
+      if (!state.businesses.some(x => x.id === state.bizId) && state.businesses[0]) {
+        state.bizId = state.businesses[0].id;
+      }
+      await loadTabData();
+    }
+
+    async function loadTabData() {
+      state.loading = true;
+      render();
+      try {
+        if (state.tab === 'socials') {
+          state.workflows = await api(`/api/workflows?biz=${state.bizId}`);
+        } else if (state.tab === 'inbox') {
+          state.inbox = await api(`/api/inbox?biz=${state.bizId}`);
+        } else if (state.tab === 'shop') {
+          state.overview = await api(`/api/overview?biz=${state.bizId}`);
+        }
+      } catch (e) {
+        toast(e.message);
+      } finally {
+        state.loading = false;
+        render();
+      }
+    }
+
+    async function doLogin(e) {
+      e.preventDefault();
+      const pw = document.getElementById('pw').value;
+      try {
+        await api('/api/auth/login', { method: 'POST', body: JSON.stringify({ password: pw }) });
+        state.authenticated = true;
+        await boot();
+      } catch (err) { toast('Wrong password'); }
+    }
+
+    async function fireWorkflow(file, inputs) {
+      if (!confirm(`Trigger ${file} right now?`)) return;
+      try {
+        await api('/api/workflows/dispatch', {
+          method: 'POST',
+          body: JSON.stringify({ biz: state.bizId, file, inputs }),
+        });
+        toast(`Triggered ${file}!`);
+        setTimeout(loadTabData, 2500);
+      } catch (e) { toast(e.message); }
+    }
+
+    async function sendReply(idx, channel, replyTarget) {
+      const input = document.getElementById(`reply-${idx}`);
+      const msg = (input?.value || '').trim();
+      if (!msg) return;
+      input.disabled = true;
+      try {
+        await api('/api/inbox/reply', {
+          method: 'POST',
+          body: JSON.stringify({ biz: state.bizId, channel, replyTarget, message: msg }),
+        });
+        input.value = '';
+        toast('Reply sent live!');
+      } catch (e) {
+        toast('Reply failed: ' + e.message);
+      } finally {
+        input.disabled = false;
+      }
+    }
+
+    function switchBiz(id) {
+      state.bizId = id;
+      localStorage.setItem('zt_biz', id);
+      state.workflows = null; state.inbox = null; state.overview = null;
+      loadTabData();
+    }
+
+    function switchTab(t) {
+      state.tab = t;
+      loadTabData();
+    }
+
+    function render() {
+      const root = document.getElementById('app');
+      if (!state.authenticated) {
+        root.innerHTML = `
+          <form class="login-wrap" onsubmit="doLogin(event)">
+            <div class="title" style="font-size:20px;">Zentech Command Center</div>
+            <div class="muted" style="margin-top:4px;">Enter your private dashboard password</div>
+            <input id="pw" type="password" placeholder="Password" autocomplete="current-password" required />
+            <button class="btn" style="width:100%;padding:12px;">Unlock Dashboard</button>
+          </form>`;
+        return;
+      }
+
+      const biz = state.businesses.find(b => b.id === state.bizId) || state.businesses[0] || { name: 'Loading...', quickLinks: [] };
+      let bodyHtml = '';
+
+      if (state.loading) {
+        bodyHtml = `<div class="card muted" style="text-align:center;padding:30px;">Loading live ${esc(biz.shortName || '')} data...</div>`;
+      } else if (state.tab === 'socials') {
+        const wfs = state.workflows?.workflows || [];
+        if (!state.workflows?.configured) {
+          bodyHtml = `<div class="card"><div class="title">${esc(biz.name)} — Ready to Connect</div><p class="muted" style="margin-top:6px;">Add this business's GitHub repo & tokens in Vercel Environment Variables to activate its live workflows here.</p></div>`;
+        } else {
+          const okCount = wfs.filter(w => w.lastStatus === 'success').length;
+          const failCount = wfs.filter(w => w.lastStatus === 'failure').length;
+          bodyHtml = `
+            <div class="grid">
+              <div class="stat"><div class="stat-label">Workflows</div><div class="stat-val">${wfs.length}</div></div>
+              <div class="stat"><div class="stat-label">Healthy</div><div class="stat-val" style="color:var(--green)">${okCount}</div></div>
+              <div class="stat"><div class="stat-label">Attention</div><div class="stat-val" style="color:${failCount ? 'var(--red)' : 'var(--muted)'}">${failCount}</div></div>
+              <div class="stat"><div class="stat-label">Clock</div><div class="stat-val" style="font-size:15px;">EAT 24/7</div></div>
+            </div>
+            ${wfs.map(w => {
+              const cls = w.lastStatus === 'success' ? 'b-success' : w.lastStatus === 'failure' ? 'b-failure' : w.lastStatus === 'in_progress' ? 'b-pending' : 'b-neutral';
+              return `
+                <div class="card">
+                  <div class="row">
+                    <div>
+                      <div class="title">${esc(w.label)}</div>
+                      <div class="muted">${esc(w.cadence)} · Last: ${esc(fmtEat(w.lastRunAt))}</div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;">
+                      <span class="badge ${cls}">${esc(w.lastStatus)}</span>
+                      <button class="btn sm" onclick='fireWorkflow(${JSON.stringify(w.file)}, ${JSON.stringify(w.dispatchInputs)})'>Fire Now</button>
+                    </div>
+                  </div>
+                </div>`;
+            }).join('')}`;
+        }
+      } else if (state.tab === 'inbox') {
+        const items = state.inbox?.items || [];
+        bodyHtml = items.length === 0
+          ? `<div class="card muted" style="text-align:center;padding:24px;">No recent DMs, comments, or reviews found for ${esc(biz.name)}.</div>`
+          : items.map((it, idx) => `
+              <div class="card">
+                <div class="row">
+                  <span class="badge b-neutral">${esc(it.platform)}</span>
+                  <span class="muted">${esc(fmtEat(it.time))}</span>
+                </div>
+                <div class="title" style="margin-top:8px;">${esc(it.author)}</div>
+                <p style="margin-top:6px;font-size:14px;line-height:1.45;">${esc(it.text)}</p>
+                ${it.context ? `<div class="muted" style="margin-top:6px;">${esc(it.context)}</div>` : ''}
+                ${it.canReply ? `
+                  <div class="reply-box">
+                    <input id="reply-${idx}" type="text" placeholder="Write a live reply..." />
+                    <button class="btn sm" onclick='sendReply(${idx}, ${JSON.stringify(it.channel)}, ${JSON.stringify(it.replyTarget)})'>Send</button>
+                  </div>` : ''}
+              </div>`).join('');
+      } else if (state.tab === 'shop') {
+        const ov = state.overview || {};
+        bodyHtml = `
+          <div class="grid">
+            <div class="stat"><div class="stat-label">IG Followers</div><div class="stat-val">${ov.social?.instagram?.followers_count ?? '—'}</div></div>
+            <div class="stat"><div class="stat-label">FB Followers</div><div class="stat-val">${ov.social?.facebook?.followers_count ?? '—'}</div></div>
+            <div class="stat"><div class="stat-label">GBP Rating</div><div class="stat-val">${ov.gbp?.averageRating ? ov.gbp.averageRating + ' ★' : '—'}</div></div>
+            <div class="stat"><div class="stat-label">Shopify 7d Orders</div><div class="stat-val">${ov.shopify?.orders7d ?? '—'}</div></div>
+          </div>
+          ${ov.shopify?.configured ? `
+            <div class="card">
+              <div class="title">Shopify Store Snapshot</div>
+              <div class="muted" style="margin-top:6px;">7-Day Revenue: <strong>${ov.shopify.currency} ${(ov.shopify.revenue7d || 0).toLocaleString()}</strong> · Active Products: <strong>${ov.shopify.totalProducts}</strong></div>
+            </div>` : ''}
+          <div class="card">
+            <div class="row">
+              <div class="title">Recent Google Business Profile Posts</div>
+              ${ov.gbp?.mapsUrl ? `<a class="link" href="${esc(ov.gbp.mapsUrl)}" target="_blank">Open Maps →</a>` : ''}
+            </div>
+            ${(ov.gbp?.recentPosts || []).map(p => `
+              <div style="border-top:1px solid var(--border);padding-top:10px;margin-top:10px;">
+                <div class="muted">${esc(fmtEat(p.createTime))} · ${esc(p.state)}</div>
+                <div style="font-size:13px;margin-top:4px;">${esc(p.summary)}...</div>
+              </div>`).join('') || '<div class="muted" style="margin-top:8px;">No GBP posts loaded yet.</div>'}
+          </div>`;
+      } else if (state.tab === 'links') {
+        bodyHtml = `
+          <div class="card">
+            <div class="title" style="margin-bottom:10px;">1-Tap Platform Inboxes & Tools (${esc(biz.shortName)})</div>
+            <div style="display:grid;gap:8px;">
+              ${(biz.quickLinks || []).map(l => `
+                <a href="${esc(l.url)}" target="_blank" class="btn secondary" style="text-align:center;text-decoration:none;padding:12px;">${esc(l.label)} ↗</a>
+              `).join('')}
+            </div>
+          </div>`;
+      }
+
+      root.innerHTML = `
+        <header>
+          <div class="brand">
+            <span class="dot"></span>
+            <select class="biz-select" onchange="switchBiz(this.value)">
+              ${state.businesses.map(b => `<option value="${esc(b.id)}" ${b.id === state.bizId ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
+            </select>
+          </div>
+          <button class="btn secondary sm" onclick="loadTabData()">Refresh</button>
+        </header>
+        <main>${bodyHtml}</main>
+        <nav class="bottom">
+          <button class="${state.tab === 'socials' ? 'active' : ''}" onclick="switchTab('socials')">Socials</button>
+          <button class="${state.tab === 'inbox' ? 'active' : ''}" onclick="switchTab('inbox')">Inbox</button>
+          <button class="${state.tab === 'shop' ? 'active' : ''}" onclick="switchTab('shop')">Shop & GBP</button>
+          <button class="${state.tab === 'links' ? 'active' : ''}" onclick="switchTab('links')">Links</button>
+        </nav>`;
+    }
+
+    boot();
+  </script>
+</body>
+</html>

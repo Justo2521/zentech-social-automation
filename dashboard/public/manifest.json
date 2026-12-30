@@ -1,0 +1,16 @@
+{
+  "name": "Zentech Command Center",
+  "short_name": "Zentech Ops",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "description": "Multi-business social automation, unified inbox, GBP, and shop dashboard",
+  "icons": [
+    {
+      "src": "https://zentechelectronics.com/cdn/shop/files/Website-logo-2.png?v=1738557443",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
