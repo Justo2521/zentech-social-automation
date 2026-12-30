@@ -1,11 +1,13 @@
 {
   "publishedIds": [
     "pin-d01-s3",
-    "pin-d01-s2"
+    "pin-d01-s2",
+    "pin-d02-s3"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
-    "2026-12-30_slot2": "pin-d01-s2"
+    "2026-12-30_slot2": "pin-d01-s2",
+    "2026-12-30_slot3": "pin-d02-s3"
   },
   "history": [
     {
@@ -31,6 +33,18 @@
       "bufferId": "6b34c13c83506ddadd2ad7ef",
       "pinUrl": "https://www.pinterest.com/pin/969681363544150929",
       "publishedAt": "2026-12-30T08:30:55.850Z"
+    },
+    {
+      "id": "pin-d02-s3",
+      "dateEat": "2026-12-30",
+      "slot": "slot3",
+      "format": "battle",
+      "boardKey": "comparisons",
+      "title": "Apple iPhone 12 Mini (Ex-UK) vs Apple iPhone 11 Pro (Ex-UK) in Kenya — Same-Budget Comparison",
+      "destUrl": "https://zentechelectronics.com/collections/iphones?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b34eb64efeef029ca01b8ab",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544154076",
+      "publishedAt": "2026-12-30T11:30:46.070Z"
     }
   ]
 }
