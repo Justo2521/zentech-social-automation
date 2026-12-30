@@ -2,12 +2,14 @@
   "publishedIds": [
     "st-d01-s3",
     "st-d01-s2",
-    "st-d02-s3"
+    "st-d02-s3",
+    "st-d01-s4"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
     "2026-12-30:slot2": "st-d01-s2",
-    "2026-12-30:slot3": "st-d02-s3"
+    "2026-12-30:slot3": "st-d02-s3",
+    "2026-12-30:slot4": "st-d01-s4"
   },
   "history": [
     {
@@ -56,6 +58,23 @@
       "fbStoryId": "1916743846030113",
       "fbError": null,
       "publishedAt": "2026-12-30T12:01:16.332Z"
+    },
+    {
+      "id": "st-d01-s4",
+      "dateEat": "2026-12-30",
+      "slot": "slot4",
+      "eatTime": "18:30 EAT",
+      "type": "spotlight",
+      "liveMeta": {
+        "handle": "samsung-galaxy-s22-plus-6-6-amoled-120hz-pro-camera-128gb",
+        "livePrice": "KSh 35,000",
+        "title": "Samsung Galaxy S22+"
+      },
+      "igStoryId": "18190845073420836",
+      "igError": null,
+      "fbStoryId": "29563221483346366",
+      "fbError": null,
+      "publishedAt": "2026-12-30T15:01:04.292Z"
     }
   ]
 }
