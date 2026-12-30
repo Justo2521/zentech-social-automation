@@ -2,11 +2,13 @@
   "experimentStartDate": "2026-12-29",
   "winningWeekIndex": 0,
   "publishedIds": [
-    "bsky-01"
+    "bsky-01",
+    "bsky-02"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
-    "2026-12-29_slot1": "bsky-01"
+    "2026-12-29_slot1": "bsky-01",
+    "2026-12-30_slot2": "bsky-02"
   },
   "history": [
     {
@@ -21,6 +23,19 @@
       "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5s6q22hdp2q",
       "parts": 3,
       "publishedAt": "2026-12-29T07:59:46.043Z"
+    },
+    {
+      "dateEat": "2026-12-30",
+      "slot": "slot2",
+      "eatLabel": "13:15 EAT",
+      "week": 1,
+      "postId": "bsky-02",
+      "format": "LINK_CARD",
+      "pillar": "Power",
+      "rootId": "3n5uvxrl6dp24",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5uvxrl6dp24",
+      "parts": 1,
+      "publishedAt": "2026-12-30T10:00:53.961Z"
     }
   ]
 }

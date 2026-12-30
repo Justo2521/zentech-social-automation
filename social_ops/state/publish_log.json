@@ -607,6 +607,17 @@
       "permalink": "https://www.facebook.com/978433118873411_1531358165807108",
       "firstCommentId": "1531358165807108_1644905186950694",
       "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-30T10:00:53.961Z",
+      "channel": "bluesky",
+      "refCode": "BSKY-02",
+      "trendAngle": "Power",
+      "format": "LINK_CARD",
+      "id": "3n5uvxrl6dp24",
+      "uri": "at://did:plc:mqsnvvyrsd6ureshn5vcdo4j/app.bsky.feed.post/3n5uvxrl6dp24",
+      "cid": "bafyreidc5ctsgpgsvbm5dk52y6rvz3mhyfrlqzhgnwp5blmvfhbdmee44i",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5uvxrl6dp24"
     }
   ]
 }
