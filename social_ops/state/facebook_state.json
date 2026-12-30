@@ -2,7 +2,8 @@
   "publishedIds": [
     "fb-01",
     "fb-02",
-    "fb-03"
+    "fb-03",
+    "fb-04"
   ],
   "history": [
     {
@@ -37,6 +38,17 @@
       "permalink": "https://www.facebook.com/978433118873411_1531358165807108",
       "firstCommentId": "1531358165807108_1644905186950694",
       "publishedAt": "2026-12-30T09:44:47.887Z"
+    },
+    {
+      "id": "fb-04",
+      "dateEat": "2026-12-30",
+      "week": 1,
+      "slot": "slot1",
+      "format": "CHART_GUIDE",
+      "postId": "978433118873411_1531486359127622",
+      "permalink": "https://www.facebook.com/978433118873411_1531486359127622",
+      "firstCommentId": "1531486359127622_1755372006180614",
+      "publishedAt": "2026-12-30T12:34:49.752Z"
     }
   ]
 }
