@@ -212,9 +212,49 @@ async function buildAndRenderPin(pin, tmpDir) {
       });
     }
 
-    const pinTitle = `${name} Price in Kenya — Specs & Nairobi Buying Guide`.slice(0, 100);
-    const pinDescription =
-      `Checking the ${name} in Kenya? Highlights: ${specSummary}. ${conditionFact}. Payment options: ${paymentFact}. Tap the link for the current Nairobi price, full specifications, and same-day CBD pickup or countrywide courier delivery from Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038. WhatsApp +254 739 238 917.`;
+const TITLE_SUFFIXES = [
+  'Price in Kenya — Specs & Guide',
+  'Kenya Specs & Nairobi Guide',
+  'Price in Kenya & Key Specs',
+  'Nairobi CBD Stock & Specs',
+  'Kenya Buying Guide & Specs',
+  'Price in Kenya',
+];
+
+function buildCleanPinTitle(name, seedNum = 0) {
+  const cleanName = String(name || '').replace(/\s+/g, ' ').trim();
+  const preferred = TITLE_SUFFIXES[seedNum % TITLE_SUFFIXES.length];
+  for (const suffix of [preferred, 'Price in Kenya & Specs', 'Price in Kenya']) {
+    const candidate = `${cleanName} ${suffix}`;
+    if (candidate.length <= 100) return candidate;
+  }
+  // Word-boundary trim so we NEVER chop mid-word
+  const maxBase = 100 - ' — Kenya'.length;
+  const trimmed = cleanName.slice(0, maxBase).replace(/\s+\S*$/, '').trim();
+  return `${trimmed} — Kenya`;
+}
+
+function buildVariedPinDescription({ name, specSummary, conditionFact, paymentFact, seedNum = 0 }) {
+  const templates = [
+    `Comparing options before buying the ${name} in Nairobi? Key details: ${specSummary}. ${conditionFact}. Pay via ${paymentFact}. Tap through for today's live price and full spec sheet at Zentech Electronics Kenya (The Bazaar Plaza, Moi Ave, 10th Flr, Suite 1038 · WhatsApp +254 739 238 917).`,
+    `Full spec breakdown for the ${name} stocked in Nairobi CBD: ${specSummary}. ${conditionFact}. Accepted payments: ${paymentFact}. Open the product page for live pricing, same-day Nairobi delivery, or countrywide courier dispatch from Suite 1038, The Bazaar Plaza.`,
+    `Looking for verified stock of the ${name} in Kenya? Highlights include ${specSummary}. ${conditionFact}, with ${paymentFact} available. Tap Visit Site to view current pricing and reserve yours at Zentech Electronics Kenya, Moi Avenue (Suite 1038).`,
+    `${name} — ready for counter inspection in Nairobi CBD. Specs at a glance: ${specSummary}. ${conditionFact}. Payment: ${paymentFact}. Click the link for the latest Kenya price and fast delivery from Zentech Electronics, The Bazaar Plaza (10th Floor, Wing A).`,
+    `Planning to pick up the ${name} in Nairobi? Here is what stands out: ${specSummary}. ${conditionFact}. Available on ${paymentFact}. Visit the product link for live stock status, full specs, and WhatsApp support (+254 739 238 917).`,
+    `Quick Kenya buyer notes on the ${name}: ${specSummary}. ${conditionFact}. Checkout with ${paymentFact}. Tap through to see today's price at Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038.`,
+  ];
+  return templates[seedNum % templates.length];
+}
+
+function pinSeedNumber(id = '') {
+  let h = 0;
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+    const seed = pinSeedNumber(pin.id);
+    const pinTitle = buildCleanPinTitle(name, seed);
+    const pinDescription = buildVariedPinDescription({ name, specSummary, conditionFact, paymentFact, seedNum: seed });
     const altText = `${name} specs and Nairobi buying guide at Zentech Electronics Kenya`.slice(0, 120);
 
     assertFactualCopy({ title: pinTitle, description: pinDescription, isAnyExUk: exUk });
