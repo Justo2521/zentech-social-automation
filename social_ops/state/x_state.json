@@ -5,11 +5,13 @@
     "x-02",
     "x-06",
     "x-03",
-    "x-09"
+    "x-09",
+    "x-05"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
-    "2026-12-30:slot3": "x-09"
+    "2026-12-30:slot3": "x-09",
+    "2026-12-30:slot2": "x-05"
   },
   "history": [
     {
@@ -67,6 +69,20 @@
       "hasLinkReply": true,
       "rootTweetId": "2138296743649587297",
       "publishedAt": "2026-12-30T15:30:52.413Z"
+    },
+    {
+      "postId": "x-05",
+      "isOverride": false,
+      "slot": "slot2",
+      "eatDate": "2026-12-30",
+      "eatWindow": "13:00 EAT",
+      "experimentWeek": 1,
+      "type": "real_photo",
+      "pillar": "battery-longevity",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2138328689993494616",
+      "publishedAt": "2026-12-30T17:37:42.865Z"
     }
   ]
 }
