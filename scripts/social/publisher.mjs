@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import sharp from 'sharp';
@@ -1005,12 +1006,46 @@ export async function publishThreadToBluesky(
   };
 }
 
-// 6. X / TWITTER (Direct OAuth 2.0 with auto-refresh + R2 token persistence for GitHub Actions)
+// 6. X / TWITTER (Direct OAuth 2.0 with auto-refresh + encrypted repo state persistence)
+const X_ENC_TOKEN_PATH = path.resolve('social_ops/state/x_oauth_token.enc');
+
+function loadEncryptedXToken() {
+  const secret = (process.env.X_CLIENT_SECRET || '').trim();
+  if (!secret || !fs.existsSync(X_ENC_TOKEN_PATH)) return null;
+  try {
+    const raw = JSON.parse(fs.readFileSync(X_ENC_TOKEN_PATH, 'utf8'));
+    const key = crypto.createHash('sha256').update(secret).digest();
+    const decipher = crypto.createDecipheriv('aes-256-gcm', key, Buffer.from(raw.iv, 'base64'));
+    decipher.setAuthTag(Buffer.from(raw.tag, 'base64'));
+    const dec = Buffer.concat([decipher.update(Buffer.from(raw.data, 'base64')), decipher.final()]);
+    return JSON.parse(dec.toString('utf8'));
+  } catch (e) {
+    console.warn('[X] Encrypted token decrypt failed:', e.message);
+    return null;
+  }
+}
+
+function saveEncryptedXToken(tok) {
+  const secret = (process.env.X_CLIENT_SECRET || '').trim();
+  if (!secret) return;
+  const key = crypto.createHash('sha256').update(secret).digest();
+  const iv = crypto.randomBytes(12);
+  const cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
+  const enc = Buffer.concat([cipher.update(JSON.stringify(tok), 'utf8'), cipher.final()]);
+  const tag = cipher.getAuthTag();
+  fs.mkdirSync(path.dirname(X_ENC_TOKEN_PATH), { recursive: true });
+  fs.writeFileSync(X_ENC_TOKEN_PATH, JSON.stringify({
+    iv: iv.toString('base64'),
+    tag: tag.toString('base64'),
+    data: enc.toString('base64'),
+  }, null, 2));
+}
+
 async function getValidXAccessToken() {
   const tokenPath = path.resolve('secrets/x_oauth_token.json');
-  let tok = null;
+  let tok = loadEncryptedXToken();
 
-  if (isR2Configured()) {
+  if (!tok && isR2Configured()) {
     try {
       tok = await loadXTokensFromR2();
     } catch (e) {
@@ -1028,7 +1063,7 @@ async function getValidXAccessToken() {
       expires_in: 7200,
     };
   }
-  if (!tok) throw new Error('X OAuth token missing (neither R2, secrets/x_oauth_token.json, nor env found)');
+  if (!tok) throw new Error('X OAuth token missing (neither encrypted state, R2, secrets/x_oauth_token.json, nor env found)');
 
   const savedAt = new Date(tok.saved_at || 0).getTime();
   const expiresMs = (tok.expires_in || 7200) * 1000;
@@ -1044,11 +1079,12 @@ async function getValidXAccessToken() {
   if (!fresh.access_token) throw new Error('X token refresh failed: ' + JSON.stringify(fresh));
 
   const updated = { ...fresh, saved_at: new Date().toISOString() };
+  saveEncryptedXToken(updated);
   if (isR2Configured()) {
     try {
       await saveXTokensToR2(updated);
     } catch (e) {
-      console.warn('[X] R2 token save failed (continuing with local token file):', e.message);
+      console.warn('[X] R2 token save failed (continuing with encrypted state):', e.message);
     }
   }
   if (fs.existsSync(path.dirname(tokenPath))) {

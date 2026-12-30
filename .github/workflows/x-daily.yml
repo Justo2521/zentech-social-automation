@@ -71,5 +71,5 @@ jobs:
         run: |
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
-          git add social_ops/state/x_state.json social_ops/state/publish_log.json social_ops/state/x_cadence_state.json || true
+          git add social_ops/state/x_state.json social_ops/state/x_cadence_state.json social_ops/state/x_oauth_token.enc || true
           git diff --staged --quiet || (git commit -m "chore(x): record published tweet state" && git pull --rebase origin main || true && git push origin HEAD:main)
