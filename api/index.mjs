@@ -1,4 +1,4 @@
-import { handleApiRequest } from '../dashboard/lib/api.mjs';
+import { handleApiRequest } from './_lib/api.mjs';
 
 export default async function handler(req, res) {
   const url = new URL(req.url, `https://${req.headers.host || 'localhost'}`);

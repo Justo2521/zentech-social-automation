@@ -160,16 +160,22 @@
     }
 
     async function boot() {
-      const auth = await fetch('/api/auth/status').then(r => r.json());
-      state.authEnabled = auth.authEnabled;
-      state.authenticated = auth.authenticated;
-      if (!state.authenticated) return render();
-      const b = await api('/api/businesses');
-      state.businesses = b.businesses || [];
-      if (!state.businesses.some(x => x.id === state.bizId) && state.businesses[0]) {
-        state.bizId = state.businesses[0].id;
+      try {
+        const res = await fetch('/api/auth/status');
+        if (!res.ok) throw new Error('API status HTTP ' + res.status);
+        const auth = await res.json();
+        state.authEnabled = auth.authEnabled;
+        state.authenticated = auth.authenticated;
+        if (!state.authenticated) return render();
+        const b = await api('/api/businesses');
+        state.businesses = b.businesses || [];
+        if (!state.businesses.some(x => x.id === state.bizId) && state.businesses[0]) {
+          state.bizId = state.businesses[0].id;
+        }
+        await loadTabData();
+      } catch (e) {
+        document.getElementById('app').innerHTML = `<div class="login-wrap"><div class="title">Connection Error</div><div class="muted" style="margin-top:8px;">${esc(e.message)}</div><button class="btn" style="margin-top:14px;width:100%;" onclick="location.reload()">Retry</button></div>`;
       }
-      await loadTabData();
     }
 
     async function loadTabData() {
