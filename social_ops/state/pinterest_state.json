@@ -3,13 +3,15 @@
     "pin-d01-s3",
     "pin-d01-s2",
     "pin-d02-s3",
-    "pin-d01-s4"
+    "pin-d01-s4",
+    "pin-d01-s5"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
     "2026-12-30_slot2": "pin-d01-s2",
     "2026-12-30_slot3": "pin-d02-s3",
-    "2026-12-30_slot4": "pin-d01-s4"
+    "2026-12-30_slot4": "pin-d01-s4",
+    "2026-12-30_slot5": "pin-d01-s5"
   },
   "history": [
     {
@@ -59,6 +61,18 @@
       "bufferId": "6b3515a1bb0f54f22d552b26",
       "pinUrl": "https://www.pinterest.com/pin/969681363544157697",
       "publishedAt": "2026-12-30T14:30:58.670Z"
+    },
+    {
+      "id": "pin-d01-s5",
+      "dateEat": "2026-12-30",
+      "slot": "slot5",
+      "format": "roundup",
+      "boardKey": "iphones",
+      "title": "3 iPhones Worth Inspecting in Nairobi — Zentech Electronics Kenya",
+      "destUrl": "https://zentechelectronics.com/collections/iphones?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b353fc60ddb17bb3efae3fd",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544161580",
+      "publishedAt": "2026-12-30T17:30:48.610Z"
     }
   ]
 }
