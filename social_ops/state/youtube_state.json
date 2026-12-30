@@ -1,7 +1,8 @@
 {
   "publishedIds": [
     "yt-01",
-    "yt-02"
+    "yt-02",
+    "yt-03"
   ],
   "history": [
     {
@@ -21,6 +22,15 @@
       "videoId": "qoZ6TA-d1fY",
       "url": "https://youtube.com/shorts/qoZ6TA-d1fY",
       "publishedAt": "2026-12-29T11:26:17.382Z"
+    },
+    {
+      "id": "yt-03",
+      "dateEat": "2026-12-30",
+      "week": 1,
+      "pillar": "iphone-focus",
+      "videoId": "7S9kfF88GXg",
+      "url": "https://youtube.com/shorts/7S9kfF88GXg",
+      "publishedAt": "2026-12-30T09:30:41.518Z"
     }
   ]
 }
