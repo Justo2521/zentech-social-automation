@@ -2,11 +2,13 @@
   "experimentStartDate": "2026-12-29",
   "winningWeekIndex": 0,
   "publishedIds": [
-    "li-01"
+    "li-01",
+    "li-11"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
-    "2026-12-29:slot2": "li-01"
+    "2026-12-29:slot2": "li-01",
+    "2026-12-30:slot1": "li-11"
   },
   "history": [
     {
@@ -20,6 +22,18 @@
       "pillar": "office-hardware",
       "bufferPostId": "6b33fd9b929979eff761c9b8",
       "publishedAt": "2026-12-29T18:36:21.859Z"
+    },
+    {
+      "postId": "li-11",
+      "isOverride": false,
+      "slot": "slot1",
+      "eatDate": "2026-12-30",
+      "eatWindow": "08:30 EAT",
+      "experimentWeek": 1,
+      "visualType": "stat_chart",
+      "pillar": "market-data",
+      "bufferPostId": "6b34d7ee929979eff7b7faaa",
+      "publishedAt": "2026-12-30T10:07:53.188Z"
     }
   ]
 }

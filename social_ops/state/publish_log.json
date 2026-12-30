@@ -618,6 +618,16 @@
       "uri": "at://did:plc:mqsnvvyrsd6ureshn5vcdo4j/app.bsky.feed.post/3n5uvxrl6dp24",
       "cid": "bafyreidc5ctsgpgsvbm5dk52y6rvz3mhyfrlqzhgnwp5blmvfhbdmee44i",
       "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5uvxrl6dp24"
+    },
+    {
+      "publishedAt": "2026-12-30T10:07:53.187Z",
+      "channel": "linkedin",
+      "refCode": "LI-11",
+      "trendAngle": "market-data",
+      "format": "LI_W1_STAT_CHART",
+      "id": "6b34d7ee929979eff7b7faaa",
+      "schedulingType": "automatic",
+      "externalLink": null
     }
   ]
 }
