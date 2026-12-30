@@ -556,6 +556,16 @@
       "permalink": "https://www.facebook.com/978433118873411_1530927372516854",
       "firstCommentId": "1530927372516854_1864505318215948",
       "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-30T08:30:55.833Z",
+      "channel": "pinterest",
+      "refCode": "pin-d01-s2",
+      "trendAngle": "specs",
+      "format": "pinterest-specs",
+      "id": "6b34c13c83506ddadd2ad7ef",
+      "schedulingType": "automatic",
+      "externalLink": "https://www.pinterest.com/pin/969681363544150929"
     }
   ]
 }

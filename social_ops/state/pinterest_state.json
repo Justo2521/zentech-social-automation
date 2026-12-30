@@ -1,9 +1,11 @@
 {
   "publishedIds": [
-    "pin-d01-s3"
+    "pin-d01-s3",
+    "pin-d01-s2"
   ],
   "publishedSlots": {
-    "2026-12-29_slot3": "pin-d01-s3"
+    "2026-12-29_slot3": "pin-d01-s3",
+    "2026-12-30_slot2": "pin-d01-s2"
   },
   "history": [
     {
@@ -17,6 +19,18 @@
       "bufferId": "6b33b6b88c7ad6599fc359b3",
       "pinUrl": "https://www.pinterest.com/pin/969681363544126856",
       "publishedAt": "2026-12-29T13:33:46.390Z"
+    },
+    {
+      "id": "pin-d01-s2",
+      "dateEat": "2026-12-30",
+      "slot": "slot2",
+      "format": "specs",
+      "boardKey": "audio",
+      "title": "Von Home Theatre 400W RMS, Satellite Speakers, Bluetooth Price in Kenya — Specs & Nairobi Buying Gui",
+      "destUrl": "https://zentechelectronics.com/products/von-home-theatre-400w-rms-satellite-speakers-bluetooth?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b34c13c83506ddadd2ad7ef",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544150929",
+      "publishedAt": "2026-12-30T08:30:55.850Z"
     }
   ]
 }
