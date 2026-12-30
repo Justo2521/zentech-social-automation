@@ -2,8 +2,13 @@ name: Zentech Pinterest Fresh Pins Engine (5x/Day)
 
 on:
   schedule:
-    # 5 spaced Nairobi EAT slots: 08:30, 11:30, 14:30, 17:30, 20:30 EAT (UTC = EAT - 3)
-    - cron: '30 5,8,11,14,17 * * *'
+    # 5 spaced odd-minute Nairobi EAT slots (avoids global :00/:30 GitHub cron congestion)
+    # 08:37, 11:37, 14:37, 17:37, 20:37 EAT (UTC = EAT - 3)
+    - cron: '37 5 * * *'
+    - cron: '37 8 * * *'
+    - cron: '37 11 * * *'
+    - cron: '37 14 * * *'
+    - cron: '37 17 * * *'
   workflow_dispatch:
     inputs:
       live:
@@ -63,6 +68,14 @@ jobs:
           fi
           if [ -n "${{ github.event.inputs.slot }}" ]; then
             ARGS="$ARGS --slot=${{ github.event.inputs.slot }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "37 5 * * *")  ARGS="$ARGS --slot=slot1" ;;
+              "37 8 * * *")  ARGS="$ARGS --slot=slot2" ;;
+              "37 11 * * *") ARGS="$ARGS --slot=slot3" ;;
+              "37 14 * * *") ARGS="$ARGS --slot=slot4" ;;
+              "37 17 * * *") ARGS="$ARGS --slot=slot5" ;;
+            esac
           fi
           node scripts/social/run_pinterest_daily.mjs $ARGS
 

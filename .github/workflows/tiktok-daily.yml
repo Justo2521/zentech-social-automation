@@ -2,10 +2,10 @@ name: Zentech TikTok Photo Mode Automation (2x/Day Autonomous)
 
 on:
   schedule:
-    # Slot 1: 12:30 EAT (09:30 UTC)
-    - cron: '30 9 * * *'
-    # Slot 2: 19:30 EAT (16:30 UTC)
-    - cron: '30 16 * * *'
+    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
+    # Slot 1: 12:22 EAT (09:22 UTC) | Slot 2: 19:22 EAT (16:22 UTC)
+    - cron: '22 9 * * *'
+    - cron: '22 16 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -57,7 +57,12 @@ jobs:
               node scripts/social/run_tiktok_daily.mjs $ARGS --live
             fi
           else
-            node scripts/social/run_tiktok_daily.mjs --live
+            SLOT_FLAG=""
+            case "${{ github.event.schedule }}" in
+              "22 9 * * *")  SLOT_FLAG="--slot=slot1" ;;
+              "22 16 * * *") SLOT_FLAG="--slot=slot2" ;;
+            esac
+            node scripts/social/run_tiktok_daily.mjs $SLOT_FLAG --live
           fi
 
       - name: Commit updated TikTok state

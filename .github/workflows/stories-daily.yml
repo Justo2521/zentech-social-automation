@@ -2,13 +2,13 @@ name: Zentech Stories Daily Engine (IG + Facebook)
 
 on:
   schedule:
-    # 5 Spaced Daily Nairobi EAT Slots (UTC = EAT - 3):
-    # 08:30 EAT (05:30 UTC), 12:00 EAT (09:00 UTC), 15:30 EAT (12:30 UTC), 18:30 EAT (15:30 UTC), 21:00 EAT (18:00 UTC)
-    - cron: '30 5 * * *'
-    - cron: '0 9 * * *'
-    - cron: '30 12 * * *'
-    - cron: '30 15 * * *'
-    - cron: '0 18 * * *'
+    # 5 Spaced Odd-Minute Nairobi EAT Slots (UTC = EAT - 3):
+    # 08:23, 12:07, 15:23, 18:23, 21:07 EAT
+    - cron: '23 5 * * *'
+    - cron: '7 9 * * *'
+    - cron: '23 12 * * *'
+    - cron: '23 15 * * *'
+    - cron: '7 18 * * *'
   workflow_dispatch:
     inputs:
       live:
@@ -68,6 +68,14 @@ jobs:
           fi
           if [ -n "${{ github.event.inputs.slot }}" ]; then
             ARGS="$ARGS --slot=${{ github.event.inputs.slot }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "23 5 * * *")  ARGS="$ARGS --slot=slot1" ;;
+              "7 9 * * *")   ARGS="$ARGS --slot=slot2" ;;
+              "23 12 * * *") ARGS="$ARGS --slot=slot3" ;;
+              "23 15 * * *") ARGS="$ARGS --slot=slot4" ;;
+              "7 18 * * *")  ARGS="$ARGS --slot=slot5" ;;
+            esac
           fi
           node scripts/social/run_stories_daily.mjs $ARGS
 

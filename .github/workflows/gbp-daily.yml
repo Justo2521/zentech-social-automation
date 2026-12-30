@@ -2,8 +2,8 @@ name: Zentech Google Business Profile Daily Automation (1x/Day)
 
 on:
   schedule:
-    # Daily at 10:00 EAT (07:00 UTC)
-    - cron: '0 7 * * *'
+    # Daily odd-minute slot: 10:11 EAT (07:11 UTC)
+    - cron: '11 7 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

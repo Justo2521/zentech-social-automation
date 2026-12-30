@@ -2,24 +2,11 @@ name: Zentech X Daily Automation (3x/Day Timing Experiment)
 
 on:
   schedule:
-    # Week 2 Slot 1: 07:30 EAT (04:30 UTC)
-    - cron: '30 4 * * *'
-    # Week 1 & 4+ Slot 1: 08:00 EAT (05:00 UTC)
-    - cron: '0 5 * * *'
-    # Week 3 Slot 1: 09:00 EAT (06:00 UTC)
-    - cron: '0 6 * * *'
-    # Week 2 Slot 2: 12:30 EAT (09:30 UTC)
-    - cron: '30 9 * * *'
-    # Week 1 & 4+ Slot 2: 13:00 EAT (10:00 UTC)
-    - cron: '0 10 * * *'
-    # Week 3 Slot 2: 14:00 EAT (11:00 UTC)
-    - cron: '0 11 * * *'
-    # Week 3 Slot 3: 17:30 EAT (14:30 UTC)
-    - cron: '30 14 * * *'
-    # Week 1 & 4+ Slot 3: 18:30 EAT (15:30 UTC)
-    - cron: '30 15 * * *'
-    # Week 2 Slot 3: 20:00 EAT (17:00 UTC)
-    - cron: '0 17 * * *'
+    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
+    # Slot 1: 08:07 EAT (05:07 UTC) | Slot 2: 13:07 EAT (10:07 UTC) | Slot 3: 18:37 EAT (15:37 UTC)
+    - cron: '7 5 * * *'
+    - cron: '7 10 * * *'
+    - cron: '37 15 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -71,7 +58,13 @@ jobs:
               node scripts/social/run_x_daily.mjs $SLOT_FLAG --live
             fi
           else
-            node scripts/social/run_x_daily.mjs --live
+            SLOT_FLAG=""
+            case "${{ github.event.schedule }}" in
+              "7 5 * * *")   SLOT_FLAG="--slot=slot1" ;;
+              "7 10 * * *")  SLOT_FLAG="--slot=slot2" ;;
+              "37 15 * * *") SLOT_FLAG="--slot=slot3" ;;
+            esac
+            node scripts/social/run_x_daily.mjs $SLOT_FLAG --live
           fi
 
       - name: Commit updated X state
@@ -79,5 +72,4 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/x_state.json social_ops/state/publish_log.json social_ops/state/x_cadence_state.json || true
-          git diff --staged --quiet || git commit -m "chore(x): record published tweet state"
-          git push
+          git diff --staged --quiet || (git commit -m "chore(x): record published tweet state" && git pull --rebase origin main || true && git push origin HEAD:main)

@@ -2,15 +2,10 @@ name: Bluesky Daily Engine (2x/day EAT Experiment)
 
 on:
   schedule:
-    # Week 1: 08:45 EAT (05:45 UTC) & 13:15 EAT (10:15 UTC)
-    - cron: '45 5 * * *'
-    - cron: '15 10 * * *'
-    # Week 2: 10:00 EAT (07:00 UTC) & 17:00 EAT (14:00 UTC)
-    - cron: '0 7 * * *'
-    - cron: '0 14 * * *'
-    # Week 3: 11:30 EAT (08:30 UTC) & 20:00 EAT (17:00 UTC)
-    - cron: '30 8 * * *'
-    - cron: '0 17 * * *'
+    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
+    # Slot 1: 08:43 EAT (05:43 UTC) | Slot 2: 13:27 EAT (10:27 UTC)
+    - cron: '43 5 * * *'
+    - cron: '27 10 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -61,6 +56,10 @@ jobs:
             fi
           else
             ARGS="--live"
+            case "${{ github.event.schedule }}" in
+              "43 5 * * *")  ARGS="$ARGS --slot=slot1" ;;
+              "27 10 * * *") ARGS="$ARGS --slot=slot2" ;;
+            esac
           fi
           node scripts/social/run_bluesky_daily.mjs $ARGS
 
@@ -71,5 +70,6 @@ jobs:
           git add social_ops/state/bluesky_state.json social_ops/state/publish_log.json || true
           if ! git diff --cached --quiet; then
             git commit -m "chore(bluesky): update daily publish state"
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi

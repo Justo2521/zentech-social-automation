@@ -2,13 +2,8 @@ name: Zentech Instagram Daily Engine
 
 on:
   schedule:
-    # 3-week EAT timing experiment (UTC = EAT - 3):
-    # Week 1: 12:30 EAT (09:30 UTC)
-    # Week 2: 18:30 EAT (15:30 UTC)
-    # Week 3+: 19:30 EAT (16:30 UTC)
-    - cron: '30 9 * * *'
-    - cron: '30 15 * * *'
-    - cron: '30 16 * * *'
+    # Daily odd-minute slot: 12:17 EAT (09:17 UTC) — avoids global :00/:30 congestion
+    - cron: '17 9 * * *'
   workflow_dispatch:
     inputs:
       live:
@@ -57,7 +52,7 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.live }}" = "true" ]; then
-            ARGS="$ARGS --live"
+            ARGS="$ARGS --live --ignore-schedule"
           fi
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
             ARGS="$ARGS --force"

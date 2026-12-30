@@ -2,18 +2,10 @@ name: Zentech LinkedIn Daily Automation (2x/Day Timing Experiment)
 
 on:
   schedule:
-    # Week 2 Slot 1: 07:30 EAT (04:30 UTC)
-    - cron: '30 4 * * *'
-    # Week 1 & 4+ Slot 1: 08:30 EAT (05:30 UTC)
-    - cron: '30 5 * * *'
-    # Week 3 Slot 1: 09:30 EAT (06:30 UTC)
-    - cron: '30 6 * * *'
-    # Week 2 Slot 2: 12:30 EAT (09:30 UTC)
-    - cron: '30 9 * * *'
-    # Week 3 Slot 2: 17:30 EAT (14:30 UTC)
-    - cron: '30 14 * * *'
-    # Week 1 & 4+ Slot 2: 19:30 EAT (16:30 UTC)
-    - cron: '30 16 * * *'
+    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
+    # Slot 1: 08:19 EAT (05:19 UTC) | Slot 2: 19:19 EAT (16:19 UTC)
+    - cron: '19 5 * * *'
+    - cron: '19 16 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -65,7 +57,12 @@ jobs:
               node scripts/social/run_linkedin_daily.mjs $SLOT_FLAG --live
             fi
           else
-            node scripts/social/run_linkedin_daily.mjs --live
+            SLOT_FLAG=""
+            case "${{ github.event.schedule }}" in
+              "19 5 * * *")  SLOT_FLAG="--slot=slot1" ;;
+              "19 16 * * *") SLOT_FLAG="--slot=slot2" ;;
+            esac
+            node scripts/social/run_linkedin_daily.mjs $SLOT_FLAG --live
           fi
 
       - name: Commit updated LinkedIn state
@@ -73,5 +70,4 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/linkedin_state.json social_ops/state/publish_log.json || true
-          git diff --staged --quiet || git commit -m "chore(linkedin): record published post state"
-          git push
+          git diff --staged --quiet || (git commit -m "chore(linkedin): record published post state" && git pull --rebase origin main || true && git push origin HEAD:main)
