@@ -1,11 +1,7 @@
 name: Zentech Threads Daily Automation (2x/Day Timing Experiment)
 
 on:
-  schedule:
-    # Odd-minute slots (avoids global :00/:30 GitHub cron congestion)
-    # Slot 1: 08:29 EAT (05:29 UTC) | Slot 2: 13:13 EAT (10:13 UTC)
-    - cron: '29 5 * * *'
-    - cron: '13 10 * * *'
+  # Native cron removed: exact-clock-dispatcher fires slots; delayed native crons caused duplicate posts.
   workflow_dispatch:
     inputs:
       slot:
@@ -70,4 +66,10 @@ jobs:
           git config user.name "zentech-social-bot"
           git config user.email "bot@zentechelectronics.com"
           git add social_ops/state/threads_state.json || true
-          git diff --staged --quiet || (git commit -m "chore(threads): record published post state" && git pull --rebase origin main || true && git push origin HEAD:main)
+          git diff --staged --quiet && exit 0
+          git commit -m "chore(threads): record published post state"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep $((i*3))
+          done
+          echo "::error::Threads state push failed"; exit 1
