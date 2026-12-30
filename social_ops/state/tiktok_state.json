@@ -1,0 +1,20 @@
+{
+  "publishedIds": [
+    "tt-d01-s1"
+  ],
+  "publishedSlots": {
+    "2026-12-30_slot2": "tt-d01-s1"
+  },
+  "history": [
+    {
+      "id": "tt-d01-s1",
+      "format": "battle",
+      "theme": "obsidian",
+      "slides": 6,
+      "slotKey": "2026-12-30_slot2",
+      "bufferId": "6b352ab72d966fc1e3b0b436",
+      "externalLink": null,
+      "publishedAt": "2026-12-30T16:01:06.099Z"
+    }
+  ]
+}
