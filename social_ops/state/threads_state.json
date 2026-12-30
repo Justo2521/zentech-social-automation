@@ -2,11 +2,13 @@
   "experimentStartDate": "2026-12-29",
   "winningWeekIndex": 0,
   "publishedIds": [
-    "th-01"
+    "th-01",
+    "th-02"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
-    "2026-12-29_slot1": "th-01"
+    "2026-12-29_slot1": "th-01",
+    "2026-12-30_slot2": "th-02"
   },
   "history": [
     {
@@ -23,6 +25,22 @@
       ],
       "linkReplyId": null,
       "publishedAt": "2026-12-29T07:43:20.352Z"
+    },
+    {
+      "id": "th-02",
+      "dateEat": "2026-12-30",
+      "slot": "slot2",
+      "eatLabel": "13:00 EAT",
+      "week": 1,
+      "format": "carousel",
+      "topicTag": "Samsung",
+      "rootId": "17964690252016513",
+      "postedIds": [
+        "17964690252016513",
+        "18409483492202662"
+      ],
+      "linkReplyId": "18409483492202662",
+      "publishedAt": "2026-12-30T17:42:12.686Z"
     }
   ]
 }
