@@ -1141,21 +1141,23 @@ async function uploadXMediaV2(accessToken, localImagePath) {
   return mediaId;
 }
 
-export async function publishToX({ text, localImagePath = null, replyToId = null, hasLink = false, refCode, trendAngle, format }, { dryRun = true } = {}) {
-  if (dryRun) return { ok: true, dryRun: true, channel: 'x', hasLink, hasImage: Boolean(localImagePath), replyToId, id: `dry_x_${Date.now()}` };
+export async function publishToX({ text, localImagePath = null, localImagePaths = [], replyToId = null, hasLink = false, refCode, trendAngle, format }, { dryRun = true } = {}) {
+  const allImgs = [...(localImagePaths || []), ...(localImagePath ? [localImagePath] : [])].filter((p) => p && fs.existsSync(p)).slice(0, 4);
+  if (dryRun) return { ok: true, dryRun: true, channel: 'x', hasLink, hasImage: allImgs.length > 0, imageCount: allImgs.length, replyToId, id: `dry_x_${Date.now()}` };
   try {
     const accessToken = await getValidXAccessToken();
-    let mediaId = null;
-    if (localImagePath && fs.existsSync(localImagePath)) {
+    const mediaIds = [];
+    for (const imgPath of allImgs) {
       try {
-        mediaId = await uploadXMediaV2(accessToken, localImagePath);
+        const mid = await uploadXMediaV2(accessToken, imgPath);
+        if (mid) mediaIds.push(mid);
       } catch (mediaErr) {
-        console.warn(`[X Media Warning] ${mediaErr.message} — continuing with text-only tweet.`);
+        console.warn(`[X Media Warning] ${mediaErr.message} — skipping image ${path.basename(imgPath)}.`);
       }
     }
 
     const payload = { text: text.slice(0, 278) };
-    if (mediaId) payload.media = { media_ids: [mediaId] };
+    if (mediaIds.length > 0) payload.media = { media_ids: mediaIds };
     if (replyToId) payload.reply = { in_reply_to_tweet_id: replyToId };
 
     const res = await fetch('https://api.x.com/2/tweets', {
