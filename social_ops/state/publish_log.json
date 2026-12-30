@@ -566,6 +566,26 @@
       "id": "6b34c13c83506ddadd2ad7ef",
       "schedulingType": "automatic",
       "externalLink": "https://www.pinterest.com/pin/969681363544150929"
+    },
+    {
+      "publishedAt": "2026-12-30T09:01:02.109Z",
+      "channel": "instagram",
+      "refCode": "st-d01-s2",
+      "trendAngle": "tip",
+      "format": "ig-story-9x16",
+      "id": "18185614042429401",
+      "permalink": "https://www.instagram.com/stories/zentechelectronics_kenya/4063452050578059043",
+      "firstCommentId": null,
+      "firstCommentError": null
+    },
+    {
+      "publishedAt": "2026-12-30T09:01:07.046Z",
+      "channel": "facebook_story",
+      "refCode": "st-d01-s2",
+      "trendAngle": "tip",
+      "format": "fb-story-9x16",
+      "id": "2289815635303038",
+      "photoId": "1531328962476695"
     }
   ]
 }

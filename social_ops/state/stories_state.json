@@ -1,9 +1,11 @@
 {
   "publishedIds": [
-    "st-d01-s3"
+    "st-d01-s3",
+    "st-d01-s2"
   ],
   "publishedSlots": {
-    "2026-12-29:slot3": "st-d01-s3"
+    "2026-12-29:slot3": "st-d01-s3",
+    "2026-12-30:slot2": "st-d01-s2"
   },
   "history": [
     {
@@ -21,6 +23,21 @@
       "fbStoryId": "28622650394078100",
       "fbError": null,
       "publishedAt": "2026-12-29T12:47:38.790Z"
+    },
+    {
+      "id": "st-d01-s2",
+      "dateEat": "2026-12-30",
+      "slot": "slot2",
+      "eatTime": "12:00 EAT",
+      "type": "tip",
+      "liveMeta": {
+        "headline": "SPOT A SWAPPED IPHONE SCREEN IN 10 SECONDS"
+      },
+      "igStoryId": "18185614042429401",
+      "igError": null,
+      "fbStoryId": "2289815635303038",
+      "fbError": null,
+      "publishedAt": "2026-12-30T09:01:07.047Z"
     }
   ]
 }
