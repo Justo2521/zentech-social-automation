@@ -4,10 +4,13 @@
   "publishedIds": [
     "x-02",
     "x-06",
-    "x-03"
+    "x-03",
+    "x-09"
   ],
   "publishedOverrideIds": [],
-  "publishedSlots": {},
+  "publishedSlots": {
+    "2026-12-30:slot3": "x-09"
+  },
   "history": [
     {
       "postId": "x-02",
@@ -50,6 +53,20 @@
       "hasLinkReply": false,
       "rootTweetId": "2137803083971166524",
       "publishedAt": "2026-12-29T06:49:14.142Z"
+    },
+    {
+      "postId": "x-09",
+      "isOverride": false,
+      "slot": "slot3",
+      "eatDate": "2026-12-30",
+      "eatWindow": "18:30 EAT",
+      "experimentWeek": 1,
+      "type": "thread",
+      "pillar": "samsung-focus",
+      "tweetCount": 4,
+      "hasLinkReply": true,
+      "rootTweetId": "2138296743649587297",
+      "publishedAt": "2026-12-30T15:30:52.413Z"
     }
   ]
 }
