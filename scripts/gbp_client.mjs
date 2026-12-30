@@ -84,3 +84,72 @@ export async function createGBPPost(postData) {
   }
   return res.json();
 }
+
+export async function listGBPMedia() {
+  const url = `https://mybusiness.googleapis.com/v4/accounts/${GBP_CONFIG.accountId}/locations/${GBP_CONFIG.locationId}/media`;
+  const res = await fetchWithAuth(url);
+  if (!res.ok) {
+    const err = await res.text();
+    throw new Error(`List GBP media failed (${res.status}): ${err}`);
+  }
+  return res.json();
+}
+
+export async function createGBPMedia({ mediaFormat = 'PHOTO', category = 'ADDITIONAL', sourceUrl, description = '' }) {
+  const url = `https://mybusiness.googleapis.com/v4/accounts/${GBP_CONFIG.accountId}/locations/${GBP_CONFIG.locationId}/media`;
+  const body = {
+    mediaFormat,
+    locationAssociation: { category },
+    sourceUrl,
+  };
+  if (description) body.description = description;
+  const res = await fetchWithAuth(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) {
+    const err = await res.text();
+    throw new Error(`Create GBP media failed (${res.status}): ${err}`);
+  }
+  return res.json();
+}
+
+export async function uploadGBPMediaBytes({ mediaFormat = 'VIDEO', category = 'ADDITIONAL', buffer, contentType = 'video/mp4', description = '' }) {
+  // 1) Start upload to get resourceName
+  const startUrl = `https://mybusiness.googleapis.com/v4/accounts/${GBP_CONFIG.accountId}/locations/${GBP_CONFIG.locationId}/media:startUpload`;
+  const startRes = await fetchWithAuth(startUrl, { method: 'POST' });
+  if (!startRes.ok) {
+    throw new Error(`GBP startUpload failed (${startRes.status}): ${await startRes.text()}`);
+  }
+  const { resourceName } = await startRes.json();
+
+  // 2) Upload raw bytes to Google upload endpoint
+  const uploadUrl = `https://mybusiness.googleapis.com/upload/v1/media/${resourceName}?upload_type=media`;
+  const upRes = await fetchWithAuth(uploadUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': contentType },
+    body: buffer,
+  });
+  if (!upRes.ok) {
+    throw new Error(`GBP media bytes upload failed (${upRes.status}): ${await upRes.text()}`);
+  }
+
+  // 3) Create media item referencing dataRef.resourceName
+  const createUrl = `https://mybusiness.googleapis.com/v4/accounts/${GBP_CONFIG.accountId}/locations/${GBP_CONFIG.locationId}/media`;
+  const body = {
+    mediaFormat,
+    locationAssociation: { category },
+    dataRef: { resourceName },
+  };
+  if (description) body.description = description;
+  const createRes = await fetchWithAuth(createUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  if (!createRes.ok) {
+    throw new Error(`GBP createMedia from dataRef failed (${createRes.status}): ${await createRes.text()}`);
+  }
+  return createRes.json();
+}

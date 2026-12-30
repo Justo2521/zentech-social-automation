@@ -1,0 +1,504 @@
+{
+  "generatedAt": "2026-12-30T06:45:09.213Z",
+  "sourceFolder": "C:\\Users\\admin\\Desktop\\zentech videos and photos",
+  "totalItems": 60,
+  "photos": 45,
+  "videos": 15,
+  "items": [
+    {
+      "id": "gbp-photo-01",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-01.jpg?v=1798612740",
+      "sourceFile": "1003766797.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-02",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-02.jpg?v=1798612740",
+      "sourceFile": "1003812621.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-01",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-01.mp4",
+      "sizeMb": 0.61,
+      "sourceFile": "1003844151.mp4",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-03",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-03.jpg?v=1798612740",
+      "sourceFile": "1003818678.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-04",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-04.jpg?v=1798612740",
+      "sourceFile": "1003823328.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-02",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-02.mp4",
+      "sizeMb": 3.17,
+      "sourceFile": "DDOU6482.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-05",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-05.jpg?v=1798612740",
+      "sourceFile": "1003826002.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-06",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-06.jpg?v=1798612750",
+      "sourceFile": "1003826042.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-03",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-03.mp4",
+      "sizeMb": 4.09,
+      "sourceFile": "DOXK2368.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-07",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-07.jpg?v=1798612749",
+      "sourceFile": "1003832535.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-08",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-08.jpg?v=1798612749",
+      "sourceFile": "1003834404.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-04",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-04.mp4",
+      "sizeMb": 0.76,
+      "sourceFile": "FWUU0148.MP4",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-09",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-09.jpg?v=1798612749",
+      "sourceFile": "1003837505.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-10",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-10.jpg?v=1798612749",
+      "sourceFile": "1003839048.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-05",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-05.mp4",
+      "sizeMb": 6.4,
+      "sourceFile": "GCJO3861.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-11",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-11.jpg?v=1798612759",
+      "sourceFile": "1003840740.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-12",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-12.jpg?v=1798612759",
+      "sourceFile": "1003844432.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-06",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-06.mp4",
+      "sizeMb": 4.57,
+      "sourceFile": "HNTW1579.MP4",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-13",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-13.jpg?v=1798612760",
+      "sourceFile": "1003844917.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-14",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-14.jpg?v=1798612759",
+      "sourceFile": "1003845002.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-07",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-07.mp4",
+      "sizeMb": 1.43,
+      "sourceFile": "IIHG6610.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-15",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-15.jpg?v=1798612760",
+      "sourceFile": "1003845055.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-16",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-16.jpg?v=1798612769",
+      "sourceFile": "1003845127.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-08",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-08.mp4",
+      "sizeMb": 2.78,
+      "sourceFile": "KIYD1580.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-17",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-17.jpg?v=1798612769",
+      "sourceFile": "1003845197.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-18",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-18.jpg?v=1798612769",
+      "sourceFile": "1003845269.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-09",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-09.mp4",
+      "sizeMb": 3.79,
+      "sourceFile": "LKWO1078.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-19",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-19.jpg?v=1798612769",
+      "sourceFile": "1003845312.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-20",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-20.jpg?v=1798612769",
+      "sourceFile": "1003845423.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-10",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-10.mp4",
+      "sizeMb": 0.89,
+      "sourceFile": "LSIK5214.MP4",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-21",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-21.jpg?v=1798612783",
+      "sourceFile": "1003845451.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-22",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-22.jpg?v=1798612783",
+      "sourceFile": "1003845498.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-11",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-11.mp4",
+      "sizeMb": 5.02,
+      "sourceFile": "MSSK7368.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-23",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-23.jpg?v=1798612783",
+      "sourceFile": "1003845546.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-24",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-24.jpg?v=1798612783",
+      "sourceFile": "1003845631.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-12",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-12.mp4",
+      "sizeMb": 4.05,
+      "sourceFile": "MTOL6343.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-25",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-25.jpg?v=1798612783",
+      "sourceFile": "1003845657.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-26",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-26.jpg?v=1798612795",
+      "sourceFile": "1003845681.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-13",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-13.mp4",
+      "sizeMb": 4.29,
+      "sourceFile": "ONNY7525.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-27",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-27.jpg?v=1798612795",
+      "sourceFile": "1003845822.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-28",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-28.jpg?v=1798612795",
+      "sourceFile": "1003845863.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-14",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-14.mp4",
+      "sizeMb": 1.69,
+      "sourceFile": "OYAD6344.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-29",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-29.jpg?v=1798612795",
+      "sourceFile": "1003845908.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-30",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-30.jpg?v=1798612795",
+      "sourceFile": "1003845947.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-video-15",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "videoPath": "social_ops/gbp_shop_videos/gbp-shop-video-15.mp4",
+      "sizeMb": 3.96,
+      "sourceFile": "QXLK1950.MOV",
+      "description": "Inside Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-31",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-31.jpg?v=1798612805",
+      "sourceFile": "1003845976.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-32",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-32.jpg?v=1798612805",
+      "sourceFile": "1003846009.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-33",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-33.jpg?v=1798612805",
+      "sourceFile": "1003846041.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-34",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-34.jpg?v=1798612805",
+      "sourceFile": "1003846070.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-35",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-35.jpg?v=1798612805",
+      "sourceFile": "1003846172.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-36",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-36.jpg?v=1798612814",
+      "sourceFile": "1003846207.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-37",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-37.jpg?v=1798612814",
+      "sourceFile": "1003846244.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-38",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-38.jpg?v=1798612814",
+      "sourceFile": "1003846338.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-39",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-39.jpg?v=1798612814",
+      "sourceFile": "1003846374.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-40",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-40.jpg?v=1798612814",
+      "sourceFile": "1003846415.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-41",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-1-zentech-nairobi-shop-photo-41.jpg?v=1798612824",
+      "sourceFile": "1003846462.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-42",
+      "mediaFormat": "PHOTO",
+      "category": "INTERIOR",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-2-zentech-nairobi-shop-photo-42.jpg?v=1798612824",
+      "sourceFile": "1003846493.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-43",
+      "mediaFormat": "PHOTO",
+      "category": "AT_WORK",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-3-zentech-nairobi-shop-photo-43.jpg?v=1798612824",
+      "sourceFile": "1003846531.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-44",
+      "mediaFormat": "PHOTO",
+      "category": "ADDITIONAL",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-4-zentech-nairobi-shop-photo-44.jpg?v=1798612824",
+      "sourceFile": "1003846618.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    },
+    {
+      "id": "gbp-photo-45",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0923/1781/0987/files/zentech-gbp-shop-5-zentech-nairobi-shop-photo-45.jpg?v=1798612824",
+      "sourceFile": "1003846677.jpg",
+      "description": "Zentech Electronics Kenya — The Bazaar Plaza, Moi Avenue, 10th Floor, Suite 1038, Nairobi CBD"
+    }
+  ]
+}

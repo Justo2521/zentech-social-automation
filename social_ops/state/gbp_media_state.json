@@ -1,0 +1,25 @@
+{
+  "uploadedIds": [
+    "gbp-photo-01",
+    "gbp-video-01"
+  ],
+  "lastUploadDate": "2026-12-30",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "id": "gbp-photo-01",
+      "mediaFormat": "PHOTO",
+      "category": "PRODUCT",
+      "gbpName": "accounts/104773645399114191606/locations/13663091737134667306/media/CIABIhCE_DHebloIVZ9mlBkV_aab",
+      "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AHDneQzGEtyk7IWyL7w94nhdWD0Bydiu1jH6YnFX4Ky25y34DEjMyJgmExFOi3xXuadccVSik1qBYk35RjHUkUkqamvkEIqxOVTZYavyvSCEFeHTVi93b-m1h9IERVU9xiw7Xq6VNwCdkfKygsbB"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "gbp-video-01",
+      "mediaFormat": "VIDEO",
+      "category": "ADDITIONAL",
+      "gbpName": "accounts/104773645399114191606/locations/13663091737134667306/media/CIABIhB3jXUJw_J4l6rU5zp0YqmM",
+      "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AHDneQzf3vivUdtESTVl6Dzixv7IhJDLTEBnp_iJyNG2KkShoYhNmUDL2ydUHXiD1aVt2lV180CDkB6zquqXZvquW4Kn2ZRZd2EMKJ0mkUX4hJ5_fb5lBFoPfm_kGIsBLzm0s2XknqFV6ymV6-18"
+    }
+  ]
+}
