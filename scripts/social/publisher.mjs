@@ -1171,9 +1171,9 @@ export async function publishToX({ text, localImagePath = null, localImagePaths 
     if (hasLink) {
       fs.writeFileSync(X_CADENCE_STATE, JSON.stringify({ lastLinkDate: new Date().toISOString() }, null, 2));
     }
-    const entry = { publishedAt: new Date().toISOString(), channel: 'x', hasLink, hasImage: Boolean(mediaId), replyToId, refCode, trendAngle, format, id: data.data.id };
+    const entry = { publishedAt: new Date().toISOString(), channel: 'x', hasLink, hasImage: mediaIds.length > 0, imageCount: mediaIds.length, replyToId, refCode, trendAngle, format, id: data.data.id };
     appendPublishLog(entry);
-    return { ok: true, entry, mediaId };
+    return { ok: true, entry, mediaId: mediaIds[0] || null, mediaIds };
   } catch (err) {
     return { ok: false, error: err.message, failedFile: recordFailure('x', refCode, err.message) };
   }
