@@ -76,5 +76,6 @@ jobs:
           git add social_ops/state/facebook_state.json social_ops/state/publish_log.json social_ops/facebook_override.json || true
           if ! git diff --cached --quiet; then
             git commit -m "chore(facebook): log published post state"
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi

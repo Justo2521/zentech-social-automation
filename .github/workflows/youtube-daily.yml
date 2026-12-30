@@ -66,5 +66,6 @@ jobs:
           git add social_ops/state/youtube_state.json social_ops/state/publish_log.json social_ops/youtube_override.json || true
           if ! git diff --cached --quiet; then
             git commit -m "chore(youtube): log published Short state"
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi

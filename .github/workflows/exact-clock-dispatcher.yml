@@ -1,0 +1,140 @@
+name: Zentech Exact-Clock Dispatcher (cron-job.org -> workflow_dispatch)
+
+on:
+  workflow_dispatch:
+    inputs:
+      bucket:
+        description: 'Optional EAT bucket override (e.g. 08:00, 12:00, 19:30). Leave blank for live Nairobi EAT clock.'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Print what would be dispatched without triggering child workflows (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch due social & GBP workflows for current Nairobi EAT bucket
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BUCKET_OVERRIDE: ${{ github.event.inputs.bucket }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          node -e '
+          const SCHEDULE = {
+            "08:00": [
+              { file: "x-daily.yml",         inputs: { slot: "slot1", dry_run: "false" } },
+              { file: "facebook-daily.yml",  inputs: { slot: "slot1", live: "true" } },
+              { file: "linkedin-daily.yml",  inputs: { slot: "slot1", dry_run: "false" } },
+              { file: "stories-daily.yml",   inputs: { slot: "slot1", live: "true", force: "false" } },
+            ],
+            "08:30": [
+              { file: "threads-daily.yml",   inputs: { slot: "slot1", dry_run: "false" } },
+              { file: "pinterest-daily.yml", inputs: { slot: "slot1", live: "true", force: "false" } },
+              { file: "bluesky-daily.yml",   inputs: { slot: "slot1", mode: "live" } },
+            ],
+            "10:00": [
+              { file: "gbp-daily.yml",       inputs: { dry_run: "false" } },
+            ],
+            "11:30": [
+              { file: "pinterest-daily.yml", inputs: { slot: "slot2", live: "true", force: "false" } },
+            ],
+            "12:00": [
+              { file: "stories-daily.yml",   inputs: { slot: "slot2", live: "true", force: "false" } },
+              { file: "instagram-daily.yml", inputs: { live: "true", force: "false" } },
+              { file: "tiktok-daily.yml",    inputs: { slot: "slot1", dry_run: "false" } },
+            ],
+            "12:30": [
+              { file: "youtube-daily.yml",   inputs: { live: "true" } },
+            ],
+            "13:00": [
+              { file: "x-daily.yml",         inputs: { slot: "slot2", dry_run: "false" } },
+              { file: "threads-daily.yml",   inputs: { slot: "slot2", dry_run: "false" } },
+              { file: "bluesky-daily.yml",   inputs: { slot: "slot2", mode: "live" } },
+            ],
+            "14:30": [
+              { file: "pinterest-daily.yml", inputs: { slot: "slot3", live: "true", force: "false" } },
+            ],
+            "15:00": [
+              { file: "stories-daily.yml",   inputs: { slot: "slot3", live: "true", force: "false" } },
+            ],
+            "17:30": [
+              { file: "pinterest-daily.yml", inputs: { slot: "slot4", live: "true", force: "false" } },
+            ],
+            "18:00": [
+              { file: "stories-daily.yml",   inputs: { slot: "slot4", live: "true", force: "false" } },
+            ],
+            "18:30": [
+              { file: "x-daily.yml",         inputs: { slot: "slot3", dry_run: "false" } },
+            ],
+            "19:00": [
+              { file: "linkedin-daily.yml",  inputs: { slot: "slot2", dry_run: "false" } },
+              { file: "tiktok-daily.yml",    inputs: { slot: "slot2", dry_run: "false" } },
+            ],
+            "19:30": [
+              { file: "facebook-daily.yml",  inputs: { slot: "slot2", live: "true" } },
+            ],
+            "20:30": [
+              { file: "pinterest-daily.yml", inputs: { slot: "slot5", live: "true", force: "false" } },
+            ],
+            "21:00": [
+              { file: "stories-daily.yml",   inputs: { slot: "slot5", live: "true", force: "false" } },
+            ],
+          };
+
+          function getCurrentEatBucket() {
+            const nowEat = new Date(Date.now() + 3 * 3600 * 1000);
+            const hh = String(nowEat.getUTCHours()).padStart(2, "0");
+            const mm = nowEat.getUTCMinutes() < 30 ? "00" : "30";
+            return {
+              bucket: `${hh}:${mm}`,
+              exact: `${hh}:${String(nowEat.getUTCMinutes()).padStart(2, "0")} EAT`,
+            };
+          }
+
+          (async () => {
+            const override = (process.env.BUCKET_OVERRIDE || "").trim();
+            const { bucket: liveBucket, exact } = getCurrentEatBucket();
+            const bucket = override || liveBucket;
+            const dryRun = process.env.DRY_RUN === "true";
+            const targets = SCHEDULE[bucket] || [];
+
+            console.log(`Nairobi Clock: ${exact} | Active Bucket: ${bucket}${override ? " (override)" : ""} | DryRun: ${dryRun}`);
+            if (targets.length === 0) {
+              console.log("No workflows scheduled for this 30-min EAT bucket. Exiting cleanly.");
+              return;
+            }
+
+            let failures = 0;
+            for (const t of targets) {
+              console.log(`-> Dispatching ${t.file} with inputs ${JSON.stringify(t.inputs)}`);
+              if (dryRun) continue;
+              const url = `https://api.github.com/repos/${process.env.REPO}/actions/workflows/${t.file}/dispatches`;
+              const res = await fetch(url, {
+                method: "POST",
+                headers: {
+                  "Authorization": `Bearer ${process.env.GH_TOKEN}`,
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "Content-Type": "application/json",
+                  "User-Agent": "zentech-exact-clock-dispatcher",
+                },
+                body: JSON.stringify({ ref: "main", inputs: t.inputs }),
+              });
+              if (!res.ok) {
+                const body = await res.text();
+                console.error(`ERROR dispatching ${t.file}: HTTP ${res.status} — ${body}`);
+                failures++;
+              } else {
+                console.log(`   OK (HTTP ${res.status})`);
+              }
+            }
+            if (failures > 0) process.exit(1);
+          })();
+          '
