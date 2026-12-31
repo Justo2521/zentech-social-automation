@@ -3,12 +3,14 @@
   "winningWeekIndex": 0,
   "publishedIds": [
     "li-01",
-    "li-11"
+    "li-11",
+    "li-02"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
     "2026-12-29:slot2": "li-01",
-    "2026-12-30:slot1": "li-11"
+    "2026-12-30:slot1": "li-11",
+    "2026-12-31:slot2": "li-02"
   },
   "history": [
     {
@@ -34,6 +36,18 @@
       "pillar": "market-data",
       "bufferPostId": "6b34d7ee929979eff7b7faaa",
       "publishedAt": "2026-12-30T10:07:53.188Z"
+    },
+    {
+      "postId": "li-02",
+      "isOverride": false,
+      "slot": "slot2",
+      "eatDate": "2026-12-31",
+      "eatWindow": "19:30 EAT",
+      "experimentWeek": 1,
+      "visualType": "scrappy_existing",
+      "pillar": "scam-prevention",
+      "bufferPostId": "6b367c3b897ea2906625ae6f",
+      "publishedAt": "2026-12-31T16:01:17.591Z"
     }
   ]
 }
