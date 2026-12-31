@@ -5,7 +5,8 @@
     "pin-d02-s3",
     "pin-d01-s4",
     "pin-d01-s5",
-    "pin-d01-s1"
+    "pin-d01-s1",
+    "pin-d02-s2"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -13,7 +14,8 @@
     "2026-12-30_slot3": "pin-d02-s3",
     "2026-12-30_slot4": "pin-d01-s4",
     "2026-12-30_slot5": "pin-d01-s5",
-    "2026-12-31_slot1": "pin-d01-s1"
+    "2026-12-31_slot1": "pin-d01-s1",
+    "2026-12-31_slot2": "pin-d02-s2"
   },
   "history": [
     {
@@ -87,6 +89,18 @@
       "bufferId": "6b35e88a0ddb17bb3e3fed04",
       "pinUrl": "https://www.pinterest.com/pin/969681363544178487",
       "publishedAt": "2026-12-31T05:30:52.020Z"
+    },
+    {
+      "id": "pin-d02-s2",
+      "dateEat": "2026-12-31",
+      "slot": "slot2",
+      "format": "specs",
+      "boardKey": "samsung",
+      "title": "Samsung Galaxy A04e (3/32GB) Kenya Buying Guide & Specs",
+      "destUrl": "https://zentechelectronics.com/products/samsung-galaxy-a04e-3gb-ram-32gb-storage-smartphone?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b3612b11ce30ac4b75d7f03",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544182072",
+      "publishedAt": "2026-12-31T08:30:43.593Z"
     }
   ]
 }
