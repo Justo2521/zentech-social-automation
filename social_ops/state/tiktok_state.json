@@ -1,11 +1,13 @@
 {
   "publishedIds": [
     "tt-d01-s1",
-    "tt-d01-s2"
+    "tt-d01-s2",
+    "tt-d02-s1"
   ],
   "publishedSlots": {
     "2026-12-30_slot2": "tt-d01-s1",
-    "2026-12-30_slot1": "tt-d01-s2"
+    "2026-12-30_slot1": "tt-d01-s2",
+    "2026-12-31_slot1": "tt-d02-s1"
   },
   "history": [
     {
@@ -27,6 +29,16 @@
       "bufferId": "6b353b301ce30ac4b70212d6",
       "externalLink": null,
       "publishedAt": "2026-12-30T17:11:23.327Z"
+    },
+    {
+      "id": "tt-d02-s1",
+      "format": "tier_drop",
+      "theme": "cobalt",
+      "slides": 5,
+      "slotKey": "2026-12-31_slot1",
+      "bufferId": "6b3619ccbb0f54f22dc461c3",
+      "externalLink": null,
+      "publishedAt": "2026-12-31T09:01:10.983Z"
     }
   ]
 }
