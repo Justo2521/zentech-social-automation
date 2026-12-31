@@ -8,14 +8,16 @@
     "x-09",
     "x-05",
     "x-01",
-    "x-08"
+    "x-08",
+    "x-12"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
     "2026-12-30:slot3": "x-09",
     "2026-12-30:slot2": "x-05",
     "2026-12-31:slot1": "x-01",
-    "2026-12-31:slot2": "x-08"
+    "2026-12-31:slot2": "x-08",
+    "2026-12-31:slot3": "x-12"
   },
   "history": [
     {
@@ -115,6 +117,20 @@
       "hasLinkReply": false,
       "rootTweetId": "2138576073730171339",
       "publishedAt": "2026-12-31T10:00:43.853Z"
+    },
+    {
+      "postId": "x-12",
+      "isOverride": false,
+      "slot": "slot3",
+      "eatDate": "2026-12-31",
+      "eatWindow": "18:30 EAT",
+      "experimentWeek": 1,
+      "type": "single_visual",
+      "pillar": "office-hardware",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2138659103907930222",
+      "publishedAt": "2026-12-31T15:30:39.807Z"
     }
   ]
 }
