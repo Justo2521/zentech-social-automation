@@ -6,12 +6,14 @@
     "x-06",
     "x-03",
     "x-09",
-    "x-05"
+    "x-05",
+    "x-01"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
     "2026-12-30:slot3": "x-09",
-    "2026-12-30:slot2": "x-05"
+    "2026-12-30:slot2": "x-05",
+    "2026-12-31:slot1": "x-01"
   },
   "history": [
     {
@@ -83,6 +85,20 @@
       "hasLinkReply": false,
       "rootTweetId": "2138328689993494616",
       "publishedAt": "2026-12-30T17:37:42.865Z"
+    },
+    {
+      "postId": "x-01",
+      "isOverride": false,
+      "slot": "slot1",
+      "eatDate": "2026-12-31",
+      "eatWindow": "08:00 EAT",
+      "experimentWeek": 1,
+      "type": "text_debate",
+      "pillar": "new-year-kot",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2138500544373162039",
+      "publishedAt": "2026-12-31T05:00:35.994Z"
     }
   ]
 }
