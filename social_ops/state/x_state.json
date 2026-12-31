@@ -7,13 +7,15 @@
     "x-03",
     "x-09",
     "x-05",
-    "x-01"
+    "x-01",
+    "x-08"
   ],
   "publishedOverrideIds": [],
   "publishedSlots": {
     "2026-12-30:slot3": "x-09",
     "2026-12-30:slot2": "x-05",
-    "2026-12-31:slot1": "x-01"
+    "2026-12-31:slot1": "x-01",
+    "2026-12-31:slot2": "x-08"
   },
   "history": [
     {
@@ -99,6 +101,20 @@
       "hasLinkReply": false,
       "rootTweetId": "2138500544373162039",
       "publishedAt": "2026-12-31T05:00:35.994Z"
+    },
+    {
+      "postId": "x-08",
+      "isOverride": false,
+      "slot": "slot2",
+      "eatDate": "2026-12-31",
+      "eatWindow": "13:00 EAT",
+      "experimentWeek": 1,
+      "type": "real_photo",
+      "pillar": "samsung-focus",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2138576073730171339",
+      "publishedAt": "2026-12-31T10:00:43.853Z"
     }
   ]
 }
