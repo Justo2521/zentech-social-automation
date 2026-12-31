@@ -6,7 +6,8 @@
     "st-d01-s4",
     "st-d01-s5",
     "st-d03-s3",
-    "st-d02-s4"
+    "st-d02-s4",
+    "st-d02-s5"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -15,7 +16,8 @@
     "2026-12-30:slot4": "st-d01-s4",
     "2026-12-30:slot5": "st-d01-s5",
     "2026-12-31:slot3": "st-d03-s3",
-    "2026-12-31:slot4": "st-d02-s4"
+    "2026-12-31:slot4": "st-d02-s4",
+    "2026-12-31:slot5": "st-d02-s5"
   },
   "history": [
     {
@@ -129,6 +131,21 @@
       "fbStoryId": "1648597833233359",
       "fbError": null,
       "publishedAt": "2026-12-31T15:01:08.922Z"
+    },
+    {
+      "id": "st-d02-s5",
+      "dateEat": "2026-12-31",
+      "slot": "slot5",
+      "eatTime": "21:00 EAT",
+      "type": "closer",
+      "liveMeta": {
+        "headline": "TRADE IN YOUR IPHONE OR SAMSUNG"
+      },
+      "igStoryId": "18002606579868126",
+      "igError": null,
+      "fbStoryId": "1614012620533013",
+      "fbError": null,
+      "publishedAt": "2026-12-31T18:00:58.072Z"
     }
   ]
 }
