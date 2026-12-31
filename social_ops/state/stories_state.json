@@ -5,7 +5,8 @@
     "st-d02-s3",
     "st-d01-s4",
     "st-d01-s5",
-    "st-d03-s3"
+    "st-d03-s3",
+    "st-d02-s4"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -13,7 +14,8 @@
     "2026-12-30:slot3": "st-d02-s3",
     "2026-12-30:slot4": "st-d01-s4",
     "2026-12-30:slot5": "st-d01-s5",
-    "2026-12-31:slot3": "st-d03-s3"
+    "2026-12-31:slot3": "st-d03-s3",
+    "2026-12-31:slot4": "st-d02-s4"
   },
   "history": [
     {
@@ -110,6 +112,23 @@
       "fbStoryId": "1875117853631482",
       "fbError": null,
       "publishedAt": "2026-12-31T12:01:21.936Z"
+    },
+    {
+      "id": "st-d02-s4",
+      "dateEat": "2026-12-31",
+      "slot": "slot4",
+      "eatTime": "18:30 EAT",
+      "type": "spotlight",
+      "liveMeta": {
+        "handle": "refurbished-lenovo-x270-core-i5-8gb-ram-256gb-ssd-price-in-kenya",
+        "livePrice": "KSh 19,500",
+        "title": "Lenovo ThinkPad X270 | Core i5 6th & 7th Gen | 8GB RAM + 256GB SSD | 12.5\" Display"
+      },
+      "igStoryId": "18125695466084141",
+      "igError": null,
+      "fbStoryId": "1648597833233359",
+      "fbError": null,
+      "publishedAt": "2026-12-31T15:01:08.922Z"
     }
   ]
 }
