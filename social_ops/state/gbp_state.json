@@ -1,9 +1,11 @@
 {
   "publishedIds": [
-    "gbp-d01"
+    "gbp-d01",
+    "gbp-d02"
   ],
   "publishedDates": {
-    "2026-12-30": "gbp-d01"
+    "2026-12-30": "gbp-d01",
+    "2026-12-31": "gbp-d02"
   },
   "history": [
     {
@@ -13,6 +15,14 @@
       "ctaUrl": "https://zentechelectronics.com/products/iphone-17-pro-max-6-9-oled-fast-a19-pro-chip-prices-in-kenya?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_gbp-d01",
       "postName": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/7671341260260636111",
       "publishedAt": "2026-12-30T07:01:01.048Z"
+    },
+    {
+      "id": "gbp-d02",
+      "handle": "hp-elitebook-830-g8-i7-16gb-512gb-13-3-price-in-kenya",
+      "price": 35500,
+      "ctaUrl": "https://zentechelectronics.com/products/hp-elitebook-830-g8-i7-16gb-512gb-13-3-price-in-kenya?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_gbp-d02",
+      "postName": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/939436436612685978",
+      "publishedAt": "2026-12-31T07:00:50.224Z"
     }
   ]
 }
