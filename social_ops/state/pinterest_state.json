@@ -6,7 +6,8 @@
     "pin-d01-s4",
     "pin-d01-s5",
     "pin-d01-s1",
-    "pin-d02-s2"
+    "pin-d02-s2",
+    "pin-d03-s3"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -15,7 +16,8 @@
     "2026-12-30_slot4": "pin-d01-s4",
     "2026-12-30_slot5": "pin-d01-s5",
     "2026-12-31_slot1": "pin-d01-s1",
-    "2026-12-31_slot2": "pin-d02-s2"
+    "2026-12-31_slot2": "pin-d02-s2",
+    "2026-12-31_slot3": "pin-d03-s3"
   },
   "history": [
     {
@@ -101,6 +103,18 @@
       "bufferId": "6b3612b11ce30ac4b75d7f03",
       "pinUrl": "https://www.pinterest.com/pin/969681363544182072",
       "publishedAt": "2026-12-31T08:30:43.593Z"
+    },
+    {
+      "id": "pin-d03-s3",
+      "dateEat": "2026-12-31",
+      "slot": "slot3",
+      "format": "battle",
+      "boardKey": "comparisons",
+      "title": "Apple iPhone 13 Mini (Ex-UK) vs Apple iPhone 11 Pro Max (Ex-UK) in Kenya — Same-Budget Comparison",
+      "destUrl": "https://zentechelectronics.com/collections/iphones?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b363cf9bb0f54f22dd3b0e1",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544185224",
+      "publishedAt": "2026-12-31T11:31:07.756Z"
     }
   ]
 }
