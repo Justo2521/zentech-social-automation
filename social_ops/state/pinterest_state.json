@@ -4,14 +4,16 @@
     "pin-d01-s2",
     "pin-d02-s3",
     "pin-d01-s4",
-    "pin-d01-s5"
+    "pin-d01-s5",
+    "pin-d01-s1"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
     "2026-12-30_slot2": "pin-d01-s2",
     "2026-12-30_slot3": "pin-d02-s3",
     "2026-12-30_slot4": "pin-d01-s4",
-    "2026-12-30_slot5": "pin-d01-s5"
+    "2026-12-30_slot5": "pin-d01-s5",
+    "2026-12-31_slot1": "pin-d01-s1"
   },
   "history": [
     {
@@ -73,6 +75,18 @@
       "bufferId": "6b353fc60ddb17bb3efae3fd",
       "pinUrl": "https://www.pinterest.com/pin/969681363544161580",
       "publishedAt": "2026-12-30T17:30:48.610Z"
+    },
+    {
+      "id": "pin-d01-s1",
+      "dateEat": "2026-12-31",
+      "slot": "slot1",
+      "format": "editorial",
+      "boardKey": "laptops",
+      "title": "Lenovo ThinkPad Yoga 11e Price in Kenya & Key Specs",
+      "destUrl": "https://zentechelectronics.com/products/refurbished-lenovo-thinkpad-yoga-11e-intel-celeron-4gb-ram-500-gb-hdd-touch-screen-11-6-display-price-in-kenya?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b35e88a0ddb17bb3e3fed04",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544178487",
+      "publishedAt": "2026-12-31T05:30:52.020Z"
     }
   ]
 }
