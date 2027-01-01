@@ -11,13 +11,16 @@
     "x-08",
     "x-12"
   ],
-  "publishedOverrideIds": [],
+  "publishedOverrideIds": [
+    "x-ny-2027"
+  ],
   "publishedSlots": {
     "2026-12-30:slot3": "x-09",
     "2026-12-30:slot2": "x-05",
     "2026-12-31:slot1": "x-01",
     "2026-12-31:slot2": "x-08",
-    "2026-12-31:slot3": "x-12"
+    "2026-12-31:slot3": "x-12",
+    "2027-01-01:slot1": "x-ny-2027"
   },
   "history": [
     {
@@ -131,6 +134,20 @@
       "hasLinkReply": false,
       "rootTweetId": "2138659103907930222",
       "publishedAt": "2026-12-31T15:30:39.807Z"
+    },
+    {
+      "postId": "x-ny-2027",
+      "isOverride": true,
+      "slot": "slot1",
+      "eatDate": "2027-01-01",
+      "eatWindow": "08:00 EAT",
+      "experimentWeek": 1,
+      "type": "image_post",
+      "pillar": "new_year_2027",
+      "tweetCount": 1,
+      "hasLinkReply": false,
+      "rootTweetId": "2138862919156695464",
+      "publishedAt": "2027-01-01T05:00:32.964Z"
     }
   ]
 }
