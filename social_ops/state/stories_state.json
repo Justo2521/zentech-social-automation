@@ -8,7 +8,8 @@
     "st-d03-s3",
     "st-d02-s4",
     "st-d02-s5",
-    "st-d02-s2"
+    "st-d02-s2",
+    "st-d04-s3"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -19,7 +20,8 @@
     "2026-12-31:slot3": "st-d03-s3",
     "2026-12-31:slot4": "st-d02-s4",
     "2026-12-31:slot5": "st-d02-s5",
-    "2027-01-01:slot2": "st-d02-s2"
+    "2027-01-01:slot2": "st-d02-s2",
+    "2027-01-01:slot3": "st-d04-s3"
   },
   "history": [
     {
@@ -163,6 +165,22 @@
       "fbStoryId": "1709937867222773",
       "fbError": null,
       "publishedAt": "2027-01-01T09:00:56.829Z"
+    },
+    {
+      "id": "st-d04-s3",
+      "dateEat": "2027-01-01",
+      "slot": "slot3",
+      "eatTime": "15:30 EAT",
+      "type": "battle",
+      "liveMeta": {
+        "a": "JBL Charge 5 IP67 Waterproof Portable Bluetooth Speaker with Powerbank (KSh 15,900)",
+        "b": "JBL Flip 5 (KSh 18,000)"
+      },
+      "igStoryId": "18362201749266358",
+      "igError": null,
+      "fbStoryId": "1504106155208021",
+      "fbError": null,
+      "publishedAt": "2027-01-01T12:00:59.523Z"
     }
   ]
 }
