@@ -12,7 +12,8 @@
     "pin-d02-s5",
     "pin-d03-s2",
     "pin-d04-s3",
-    "pin-d03-s4"
+    "pin-d03-s4",
+    "pin-d03-s5"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -27,7 +28,8 @@
     "2026-12-31_slot5": "pin-d02-s5",
     "2027-01-01_slot2": "pin-d03-s2",
     "2027-01-01_slot3": "pin-d04-s3",
-    "2027-01-01_slot4": "pin-d03-s4"
+    "2027-01-01_slot4": "pin-d03-s4",
+    "2027-01-01_slot5": "pin-d03-s5"
   },
   "history": [
     {
@@ -185,6 +187,18 @@
       "bufferId": "6b37b88c4ded4d9c91fb19a4",
       "pinUrl": "https://www.pinterest.com/pin/969681363544219217",
       "publishedAt": "2027-01-01T14:30:38.769Z"
+    },
+    {
+      "id": "pin-d03-s5",
+      "dateEat": "2027-01-01",
+      "slot": "slot5",
+      "format": "roundup",
+      "boardKey": "samsung",
+      "title": "3 Samsung Galaxy Phones Stocked in Nairobi — Zentech Electronics Kenya",
+      "destUrl": "https://zentechelectronics.com/collections/smartphones?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b37e2d44ded4d9c910f8509",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544224080",
+      "publishedAt": "2027-01-01T17:31:03.467Z"
     }
   ]
 }
