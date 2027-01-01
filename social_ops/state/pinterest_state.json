@@ -9,7 +9,8 @@
     "pin-d02-s2",
     "pin-d03-s3",
     "pin-d02-s4",
-    "pin-d02-s5"
+    "pin-d02-s5",
+    "pin-d03-s2"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -21,7 +22,8 @@
     "2026-12-31_slot2": "pin-d02-s2",
     "2026-12-31_slot3": "pin-d03-s3",
     "2026-12-31_slot4": "pin-d02-s4",
-    "2026-12-31_slot5": "pin-d02-s5"
+    "2026-12-31_slot5": "pin-d02-s5",
+    "2027-01-01_slot2": "pin-d03-s2"
   },
   "history": [
     {
@@ -143,6 +145,18 @@
       "bufferId": "6b36913ebb0f54f22dfde166",
       "pinUrl": "https://www.pinterest.com/pin/969681363544194060",
       "publishedAt": "2026-12-31T17:30:40.809Z"
+    },
+    {
+      "id": "pin-d03-s2",
+      "dateEat": "2027-01-01",
+      "slot": "slot2",
+      "format": "specs",
+      "boardKey": "tvs",
+      "title": "Hisense 70A7100F 70 inch 4K UHD Smart TV Price in Kenya",
+      "destUrl": "https://zentechelectronics.com/products/hisense-70a7100f-70-inch-4k-uhd-smart-tv-price-in-kenya?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b376432bb0f54f22d5227e5",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544212894",
+      "publishedAt": "2027-01-01T08:30:45.082Z"
     }
   ]
 }
