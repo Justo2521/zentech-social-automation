@@ -11,7 +11,8 @@
     "pin-d02-s4",
     "pin-d02-s5",
     "pin-d03-s2",
-    "pin-d04-s3"
+    "pin-d04-s3",
+    "pin-d03-s4"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -25,7 +26,8 @@
     "2026-12-31_slot4": "pin-d02-s4",
     "2026-12-31_slot5": "pin-d02-s5",
     "2027-01-01_slot2": "pin-d03-s2",
-    "2027-01-01_slot3": "pin-d04-s3"
+    "2027-01-01_slot3": "pin-d04-s3",
+    "2027-01-01_slot4": "pin-d03-s4"
   },
   "history": [
     {
@@ -171,6 +173,18 @@
       "bufferId": "6b378e6f57624d7ef7b37dab",
       "pinUrl": "https://www.pinterest.com/pin/969681363544215891",
       "publishedAt": "2027-01-01T11:30:58.188Z"
+    },
+    {
+      "id": "pin-d03-s4",
+      "dateEat": "2027-01-01",
+      "slot": "slot4",
+      "format": "editorial",
+      "boardKey": "samsung",
+      "title": "Samsung Galaxy S22+ Kenya Specs & Nairobi Guide",
+      "destUrl": "https://zentechelectronics.com/products/samsung-galaxy-s22-plus-6-6-amoled-120hz-pro-camera-128gb?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b37b88c4ded4d9c91fb19a4",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544219217",
+      "publishedAt": "2027-01-01T14:30:38.769Z"
     }
   ]
 }
