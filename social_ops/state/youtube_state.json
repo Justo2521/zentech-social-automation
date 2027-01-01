@@ -3,7 +3,8 @@
     "yt-01",
     "yt-02",
     "yt-03",
-    "yt-04"
+    "yt-04",
+    "yt-05"
   ],
   "history": [
     {
@@ -41,6 +42,15 @@
       "videoId": "Yovh-xeAMnw",
       "url": "https://youtube.com/shorts/Yovh-xeAMnw",
       "publishedAt": "2026-12-31T09:30:49.398Z"
+    },
+    {
+      "id": "yt-05",
+      "dateEat": "2027-01-01",
+      "week": 1,
+      "pillar": "audio-accessories",
+      "videoId": "z9GeJMuNcGk",
+      "url": "https://youtube.com/shorts/z9GeJMuNcGk",
+      "publishedAt": "2027-01-01T09:30:38.015Z"
     }
   ]
 }
