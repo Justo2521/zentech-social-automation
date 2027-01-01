@@ -5,7 +5,8 @@
     "fb-03",
     "fb-04",
     "fb-05",
-    "fb-06"
+    "fb-06",
+    "fb-07"
   ],
   "history": [
     {
@@ -73,6 +74,17 @@
       "permalink": "https://www.facebook.com/978433118873411_1532755989000659",
       "firstCommentId": "1532755989000659_1688775789612961",
       "publishedAt": "2026-12-31T16:30:47.769Z"
+    },
+    {
+      "id": "fb-07",
+      "dateEat": "2027-01-01",
+      "week": 1,
+      "slot": "slot2",
+      "format": "SHOP_SPOTLIGHT",
+      "postId": "978433118873411_1533961022213489",
+      "permalink": "https://www.facebook.com/978433118873411_1533961022213489",
+      "firstCommentId": "1533961022213489_1752206473242518",
+      "publishedAt": "2027-01-01T16:30:43.531Z"
     }
   ]
 }
