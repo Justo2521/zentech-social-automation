@@ -10,7 +10,8 @@
     "st-d02-s5",
     "st-d02-s2",
     "st-d04-s3",
-    "st-d03-s4"
+    "st-d03-s4",
+    "st-d03-s5"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -23,7 +24,8 @@
     "2026-12-31:slot5": "st-d02-s5",
     "2027-01-01:slot2": "st-d02-s2",
     "2027-01-01:slot3": "st-d04-s3",
-    "2027-01-01:slot4": "st-d03-s4"
+    "2027-01-01:slot4": "st-d03-s4",
+    "2027-01-01:slot5": "st-d03-s5"
   },
   "history": [
     {
@@ -200,6 +202,21 @@
       "fbStoryId": "1944262133227232",
       "fbError": null,
       "publishedAt": "2027-01-01T15:01:20.919Z"
+    },
+    {
+      "id": "st-d03-s5",
+      "dateEat": "2027-01-01",
+      "slot": "slot5",
+      "eatTime": "21:00 EAT",
+      "type": "closer",
+      "liveMeta": {
+        "headline": "OUTSIDE NAIROBI? WE DELIVER COUNTRYWIDE"
+      },
+      "igStoryId": "18116628392620724",
+      "igError": null,
+      "fbStoryId": "1715712330192530",
+      "fbError": null,
+      "publishedAt": "2027-01-01T18:00:59.329Z"
     }
   ]
 }
