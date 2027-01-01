@@ -9,7 +9,8 @@
     "st-d02-s4",
     "st-d02-s5",
     "st-d02-s2",
-    "st-d04-s3"
+    "st-d04-s3",
+    "st-d03-s4"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -21,7 +22,8 @@
     "2026-12-31:slot4": "st-d02-s4",
     "2026-12-31:slot5": "st-d02-s5",
     "2027-01-01:slot2": "st-d02-s2",
-    "2027-01-01:slot3": "st-d04-s3"
+    "2027-01-01:slot3": "st-d04-s3",
+    "2027-01-01:slot4": "st-d03-s4"
   },
   "history": [
     {
@@ -181,6 +183,23 @@
       "fbStoryId": "1504106155208021",
       "fbError": null,
       "publishedAt": "2027-01-01T12:00:59.523Z"
+    },
+    {
+      "id": "st-d03-s4",
+      "dateEat": "2027-01-01",
+      "slot": "slot4",
+      "eatTime": "18:30 EAT",
+      "type": "spotlight",
+      "liveMeta": {
+        "handle": "jbl-bar-3-1-450w-4k-ultra-hd-soundbar-with-wireless-subwoofer",
+        "livePrice": "KSh 62,000",
+        "title": "JBL Bar 3.1 450W 4K Ultra HD Soundbar With Wireless Subwoofer"
+      },
+      "igStoryId": "17959367046345536",
+      "igError": null,
+      "fbStoryId": "1944262133227232",
+      "fbError": null,
+      "publishedAt": "2027-01-01T15:01:20.919Z"
     }
   ]
 }
