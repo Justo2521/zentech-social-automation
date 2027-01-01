@@ -3,7 +3,8 @@
   "winningWeekIndex": 0,
   "publishedIds": [
     "bsky-01",
-    "bsky-02"
+    "bsky-02",
+    "bsky-04"
   ],
   "publishedOverrideIds": [
     "bsky-ny-2027"
@@ -11,7 +12,8 @@
   "publishedSlots": {
     "2026-12-29_slot1": "bsky-01",
     "2026-12-30_slot2": "bsky-02",
-    "2027-01-01_slot1": "bsky-ny-2027"
+    "2027-01-01_slot1": "bsky-ny-2027",
+    "2027-01-01_slot2": "bsky-04"
   },
   "history": [
     {
@@ -52,6 +54,19 @@
       "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5zhsby2mb2o",
       "parts": 1,
       "publishedAt": "2027-01-01T05:30:36.126Z"
+    },
+    {
+      "dateEat": "2027-01-01",
+      "slot": "slot2",
+      "eatLabel": "13:15 EAT",
+      "week": 1,
+      "postId": "bsky-04",
+      "format": "DATA_CHART",
+      "pillar": "Procurement",
+      "rootId": "3n5zwvan3p42f",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5zwvan3p42f",
+      "parts": 1,
+      "publishedAt": "2027-01-01T10:00:40.960Z"
     }
   ]
 }
