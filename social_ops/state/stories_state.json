@@ -14,7 +14,8 @@
     "st-d03-s5",
     "st-d03-s2",
     "st-d05-s3",
-    "st-d04-s4"
+    "st-d04-s4",
+    "st-d04-s5"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -31,7 +32,8 @@
     "2027-01-01:slot5": "st-d03-s5",
     "2027-01-02:slot2": "st-d03-s2",
     "2027-01-02:slot3": "st-d05-s3",
-    "2027-01-02:slot4": "st-d04-s4"
+    "2027-01-02:slot4": "st-d04-s4",
+    "2027-01-02:slot5": "st-d04-s5"
   },
   "history": [
     {
@@ -271,6 +273,21 @@
       "fbStoryId": "2099550044041620",
       "fbError": null,
       "publishedAt": "2027-01-02T15:01:08.446Z"
+    },
+    {
+      "id": "st-d04-s5",
+      "dateEat": "2027-01-02",
+      "slot": "slot5",
+      "eatTime": "21:00 EAT",
+      "type": "closer",
+      "liveMeta": {
+        "headline": "INSPECT & TEST LIVE BEFORE YOU PAY"
+      },
+      "igStoryId": "18123222469818914",
+      "igError": null,
+      "fbStoryId": "1200320192401191",
+      "fbError": null,
+      "publishedAt": "2027-01-02T18:00:54.328Z"
     }
   ]
 }
