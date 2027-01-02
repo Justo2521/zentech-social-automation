@@ -4,7 +4,8 @@
     "yt-02",
     "yt-03",
     "yt-04",
-    "yt-05"
+    "yt-05",
+    "yt-06"
   ],
   "history": [
     {
@@ -51,6 +52,15 @@
       "videoId": "z9GeJMuNcGk",
       "url": "https://youtube.com/shorts/z9GeJMuNcGk",
       "publishedAt": "2027-01-01T09:30:38.015Z"
+    },
+    {
+      "id": "yt-06",
+      "dateEat": "2027-01-02",
+      "week": 1,
+      "pillar": "workstation-laptops",
+      "videoId": "JrC7RpFOfdI",
+      "url": "https://youtube.com/shorts/JrC7RpFOfdI",
+      "publishedAt": "2027-01-02T09:30:50.728Z"
     }
   ]
 }
