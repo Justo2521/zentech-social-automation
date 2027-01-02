@@ -4,7 +4,8 @@
   "publishedIds": [
     "bsky-01",
     "bsky-02",
-    "bsky-04"
+    "bsky-04",
+    "bsky-03"
   ],
   "publishedOverrideIds": [
     "bsky-ny-2027"
@@ -13,7 +14,8 @@
     "2026-12-29_slot1": "bsky-01",
     "2026-12-30_slot2": "bsky-02",
     "2027-01-01_slot1": "bsky-ny-2027",
-    "2027-01-01_slot2": "bsky-04"
+    "2027-01-01_slot2": "bsky-04",
+    "2027-01-02_slot1": "bsky-03"
   },
   "history": [
     {
@@ -67,6 +69,19 @@
       "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n5zwvan3p42f",
       "parts": 1,
       "publishedAt": "2027-01-01T10:00:40.960Z"
+    },
+    {
+      "dateEat": "2027-01-02",
+      "slot": "slot1",
+      "eatLabel": "08:45 EAT",
+      "week": 1,
+      "postId": "bsky-03",
+      "format": "SHOP_PHOTO",
+      "pillar": "Workstation",
+      "rootId": "3n63yba3jya2p",
+      "url": "https://bsky.app/profile/zentechelectronics.bsky.social/post/3n63yba3jya2p",
+      "parts": 1,
+      "publishedAt": "2027-01-02T05:30:36.278Z"
     }
   ]
 }
