@@ -2,12 +2,14 @@
   "publishedIds": [
     "gbp-d01",
     "gbp-d02",
-    "gbp-d03"
+    "gbp-d03",
+    "gbp-d05"
   ],
   "publishedDates": {
     "2026-12-30": "gbp-d01",
     "2026-12-31": "gbp-d02",
-    "2027-01-01": "gbp-d03"
+    "2027-01-01": "gbp-d03",
+    "2027-01-02": "gbp-d05"
   },
   "history": [
     {
@@ -33,6 +35,14 @@
       "ctaUrl": "https://zentechelectronics.com/products/samsung-galaxy-a17-price-in-kenya?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_gbp-d03",
       "postName": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/2040255588177195279",
       "publishedAt": "2027-01-01T07:00:38.473Z"
+    },
+    {
+      "id": "gbp-d05",
+      "handle": "jbl-live-680nc-wireless-on-ear-anc-headphones-price-in-kenya",
+      "price": 15500,
+      "ctaUrl": "https://zentechelectronics.com/products/jbl-live-680nc-wireless-on-ear-anc-headphones-price-in-kenya?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_gbp-d05",
+      "postName": "accounts/104773645399114191606/locations/13663091737134667306/localPosts/4762467930405378976",
+      "publishedAt": "2027-01-02T07:01:00.927Z"
     }
   ]
 }
