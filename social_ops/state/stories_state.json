@@ -13,7 +13,8 @@
     "st-d03-s4",
     "st-d03-s5",
     "st-d03-s2",
-    "st-d05-s3"
+    "st-d05-s3",
+    "st-d04-s4"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -29,7 +30,8 @@
     "2027-01-01:slot4": "st-d03-s4",
     "2027-01-01:slot5": "st-d03-s5",
     "2027-01-02:slot2": "st-d03-s2",
-    "2027-01-02:slot3": "st-d05-s3"
+    "2027-01-02:slot3": "st-d05-s3",
+    "2027-01-02:slot4": "st-d04-s4"
   },
   "history": [
     {
@@ -252,6 +254,23 @@
       "fbStoryId": "5515537872005445",
       "fbError": null,
       "publishedAt": "2027-01-02T12:01:07.892Z"
+    },
+    {
+      "id": "st-d04-s4",
+      "dateEat": "2027-01-02",
+      "slot": "slot4",
+      "eatTime": "18:30 EAT",
+      "type": "spotlight",
+      "liveMeta": {
+        "handle": "apple-iphone-15-price-in-kenya",
+        "livePrice": "KSh 63,500",
+        "title": "Apple iPhone 15 (Ex-UK)"
+      },
+      "igStoryId": "17920695051591264",
+      "igError": null,
+      "fbStoryId": "2099550044041620",
+      "fbError": null,
+      "publishedAt": "2027-01-02T15:01:08.446Z"
     }
   ]
 }
