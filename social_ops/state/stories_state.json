@@ -11,7 +11,8 @@
     "st-d02-s2",
     "st-d04-s3",
     "st-d03-s4",
-    "st-d03-s5"
+    "st-d03-s5",
+    "st-d03-s2"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -25,7 +26,8 @@
     "2027-01-01:slot2": "st-d02-s2",
     "2027-01-01:slot3": "st-d04-s3",
     "2027-01-01:slot4": "st-d03-s4",
-    "2027-01-01:slot5": "st-d03-s5"
+    "2027-01-01:slot5": "st-d03-s5",
+    "2027-01-02:slot2": "st-d03-s2"
   },
   "history": [
     {
@@ -217,6 +219,21 @@
       "fbStoryId": "1715712330192530",
       "fbError": null,
       "publishedAt": "2027-01-01T18:00:59.329Z"
+    },
+    {
+      "id": "st-d03-s2",
+      "dateEat": "2027-01-02",
+      "slot": "slot2",
+      "eatTime": "12:00 EAT",
+      "type": "tip",
+      "liveMeta": {
+        "headline": "DON'T TRUST A FAKE 100% BATTERY"
+      },
+      "igStoryId": "18007228286812355",
+      "igError": null,
+      "fbStoryId": "1511737840329541",
+      "fbError": null,
+      "publishedAt": "2027-01-02T09:00:51.065Z"
     }
   ]
 }
