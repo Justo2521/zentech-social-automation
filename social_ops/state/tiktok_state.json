@@ -3,13 +3,15 @@
     "tt-d01-s1",
     "tt-d01-s2",
     "tt-d02-s1",
-    "tt-d02-s2"
+    "tt-d02-s2",
+    "tt-d03-s1"
   ],
   "publishedSlots": {
     "2026-12-30_slot2": "tt-d01-s1",
     "2026-12-30_slot1": "tt-d01-s2",
     "2026-12-31_slot1": "tt-d02-s1",
-    "2027-01-01_slot2": "tt-d02-s2"
+    "2027-01-01_slot2": "tt-d02-s2",
+    "2027-01-02_slot2": "tt-d03-s1"
   },
   "history": [
     {
@@ -51,6 +53,16 @@
       "bufferId": "6b37cdac85d68a419c467874",
       "externalLink": null,
       "publishedAt": "2027-01-01T16:00:57.298Z"
+    },
+    {
+      "id": "tt-d03-s1",
+      "format": "hero_search",
+      "theme": "obsidian",
+      "slides": 5,
+      "slotKey": "2027-01-02_slot2",
+      "bufferId": "6b391f2b7dc5efb273e3d85a",
+      "externalLink": null,
+      "publishedAt": "2027-01-02T16:00:54.594Z"
     }
   ]
 }
