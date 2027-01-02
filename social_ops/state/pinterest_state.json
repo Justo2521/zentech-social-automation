@@ -16,7 +16,8 @@
     "pin-d03-s5",
     "pin-d04-s2",
     "pin-d05-s3",
-    "pin-d04-s4"
+    "pin-d04-s4",
+    "pin-d04-s5"
   ],
   "publishedSlots": {
     "2026-12-29_slot3": "pin-d01-s3",
@@ -35,7 +36,8 @@
     "2027-01-01_slot5": "pin-d03-s5",
     "2027-01-02_slot2": "pin-d04-s2",
     "2027-01-02_slot3": "pin-d05-s3",
-    "2027-01-02_slot4": "pin-d04-s4"
+    "2027-01-02_slot4": "pin-d04-s4",
+    "2027-01-02_slot5": "pin-d04-s5"
   },
   "history": [
     {
@@ -241,6 +243,18 @@
       "bufferId": "6b390a0c7dc5efb273d99e00",
       "pinUrl": "https://www.pinterest.com/pin/969681363544250704",
       "publishedAt": "2027-01-02T14:30:39.150Z"
+    },
+    {
+      "id": "pin-d04-s5",
+      "dateEat": "2027-01-02",
+      "slot": "slot5",
+      "format": "roundup",
+      "boardKey": "laptops",
+      "title": "3 Work & Student Laptops in Nairobi CBD — Zentech Electronics Kenya",
+      "destUrl": "https://zentechelectronics.com/collections/laptops?utm_source=pinterest&utm_medium=organic",
+      "bufferId": "6b39343a6f411e80c72f85fe",
+      "pinUrl": "https://www.pinterest.com/pin/969681363544255354",
+      "publishedAt": "2027-01-02T17:30:36.589Z"
     }
   ]
 }
