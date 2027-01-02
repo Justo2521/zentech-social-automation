@@ -6,7 +6,8 @@
     "fb-04",
     "fb-05",
     "fb-06",
-    "fb-07"
+    "fb-07",
+    "fb-08"
   ],
   "history": [
     {
@@ -85,6 +86,17 @@
       "permalink": "https://www.facebook.com/978433118873411_1533961022213489",
       "firstCommentId": "1533961022213489_1752206473242518",
       "publishedAt": "2027-01-01T16:30:43.531Z"
+    },
+    {
+      "id": "fb-08",
+      "dateEat": "2027-01-02",
+      "week": 1,
+      "slot": "slot1",
+      "format": "MULTI_PHOTO",
+      "postId": "978433118873411_1534441965498728",
+      "permalink": "https://www.facebook.com/978433118873411_1534441965498728",
+      "firstCommentId": "1534441965498728_1206426108493751",
+      "publishedAt": "2027-01-02T05:00:49.904Z"
     }
   ]
 }
