@@ -12,7 +12,8 @@
     "st-d04-s3",
     "st-d03-s4",
     "st-d03-s5",
-    "st-d03-s2"
+    "st-d03-s2",
+    "st-d05-s3"
   ],
   "publishedSlots": {
     "2026-12-29:slot3": "st-d01-s3",
@@ -27,7 +28,8 @@
     "2027-01-01:slot3": "st-d04-s3",
     "2027-01-01:slot4": "st-d03-s4",
     "2027-01-01:slot5": "st-d03-s5",
-    "2027-01-02:slot2": "st-d03-s2"
+    "2027-01-02:slot2": "st-d03-s2",
+    "2027-01-02:slot3": "st-d05-s3"
   },
   "history": [
     {
@@ -234,6 +236,22 @@
       "fbStoryId": "1511737840329541",
       "fbError": null,
       "publishedAt": "2027-01-02T09:00:51.065Z"
+    },
+    {
+      "id": "st-d05-s3",
+      "dateEat": "2027-01-02",
+      "slot": "slot3",
+      "eatTime": "15:30 EAT",
+      "type": "battle",
+      "liveMeta": {
+        "a": "TECNO POP 9 3GB/64GB (KSh 10,700)",
+        "b": "Redmi Buds 6 Pro Earbuds (KSh 11,000)"
+      },
+      "igStoryId": "18216570235367058",
+      "igError": null,
+      "fbStoryId": "5515537872005445",
+      "fbError": null,
+      "publishedAt": "2027-01-02T12:01:07.892Z"
     }
   ]
 }
